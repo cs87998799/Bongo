@@ -2,8 +2,8 @@
   "website": "https://nexflixtv.lovable.app/",
   "watch_pages_found": 205,
   "watch_pages_scanned": 205,
-  "network_resources_seen": 1670,
-  "total_playlist_candidates": 442,
+  "network_resources_seen": 1706,
+  "total_playlist_candidates": 440,
   "results": [
     {
       "channel": "News 21 Bangla TV\n\nNews",
@@ -253,16 +253,16 @@
     {
       "channel": "Nick Bangla\n\nKids",
       "url": "http://live.balajibroadband.com:3500/live/1341.m3u8",
-      "http_status": 200,
-      "content_type": "text/plain; charset=utf-8",
-      "final_url": "http://live.balajibroadband.com:3500/render.m3u8?auth=O_gOUEUWuWw7pFgJ2elCRw-VMEji1bIqAtKA_UwAlRMp7NjIB4J-0hzzUhdVkku2i2ZR0dcg0FIwA0fO2IDrMD9HDlfxW5Tbg1m2hlB2_JiZgr85NHPWX7SCcen4W03rM-ANRTFyFD1WL9GghOkbs66Atm5Tg98o868i96oDq_rRYzsxhQPsdNYKdQAF0MZdmJdaBaXxKr_5mXHWTJGS-b7SKTj65B1asfhVfgorRT_JSrx8JBIZDxyPeUE8DD-PHkyOliGExsvRx0IhY6YdTRKAra4bf4JRWC6dh1gx1EYStSl58OAt4oc5uqWjqCmtMZiOqOWeMdcPQXZ0H1o4V1wyeF51bw==&channel_key_id=1341"
+      "http_status": 500,
+      "content_type": "application/json",
+      "final_url": "http://live.balajibroadband.com:3500/live/1341.m3u8"
     },
     {
       "channel": "Nick Bangla\n\nKids",
       "url": "http://live.balajibroadband.com:3500/live/1341.m3u8#fb:M3U_World_4K",
-      "http_status": 200,
-      "content_type": "text/plain; charset=utf-8",
-      "final_url": "http://live.balajibroadband.com:3500/render.m3u8?auth=fcTkZKxkxZSYaznu-bPZBqu86AcNV0itZJ3Z7iW0nQztYL_s_XJkqsoraKQsIiliMs0J1wXVruarTDWt8LMRREJ4tsnDwArzbYh_ShSFdPsJnVrFGGnswZrZbikexVhSnu8Ji9SAK75G8e7eSXwU-Q3M7EVSVhVczasryLhJtRTT8wh5N-cM831vm1YLLXzBTyinDvekn5Vo4dQBiLhdmxh88g4MQbygnw7LYrKgRDrlxOldl1gagrtnAkhUp6CACx51Pnxkj85FSyHcAI_d8klhF2TXT_HN5EutVA4DxRc2ej9uQ5jZO7-3jJbF70rhes6u-3izbX577CuyvDwP0lwynz6Bcw==&channel_key_id=1341#fb:M3U_World_4K"
+      "http_status": 500,
+      "content_type": "application/json",
+      "final_url": "http://live.balajibroadband.com:3500/live/1341.m3u8#fb:M3U_World_4K"
     },
     {
       "channel": "Quran [Backup 2]\n\nIslamic",
@@ -343,24 +343,24 @@
     },
     {
       "channel": "TRAVEL XP [Backup 2]\n\nDocumentary",
-      "url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/678d1540-1e33-494b-8444-af6e6e09dd0d/0.m3u8",
+      "url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/473c61c0-5eb1-48f8-a7c6-21988259be8a/0.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/678d1540-1e33-494b-8444-af6e6e09dd0d/0.m3u8"
+      "final_url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/473c61c0-5eb1-48f8-a7c6-21988259be8a/0.m3u8"
     },
     {
       "channel": "TRAVEL XP [Backup 2]\n\nDocumentary",
-      "url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/678d1540-1e33-494b-8444-af6e6e09dd0d/1.m3u8",
+      "url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/473c61c0-5eb1-48f8-a7c6-21988259be8a/1.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/678d1540-1e33-494b-8444-af6e6e09dd0d/1.m3u8"
+      "final_url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/473c61c0-5eb1-48f8-a7c6-21988259be8a/1.m3u8"
     },
     {
       "channel": "TRAVEL XP [Backup 2]\n\nDocumentary",
-      "url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/678d1540-1e33-494b-8444-af6e6e09dd0d/2.m3u8",
+      "url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/473c61c0-5eb1-48f8-a7c6-21988259be8a/2.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/678d1540-1e33-494b-8444-af6e6e09dd0d/2.m3u8"
+      "final_url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/473c61c0-5eb1-48f8-a7c6-21988259be8a/2.m3u8"
     },
     {
       "channel": "TRAVEL XP [Backup 2]\n\nDocumentary",
@@ -378,38 +378,38 @@
     },
     {
       "channel": "Autentic History\n\nDocumentary",
-      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/25c2a6b7-8632-4300-a76d-5a7964ab75de/0.m3u8",
+      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/5ab85076-89c4-4555-a75e-a24b0b8808dd/0.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/25c2a6b7-8632-4300-a76d-5a7964ab75de/0.m3u8"
+      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/5ab85076-89c4-4555-a75e-a24b0b8808dd/0.m3u8"
     },
     {
       "channel": "Autentic History\n\nDocumentary",
-      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/25c2a6b7-8632-4300-a76d-5a7964ab75de/1.m3u8",
+      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/5ab85076-89c4-4555-a75e-a24b0b8808dd/1.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/25c2a6b7-8632-4300-a76d-5a7964ab75de/1.m3u8"
+      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/5ab85076-89c4-4555-a75e-a24b0b8808dd/1.m3u8"
     },
     {
       "channel": "Autentic History\n\nDocumentary",
-      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/25c2a6b7-8632-4300-a76d-5a7964ab75de/2.m3u8",
+      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/5ab85076-89c4-4555-a75e-a24b0b8808dd/2.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/25c2a6b7-8632-4300-a76d-5a7964ab75de/2.m3u8"
+      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/5ab85076-89c4-4555-a75e-a24b0b8808dd/2.m3u8"
     },
     {
       "channel": "Autentic History\n\nDocumentary",
-      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/25c2a6b7-8632-4300-a76d-5a7964ab75de/3.m3u8",
+      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/5ab85076-89c4-4555-a75e-a24b0b8808dd/3.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/25c2a6b7-8632-4300-a76d-5a7964ab75de/3.m3u8"
+      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/5ab85076-89c4-4555-a75e-a24b0b8808dd/3.m3u8"
     },
     {
       "channel": "Autentic History\n\nDocumentary",
-      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/25c2a6b7-8632-4300-a76d-5a7964ab75de/4.m3u8",
+      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/5ab85076-89c4-4555-a75e-a24b0b8808dd/4.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/25c2a6b7-8632-4300-a76d-5a7964ab75de/4.m3u8"
+      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/5ab85076-89c4-4555-a75e-a24b0b8808dd/4.m3u8"
     },
     {
       "channel": "Autentic History\n\nDocumentary",
@@ -441,38 +441,38 @@
     },
     {
       "channel": "Mr Bean Animated\n\nCartoon",
-      "url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d514ab15e6b0533def00fad725bd8810bdd7e34daaadf63242c58099c085bb1a70ca0f6e13f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471790aad255f31f87ce0cb28deae2ccbdc2bc85f56f9bb51f548/86/1280x720_3329040/index.m3u8",
+      "url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139ec7a5615bc506c1b34dced0bb07753938117d976208ab0df343c2f5b589f5b5bb6f40bc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d5171cd9b24215638366ac5dc2bb17e39da5f8d7dde46b723a/155/1280x720_3329040/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d514ab15e6b0533def00fad725bd8810bdd7e34daaadf63242c58099c085bb1a70ca0f6e13f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471790aad255f31f87ce0cb28deae2ccbdc2bc85f56f9bb51f548/86/1280x720_3329040/index.m3u8"
+      "final_url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139ec7a5615bc506c1b34dced0bb07753938117d976208ab0df343c2f5b589f5b5bb6f40bc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d5171cd9b24215638366ac5dc2bb17e39da5f8d7dde46b723a/155/1280x720_3329040/index.m3u8"
     },
     {
       "channel": "Mr Bean Animated\n\nCartoon",
-      "url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d514ab15e6b0533def00fad725bd8810bdd7e34daaadf63242c58099c085bb1a70ca0f6e13f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471790aad255f31f87ce0cb28deae2ccbdc2bc85f56f9bb51f548/86/1920x1080_6046040/index.m3u8",
+      "url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139ec7a5615bc506c1b34dced0bb07753938117d976208ab0df343c2f5b589f5b5bb6f40bc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d5171cd9b24215638366ac5dc2bb17e39da5f8d7dde46b723a/155/1920x1080_6046040/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d514ab15e6b0533def00fad725bd8810bdd7e34daaadf63242c58099c085bb1a70ca0f6e13f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471790aad255f31f87ce0cb28deae2ccbdc2bc85f56f9bb51f548/86/1920x1080_6046040/index.m3u8"
+      "final_url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139ec7a5615bc506c1b34dced0bb07753938117d976208ab0df343c2f5b589f5b5bb6f40bc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d5171cd9b24215638366ac5dc2bb17e39da5f8d7dde46b723a/155/1920x1080_6046040/index.m3u8"
     },
     {
       "channel": "Mr Bean Animated\n\nCartoon",
-      "url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d514ab15e6b0533def00fad725bd8810bdd7e34daaadf63242c58099c085bb1a70ca0f6e13f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471790aad255f31f87ce0cb28deae2ccbdc2bc85f56f9bb51f548/86/426x240_511680/index.m3u8",
+      "url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139ec7a5615bc506c1b34dced0bb07753938117d976208ab0df343c2f5b589f5b5bb6f40bc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d5171cd9b24215638366ac5dc2bb17e39da5f8d7dde46b723a/155/426x240_511680/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d514ab15e6b0533def00fad725bd8810bdd7e34daaadf63242c58099c085bb1a70ca0f6e13f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471790aad255f31f87ce0cb28deae2ccbdc2bc85f56f9bb51f548/86/426x240_511680/index.m3u8"
+      "final_url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139ec7a5615bc506c1b34dced0bb07753938117d976208ab0df343c2f5b589f5b5bb6f40bc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d5171cd9b24215638366ac5dc2bb17e39da5f8d7dde46b723a/155/426x240_511680/index.m3u8"
     },
     {
       "channel": "Mr Bean Animated\n\nCartoon",
-      "url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d514ab15e6b0533def00fad725bd8810bdd7e34daaadf63242c58099c085bb1a70ca0f6e13f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471790aad255f31f87ce0cb28deae2ccbdc2bc85f56f9bb51f548/86/640x360_1057680/index.m3u8",
+      "url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139ec7a5615bc506c1b34dced0bb07753938117d976208ab0df343c2f5b589f5b5bb6f40bc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d5171cd9b24215638366ac5dc2bb17e39da5f8d7dde46b723a/155/640x360_1057680/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d514ab15e6b0533def00fad725bd8810bdd7e34daaadf63242c58099c085bb1a70ca0f6e13f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471790aad255f31f87ce0cb28deae2ccbdc2bc85f56f9bb51f548/86/640x360_1057680/index.m3u8"
+      "final_url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139ec7a5615bc506c1b34dced0bb07753938117d976208ab0df343c2f5b589f5b5bb6f40bc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d5171cd9b24215638366ac5dc2bb17e39da5f8d7dde46b723a/155/640x360_1057680/index.m3u8"
     },
     {
       "channel": "Mr Bean Animated\n\nCartoon",
-      "url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d514ab15e6b0533def00fad725bd8810bdd7e34daaadf63242c58099c085bb1a70ca0f6e13f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471790aad255f31f87ce0cb28deae2ccbdc2bc85f56f9bb51f548/86/848x480_1686360/index.m3u8",
+      "url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139ec7a5615bc506c1b34dced0bb07753938117d976208ab0df343c2f5b589f5b5bb6f40bc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d5171cd9b24215638366ac5dc2bb17e39da5f8d7dde46b723a/155/848x480_1686360/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d514ab15e6b0533def00fad725bd8810bdd7e34daaadf63242c58099c085bb1a70ca0f6e13f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471790aad255f31f87ce0cb28deae2ccbdc2bc85f56f9bb51f548/86/848x480_1686360/index.m3u8"
+      "final_url": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139ec7a5615bc506c1b34dced0bb07753938117d976208ab0df343c2f5b589f5b5bb6f40bc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d5171cd9b24215638366ac5dc2bb17e39da5f8d7dde46b723a/155/848x480_1686360/index.m3u8"
     },
     {
       "channel": "BBC Earth\n\nDocumentary",
@@ -504,59 +504,59 @@
     },
     {
       "channel": "Action Hollywood Movies\n\nMovies",
-      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5616eb5c6c536689f00fad725bd8810bdd7e34d9a4da32247b585cce5a5ceca059abf6e23f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471760bad254d31f87ce0f0a4cf1c927170d1be452ebe14ca8ccb/77/1280x720_2657600/index.m3u8",
+      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13eb07a5411b05d3d1b34dced0bb07753938117d976298db088636f780f5dcc595ce6a857c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d71b1cd9a0421563833124f5079fe11110453c551ab5f34a64/179/1280x720_2657600/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5616eb5c6c536689f00fad725bd8810bdd7e34d9a4da32247b585cce5a5ceca059abf6e23f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471760bad254d31f87ce0f0a4cf1c927170d1be452ebe14ca8ccb/77/1280x720_2657600/index.m3u8"
+      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13eb07a5411b05d3d1b34dced0bb07753938117d976298db088636f780f5dcc595ce6a857c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d71b1cd9a0421563833124f5079fe11110453c551ab5f34a64/179/1280x720_2657600/index.m3u8"
     },
     {
       "channel": "Action Hollywood Movies\n\nMovies",
-      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5616eb5c6c536689f00fad725bd8810bdd7e34d9a4da32247b585cce5a5ceca059abf6e23f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471760bad254d31f87ce0f0a4cf1c927170d1be452ebe14ca8ccb/77/1920x1080_4716800/index.m3u8",
+      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13eb07a5411b05d3d1b34dced0bb07753938117d976298db088636f780f5dcc595ce6a857c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d71b1cd9a0421563833124f5079fe11110453c551ab5f34a64/179/1920x1080_4716800/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5616eb5c6c536689f00fad725bd8810bdd7e34d9a4da32247b585cce5a5ceca059abf6e23f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471760bad254d31f87ce0f0a4cf1c927170d1be452ebe14ca8ccb/77/1920x1080_4716800/index.m3u8"
+      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13eb07a5411b05d3d1b34dced0bb07753938117d976298db088636f780f5dcc595ce6a857c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d71b1cd9a0421563833124f5079fe11110453c551ab5f34a64/179/1920x1080_4716800/index.m3u8"
     },
     {
       "channel": "Action Hollywood Movies\n\nMovies",
-      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5616eb5c6c536689f00fad725bd8810bdd7e34d9a4da32247b585cce5a5ceca059abf6e23f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471760bad254d31f87ce0f0a4cf1c927170d1be452ebe14ca8ccb/77/640x360_1020800/index.m3u8",
+      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13eb07a5411b05d3d1b34dced0bb07753938117d976298db088636f780f5dcc595ce6a857c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d71b1cd9a0421563833124f5079fe11110453c551ab5f34a64/179/640x360_1020800/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5616eb5c6c536689f00fad725bd8810bdd7e34d9a4da32247b585cce5a5ceca059abf6e23f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471760bad254d31f87ce0f0a4cf1c927170d1be452ebe14ca8ccb/77/640x360_1020800/index.m3u8"
+      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13eb07a5411b05d3d1b34dced0bb07753938117d976298db088636f780f5dcc595ce6a857c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d71b1cd9a0421563833124f5079fe11110453c551ab5f34a64/179/640x360_1020800/index.m3u8"
     },
     {
       "channel": "Action Hollywood Movies\n\nMovies",
-      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5616eb5c6c536689f00fad725bd8810bdd7e34d9a4da32247b585cce5a5ceca059abf6e23f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471760bad254d31f87ce0f0a4cf1c927170d1be452ebe14ca8ccb/77/848x480_1249600/index.m3u8",
+      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13eb07a5411b05d3d1b34dced0bb07753938117d976298db088636f780f5dcc595ce6a857c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d71b1cd9a0421563833124f5079fe11110453c551ab5f34a64/179/848x480_1249600/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5616eb5c6c536689f00fad725bd8810bdd7e34d9a4da32247b585cce5a5ceca059abf6e23f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471760bad254d31f87ce0f0a4cf1c927170d1be452ebe14ca8ccb/77/848x480_1249600/index.m3u8"
+      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13eb07a5411b05d3d1b34dced0bb07753938117d976298db088636f780f5dcc595ce6a857c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d71b1cd9a0421563833124f5079fe11110453c551ab5f34a64/179/848x480_1249600/index.m3u8"
     },
     {
       "channel": "Action Hollywood\n\nMovies",
-      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5711bb5f6a536adff00fad725bd8810bdd7e3482f9d463247f0b0c9f5b5feda359f1f7b43f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700514a4cc25ff693ebfb46ecfff11c83e277c610a89c1abb190/199/1280x720_2657600/index.m3u8",
+      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13fb7295016bc5f3d1b34dced0bb07753938117d976788fb0dc633c78080a985b0cb4a45dc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d9151cd9864215638305faf95347e95509cdca67782d9e3222/197/1280x720_2657600/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5711bb5f6a536adff00fad725bd8810bdd7e3482f9d463247f0b0c9f5b5feda359f1f7b43f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700514a4cc25ff693ebfb46ecfff11c83e277c610a89c1abb190/199/1280x720_2657600/index.m3u8"
+      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13fb7295016bc5f3d1b34dced0bb07753938117d976788fb0dc633c78080a985b0cb4a45dc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d9151cd9864215638305faf95347e95509cdca67782d9e3222/197/1280x720_2657600/index.m3u8"
     },
     {
       "channel": "Action Hollywood\n\nMovies",
-      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5711bb5f6a536adff00fad725bd8810bdd7e3482f9d463247f0b0c9f5b5feda359f1f7b43f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700514a4cc25ff693ebfb46ecfff11c83e277c610a89c1abb190/199/1920x1080_4716800/index.m3u8",
+      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13fb7295016bc5f3d1b34dced0bb07753938117d976788fb0dc633c78080a985b0cb4a45dc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d9151cd9864215638305faf95347e95509cdca67782d9e3222/197/1920x1080_4716800/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5711bb5f6a536adff00fad725bd8810bdd7e3482f9d463247f0b0c9f5b5feda359f1f7b43f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700514a4cc25ff693ebfb46ecfff11c83e277c610a89c1abb190/199/1920x1080_4716800/index.m3u8"
+      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13fb7295016bc5f3d1b34dced0bb07753938117d976788fb0dc633c78080a985b0cb4a45dc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d9151cd9864215638305faf95347e95509cdca67782d9e3222/197/1920x1080_4716800/index.m3u8"
     },
     {
       "channel": "Action Hollywood\n\nMovies",
-      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5711bb5f6a536adff00fad725bd8810bdd7e3482f9d463247f0b0c9f5b5feda359f1f7b43f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700514a4cc25ff693ebfb46ecfff11c83e277c610a89c1abb190/199/640x360_1020800/index.m3u8",
+      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13fb7295016bc5f3d1b34dced0bb07753938117d976788fb0dc633c78080a985b0cb4a45dc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d9151cd9864215638305faf95347e95509cdca67782d9e3222/197/640x360_1020800/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5711bb5f6a536adff00fad725bd8810bdd7e3482f9d463247f0b0c9f5b5feda359f1f7b43f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700514a4cc25ff693ebfb46ecfff11c83e277c610a89c1abb190/199/640x360_1020800/index.m3u8"
+      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13fb7295016bc5f3d1b34dced0bb07753938117d976788fb0dc633c78080a985b0cb4a45dc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d9151cd9864215638305faf95347e95509cdca67782d9e3222/197/640x360_1020800/index.m3u8"
     },
     {
       "channel": "Action Hollywood\n\nMovies",
-      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5711bb5f6a536adff00fad725bd8810bdd7e3482f9d463247f0b0c9f5b5feda359f1f7b43f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700514a4cc25ff693ebfb46ecfff11c83e277c610a89c1abb190/199/848x480_1249600/index.m3u8",
+      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13fb7295016bc5f3d1b34dced0bb07753938117d976788fb0dc633c78080a985b0cb4a45dc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d9151cd9864215638305faf95347e95509cdca67782d9e3222/197/848x480_1249600/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5711bb5f6a536adff00fad725bd8810bdd7e3482f9d463247f0b0c9f5b5feda359f1f7b43f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700514a4cc25ff693ebfb46ecfff11c83e277c610a89c1abb190/199/848x480_1249600/index.m3u8"
+      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13fb7295016bc5f3d1b34dced0bb07753938117d976788fb0dc633c78080a985b0cb4a45dc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d9151cd9864215638305faf95347e95509cdca67782d9e3222/197/848x480_1249600/index.m3u8"
     },
     {
       "channel": "Toon Goggles [Backup 2]\n\nKids",
@@ -574,31 +574,31 @@
     },
     {
       "channel": "Toon Goggles [Backup 2]\n\nKids",
-      "url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d0715be5a3f0560d9f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700b1ca4cc2df9693ebf45d0d821b31eeb8130e43d2ef594076c/171/1280x720_3071200/index.m3u8",
+      "url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac169b32d5445b90d3f1b34dced0ab07753938117822a218cb0de303c7e5a5a990e59b1f50cc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d51b1cd98f4c156383feb80ff001a009a072f70a92fcfacde5/159/1280x720_3071200/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d0715be5a3f0560d9f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700b1ca4cc2df9693ebf45d0d821b31eeb8130e43d2ef594076c/171/1280x720_3071200/index.m3u8"
+      "final_url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac169b32d5445b90d3f1b34dced0ab07753938117822a218cb0de303c7e5a5a990e59b1f50cc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d51b1cd98f4c156383feb80ff001a009a072f70a92fcfacde5/159/1280x720_3071200/index.m3u8"
     },
     {
       "channel": "Toon Goggles [Backup 2]\n\nKids",
-      "url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d0715be5a3f0560d9f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700b1ca4cc2df9693ebf45d0d821b31eeb8130e43d2ef594076c/171/640x360_1126400/index.m3u8",
+      "url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac169b32d5445b90d3f1b34dced0ab07753938117822a218cb0de303c7e5a5a990e59b1f50cc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d51b1cd98f4c156383feb80ff001a009a072f70a92fcfacde5/159/640x360_1126400/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d0715be5a3f0560d9f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700b1ca4cc2df9693ebf45d0d821b31eeb8130e43d2ef594076c/171/640x360_1126400/index.m3u8"
+      "final_url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac169b32d5445b90d3f1b34dced0ab07753938117822a218cb0de303c7e5a5a990e59b1f50cc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d51b1cd98f4c156383feb80ff001a009a072f70a92fcfacde5/159/640x360_1126400/index.m3u8"
     },
     {
       "channel": "Toon Goggles [Backup 2]\n\nKids",
-      "url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d0715be5a3f0560d9f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700b1ca4cc2df9693ebf45d0d821b31eeb8130e43d2ef594076c/171/854x480_1355200/index.m3u8",
+      "url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac169b32d5445b90d3f1b34dced0ab07753938117822a218cb0de303c7e5a5a990e59b1f50cc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d51b1cd98f4c156383feb80ff001a009a072f70a92fcfacde5/159/854x480_1355200/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d0715be5a3f0560d9f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700b1ca4cc2df9693ebf45d0d821b31eeb8130e43d2ef594076c/171/854x480_1355200/index.m3u8"
+      "final_url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac169b32d5445b90d3f1b34dced0ab07753938117822a218cb0de303c7e5a5a990e59b1f50cc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d51b1cd98f4c156383feb80ff001a009a072f70a92fcfacde5/159/854x480_1355200/index.m3u8"
     },
     {
       "channel": "Toon Goggles [Backup 2]\n\nKids",
-      "url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d0715be5a3f0560d9f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700b1ca4cc2df9693ebf45d0d821b31eeb8130e43d2ef594076c/171/960x540_1927200/index.m3u8",
+      "url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac169b32d5445b90d3f1b34dced0ab07753938117822a218cb0de303c7e5a5a990e59b1f50cc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d51b1cd98f4c156383feb80ff001a009a072f70a92fcfacde5/159/960x540_1927200/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d0715be5a3f0560d9f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700b1ca4cc2df9693ebf45d0d821b31eeb8130e43d2ef594076c/171/960x540_1927200/index.m3u8"
+      "final_url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/ts-eu-w1-n2/playlist/amg01329-otterainc-toongoggles-samsungau/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac169b32d5445b90d3f1b34dced0ab07753938117822a218cb0de303c7e5a5a990e59b1f50cc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d51b1cd98f4c156383feb80ff001a009a072f70a92fcfacde5/159/960x540_1927200/index.m3u8"
     },
     {
       "channel": "News18 Bangla News\n\nNews",
@@ -616,38 +616,38 @@
     },
     {
       "channel": "News18 Bangla News\n\nNews",
-      "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d534ab1086f0431d4f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471730fad250531f87ce030274ea41f3bbf916b1f21079ef44d9b/23/1280x720_1599000/index.m3u8",
+      "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bed7f5141ee0b6b1b34dced0bb07753938117da2e7a8ab08c6368785b0e9d095beca85fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d8a29d6a94471fbd6ed1fe45a27a515c9cd0e32cec21450e/28/1280x720_1599000/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d534ab1086f0431d4f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471730fad250531f87ce030274ea41f3bbf916b1f21079ef44d9b/23/1280x720_1599000/index.m3u8"
+      "final_url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bed7f5141ee0b6b1b34dced0bb07753938117da2e7a8ab08c6368785b0e9d095beca85fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d8a29d6a94471fbd6ed1fe45a27a515c9cd0e32cec21450e/28/1280x720_1599000/index.m3u8"
     },
     {
       "channel": "News18 Bangla News\n\nNews",
-      "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d534ab1086f0431d4f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471730fad250531f87ce030274ea41f3bbf916b1f21079ef44d9b/23/1920x1080_2790000/index.m3u8",
+      "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bed7f5141ee0b6b1b34dced0bb07753938117da2e7a8ab08c6368785b0e9d095beca85fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d8a29d6a94471fbd6ed1fe45a27a515c9cd0e32cec21450e/28/1920x1080_2790000/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d534ab1086f0431d4f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471730fad250531f87ce030274ea41f3bbf916b1f21079ef44d9b/23/1920x1080_2790000/index.m3u8"
+      "final_url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bed7f5141ee0b6b1b34dced0bb07753938117da2e7a8ab08c6368785b0e9d095beca85fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d8a29d6a94471fbd6ed1fe45a27a515c9cd0e32cec21450e/28/1920x1080_2790000/index.m3u8"
     },
     {
       "channel": "News18 Bangla News\n\nNews",
-      "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d534ab1086f0431d4f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471730fad250531f87ce030274ea41f3bbf916b1f21079ef44d9b/23/320x180_212000/index.m3u8",
+      "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bed7f5141ee0b6b1b34dced0bb07753938117da2e7a8ab08c6368785b0e9d095beca85fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d8a29d6a94471fbd6ed1fe45a27a515c9cd0e32cec21450e/28/320x180_212000/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d534ab1086f0431d4f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471730fad250531f87ce030274ea41f3bbf916b1f21079ef44d9b/23/320x180_212000/index.m3u8"
+      "final_url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bed7f5141ee0b6b1b34dced0bb07753938117da2e7a8ab08c6368785b0e9d095beca85fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d8a29d6a94471fbd6ed1fe45a27a515c9cd0e32cec21450e/28/320x180_212000/index.m3u8"
     },
     {
       "channel": "News18 Bangla News\n\nNews",
-      "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d534ab1086f0431d4f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471730fad250531f87ce030274ea41f3bbf916b1f21079ef44d9b/23/640x360_467000/index.m3u8",
+      "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bed7f5141ee0b6b1b34dced0bb07753938117da2e7a8ab08c6368785b0e9d095beca85fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d8a29d6a94471fbd6ed1fe45a27a515c9cd0e32cec21450e/28/640x360_467000/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d534ab1086f0431d4f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471730fad250531f87ce030274ea41f3bbf916b1f21079ef44d9b/23/640x360_467000/index.m3u8"
+      "final_url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bed7f5141ee0b6b1b34dced0bb07753938117da2e7a8ab08c6368785b0e9d095beca85fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d8a29d6a94471fbd6ed1fe45a27a515c9cd0e32cec21450e/28/640x360_467000/index.m3u8"
     },
     {
       "channel": "News18 Bangla News\n\nNews",
-      "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d534ab1086f0431d4f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471730fad250531f87ce030274ea41f3bbf916b1f21079ef44d9b/23/960x540_884000/index.m3u8",
+      "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bed7f5141ee0b6b1b34dced0bb07753938117da2e7a8ab08c6368785b0e9d095beca85fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d8a29d6a94471fbd6ed1fe45a27a515c9cd0e32cec21450e/28/960x540_884000/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d534ab1086f0431d4f00fad725bd8810bdd7e34daaddd30242e0b0d9b545cb6a50bf2ace73f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c471730fad250531f87ce030274ea41f3bbf916b1f21079ef44d9b/23/960x540_884000/index.m3u8"
+      "final_url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bed7f5141ee0b6b1b34dced0bb07753938117da2e7a8ab08c6368785b0e9d095beca85fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d8a29d6a94471fbd6ed1fe45a27a515c9cd0e32cec21450e/28/960x540_884000/index.m3u8"
     },
     {
       "channel": "TV9 Bangla\n\nNews",
@@ -665,38 +665,38 @@
     },
     {
       "channel": "TV9 Bangla\n\nNews",
-      "url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5311bd083e01638cf00fad725bd8810bdd7e34daa88e30242c0b0b9f540eb3f20cf7ffe93f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700d1ea4cc30fe693ebfdcca22579b7f2c76c902957a33116094/113/1280x720_3000800/index.m3u8",
+      "url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bb47b5c4ab05c361b34dced0bb07753938117da297a88b0de346f295a0d9f0c0beda059c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d2a29d6d94471fbde1f81d47f3acebb7f96833da7cb8acce/22/1280x720_3000800/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5311bd083e01638cf00fad725bd8810bdd7e34daa88e30242c0b0b9f540eb3f20cf7ffe93f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700d1ea4cc30fe693ebfdcca22579b7f2c76c902957a33116094/113/1280x720_3000800/index.m3u8"
+      "final_url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bb47b5c4ab05c361b34dced0bb07753938117da297a88b0de346f295a0d9f0c0beda059c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d2a29d6d94471fbde1f81d47f3acebb7f96833da7cb8acce/22/1280x720_3000800/index.m3u8"
     },
     {
       "channel": "TV9 Bangla\n\nNews",
-      "url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5311bd083e01638cf00fad725bd8810bdd7e34daa88e30242c0b0b9f540eb3f20cf7ffe93f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700d1ea4cc30fe693ebfdcca22579b7f2c76c902957a33116094/113/1920x1080_5060000/index.m3u8",
+      "url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bb47b5c4ab05c361b34dced0bb07753938117da297a88b0de346f295a0d9f0c0beda059c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d2a29d6d94471fbde1f81d47f3acebb7f96833da7cb8acce/22/1920x1080_5060000/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5311bd083e01638cf00fad725bd8810bdd7e34daa88e30242c0b0b9f540eb3f20cf7ffe93f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700d1ea4cc30fe693ebfdcca22579b7f2c76c902957a33116094/113/1920x1080_5060000/index.m3u8"
+      "final_url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bb47b5c4ab05c361b34dced0bb07753938117da297a88b0de346f295a0d9f0c0beda059c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d2a29d6d94471fbde1f81d47f3acebb7f96833da7cb8acce/22/1920x1080_5060000/index.m3u8"
     },
     {
       "channel": "TV9 Bangla\n\nNews",
-      "url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5311bd083e01638cf00fad725bd8810bdd7e34daa88e30242c0b0b9f540eb3f20cf7ffe93f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700d1ea4cc30fe693ebfdcca22579b7f2c76c902957a33116094/113/426x240_470800/index.m3u8",
+      "url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bb47b5c4ab05c361b34dced0bb07753938117da297a88b0de346f295a0d9f0c0beda059c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d2a29d6d94471fbde1f81d47f3acebb7f96833da7cb8acce/22/426x240_470800/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5311bd083e01638cf00fad725bd8810bdd7e34daa88e30242c0b0b9f540eb3f20cf7ffe93f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700d1ea4cc30fe693ebfdcca22579b7f2c76c902957a33116094/113/426x240_470800/index.m3u8"
+      "final_url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bb47b5c4ab05c361b34dced0bb07753938117da297a88b0de346f295a0d9f0c0beda059c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d2a29d6d94471fbde1f81d47f3acebb7f96833da7cb8acce/22/426x240_470800/index.m3u8"
     },
     {
       "channel": "TV9 Bangla\n\nNews",
-      "url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5311bd083e01638cf00fad725bd8810bdd7e34daa88e30242c0b0b9f540eb3f20cf7ffe93f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700d1ea4cc30fe693ebfdcca22579b7f2c76c902957a33116094/113/640x360_871200/index.m3u8",
+      "url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bb47b5c4ab05c361b34dced0bb07753938117da297a88b0de346f295a0d9f0c0beda059c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d2a29d6d94471fbde1f81d47f3acebb7f96833da7cb8acce/22/640x360_871200/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5311bd083e01638cf00fad725bd8810bdd7e34daa88e30242c0b0b9f540eb3f20cf7ffe93f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700d1ea4cc30fe693ebfdcca22579b7f2c76c902957a33116094/113/640x360_871200/index.m3u8"
+      "final_url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bb47b5c4ab05c361b34dced0bb07753938117da297a88b0de346f295a0d9f0c0beda059c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d2a29d6d94471fbde1f81d47f3acebb7f96833da7cb8acce/22/640x360_871200/index.m3u8"
     },
     {
       "channel": "TV9 Bangla\n\nNews",
-      "url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5311bd083e01638cf00fad725bd8810bdd7e34daa88e30242c0b0b9f540eb3f20cf7ffe93f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700d1ea4cc30fe693ebfdcca22579b7f2c76c902957a33116094/113/854x480_1513600/index.m3u8",
+      "url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bb47b5c4ab05c361b34dced0bb07753938117da297a88b0de346f295a0d9f0c0beda059c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d2a29d6d94471fbde1f81d47f3acebb7f96833da7cb8acce/22/854x480_1513600/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5311bd083e01638cf00fad725bd8810bdd7e34daa88e30242c0b0b9f540eb3f20cf7ffe93f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700d1ea4cc30fe693ebfdcca22579b7f2c76c902957a33116094/113/854x480_1513600/index.m3u8"
+      "final_url": "https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-tv9bangla-samsungin/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13bb47b5c4ab05c361b34dced0bb07753938117da297a88b0de346f295a0d9f0c0beda059c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13a67d2a29d6d94471fbde1f81d47f3acebb7f96833da7cb8acce/22/854x480_1513600/index.m3u8"
     },
     {
       "channel": "GREAT! movies\n\nMovies",
@@ -714,45 +714,45 @@
     },
     {
       "channel": "GREAT! movies\n\nMovies",
-      "url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5141b0503f0336d8f00fad725bd8810bdd7e3482a48837242e5c0dcd5855e1a308a0f7b03f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700918a4cc7cfe693ebf1f2abf8bc64ed5f21f8c859194360ce7/155/1280x720_3329040/index.m3u8",
+      "url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139e72f5045ec503b1b34dced0bb07753938117d92a2f8fb089676a7a5a5fcb555feca058c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df1396460236e0f9e4dc1eb13d8cb84a5fc5fa4c16957b74000fc/1/1280x720_3329040/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5141b0503f0336d8f00fad725bd8810bdd7e3482a48837242e5c0dcd5855e1a308a0f7b03f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700918a4cc7cfe693ebf1f2abf8bc64ed5f21f8c859194360ce7/155/1280x720_3329040/index.m3u8"
+      "final_url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139e72f5045ec503b1b34dced0bb07753938117d92a2f8fb089676a7a5a5fcb555feca058c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df1396460236e0f9e4dc1eb13d8cb84a5fc5fa4c16957b74000fc/1/1280x720_3329040/index.m3u8"
     },
     {
       "channel": "GREAT! movies\n\nMovies",
-      "url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5141b0503f0336d8f00fad725bd8810bdd7e3482a48837242e5c0dcd5855e1a308a0f7b03f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700918a4cc7cfe693ebf1f2abf8bc64ed5f21f8c859194360ce7/155/1920x1080_5903040/index.m3u8",
+      "url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139e72f5045ec503b1b34dced0bb07753938117d92a2f8fb089676a7a5a5fcb555feca058c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df1396460236e0f9e4dc1eb13d8cb84a5fc5fa4c16957b74000fc/1/1920x1080_5903040/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5141b0503f0336d8f00fad725bd8810bdd7e3482a48837242e5c0dcd5855e1a308a0f7b03f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700918a4cc7cfe693ebf1f2abf8bc64ed5f21f8c859194360ce7/155/1920x1080_5903040/index.m3u8"
+      "final_url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139e72f5045ec503b1b34dced0bb07753938117d92a2f8fb089676a7a5a5fcb555feca058c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df1396460236e0f9e4dc1eb13d8cb84a5fc5fa4c16957b74000fc/1/1920x1080_5903040/index.m3u8"
     },
     {
       "channel": "GREAT! movies\n\nMovies",
-      "url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5141b0503f0336d8f00fad725bd8810bdd7e3482a48837242e5c0dcd5855e1a308a0f7b03f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700918a4cc7cfe693ebf1f2abf8bc64ed5f21f8c859194360ce7/155/640x360_1387360/index.m3u8",
+      "url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139e72f5045ec503b1b34dced0bb07753938117d92a2f8fb089676a7a5a5fcb555feca058c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df1396460236e0f9e4dc1eb13d8cb84a5fc5fa4c16957b74000fc/1/640x360_1387360/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5141b0503f0336d8f00fad725bd8810bdd7e3482a48837242e5c0dcd5855e1a308a0f7b03f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700918a4cc7cfe693ebf1f2abf8bc64ed5f21f8c859194360ce7/155/640x360_1387360/index.m3u8"
+      "final_url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139e72f5045ec503b1b34dced0bb07753938117d92a2f8fb089676a7a5a5fcb555feca058c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df1396460236e0f9e4dc1eb13d8cb84a5fc5fa4c16957b74000fc/1/640x360_1387360/index.m3u8"
     },
     {
       "channel": "GREAT! movies\n\nMovies",
-      "url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5141b0503f0336d8f00fad725bd8810bdd7e3482a48837242e5c0dcd5855e1a308a0f7b03f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700918a4cc7cfe693ebf1f2abf8bc64ed5f21f8c859194360ce7/155/848x480_1686360/index.m3u8",
+      "url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139e72f5045ec503b1b34dced0bb07753938117d92a2f8fb089676a7a5a5fcb555feca058c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df1396460236e0f9e4dc1eb13d8cb84a5fc5fa4c16957b74000fc/1/848x480_1686360/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5141b0503f0336d8f00fad725bd8810bdd7e3482a48837242e5c0dcd5855e1a308a0f7b03f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700918a4cc7cfe693ebf1f2abf8bc64ed5f21f8c859194360ce7/155/848x480_1686360/index.m3u8"
+      "final_url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139e72f5045ec503b1b34dced0bb07753938117d92a2f8fb089676a7a5a5fcb555feca058c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df1396460236e0f9e4dc1eb13d8cb84a5fc5fa4c16957b74000fc/1/848x480_1686360/index.m3u8"
     },
     {
       "channel": "GREAT! movies\n\nMovies",
-      "url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5141b0503f0336d8f00fad725bd8810bdd7e3482a48837242e5c0dcd5855e1a308a0f7b03f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700918a4cc7cfe693ebf1f2abf8bc64ed5f21f8c859194360ce7/155/subs-english-eng/subtitle.m3u8",
+      "url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139e72f5045ec503b1b34dced0bb07753938117d92a2f8fb089676a7a5a5fcb555feca058c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df1396460236e0f9e4dc1eb13d8cb84a5fc5fa4c16957b74000fc/1/subs-english-eng/subtitle.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5141b0503f0336d8f00fad725bd8810bdd7e3482a48837242e5c0dcd5855e1a308a0f7b03f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700918a4cc7cfe693ebf1f2abf8bc64ed5f21f8c859194360ce7/155/subs-english-eng/subtitle.m3u8"
+      "final_url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139e72f5045ec503b1b34dced0bb07753938117d92a2f8fb089676a7a5a5fcb555feca058c143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df1396460236e0f9e4dc1eb13d8cb84a5fc5fa4c16957b74000fc/1/subs-english-eng/subtitle.m3u8"
     },
     {
       "channel": "Channel S\n\nMore Channels",
-      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/chunks.m3u8?nimblesessionid=1361439519",
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/chunks.m3u8?nimblesessionid=1363653242",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/chunks.m3u8?nimblesessionid=1361439519"
+      "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/chunks.m3u8?nimblesessionid=1363653242"
     },
     {
       "channel": "Channel S\n\nMore Channels",
@@ -770,10 +770,10 @@
     },
     {
       "channel": "Discovery Pakistan [Backup 2]\n\nDocumentary",
-      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/discoverpakistan.stream/live-orgin/discoverpakistan.stream/chunks.m3u8?nimblesessionid=1361438306",
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/discoverpakistan.stream/live-orgin/discoverpakistan.stream/chunks.m3u8?nimblesessionid=1363652011",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/discoverpakistan.stream/live-orgin/discoverpakistan.stream/chunks.m3u8?nimblesessionid=1361438306"
+      "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/discoverpakistan.stream/live-orgin/discoverpakistan.stream/chunks.m3u8?nimblesessionid=1363652011"
     },
     {
       "channel": "Discovery Pakistan [Backup 2]\n\nDocumentary",
@@ -812,10 +812,10 @@
     },
     {
       "channel": "Unnamed channel (app.ncare.live)\n\nMore Channels",
-      "url": "https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chunks.m3u8?nimblesessionid=1361439235",
+      "url": "https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chunks.m3u8?nimblesessionid=1363652959",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chunks.m3u8?nimblesessionid=1361439235"
+      "final_url": "https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chunks.m3u8?nimblesessionid=1363652959"
     },
     {
       "channel": "Unnamed channel (app.ncare.live)\n\nMore Channels",
@@ -834,8 +834,8 @@
     {
       "channel": "GTV\n\nBangladesh",
       "url": "https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8",
-      "http_status": 200,
-      "content_type": "application/vnd.apple.mpegurl",
+      "http_status": 404,
+      "content_type": "text/html",
       "final_url": "https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8"
     },
     {
@@ -847,10 +847,10 @@
     },
     {
       "channel": "140.Jago News 24\n\nNews",
-      "url": "https://app.ncare.live/live-orgin/jagonews24.stream/live-orgin/jagonews24.stream/chunks.m3u8?nimblesessionid=1361436870",
+      "url": "https://app.ncare.live/live-orgin/jagonews24.stream/live-orgin/jagonews24.stream/chunks.m3u8?nimblesessionid=1363650615",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://app.ncare.live/live-orgin/jagonews24.stream/live-orgin/jagonews24.stream/chunks.m3u8?nimblesessionid=1361436870"
+      "final_url": "https://app.ncare.live/live-orgin/jagonews24.stream/live-orgin/jagonews24.stream/chunks.m3u8?nimblesessionid=1363650615"
     },
     {
       "channel": "140.Jago News 24\n\nNews",
@@ -868,10 +868,10 @@
     },
     {
       "channel": "NRB TV\n\nMore Channels",
-      "url": "https://app.ncare.live/live-orgin/nrb-eu.stream/live-orgin/nrb-eu.stream/chunks.m3u8?nimblesessionid=1361439840",
+      "url": "https://app.ncare.live/live-orgin/nrb-eu.stream/live-orgin/nrb-eu.stream/chunks.m3u8?nimblesessionid=1363653596",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://app.ncare.live/live-orgin/nrb-eu.stream/live-orgin/nrb-eu.stream/chunks.m3u8?nimblesessionid=1361439840"
+      "final_url": "https://app.ncare.live/live-orgin/nrb-eu.stream/live-orgin/nrb-eu.stream/chunks.m3u8?nimblesessionid=1363653596"
     },
     {
       "channel": "NRB TV\n\nMore Channels",
@@ -897,8 +897,8 @@
     {
       "channel": "Ayna TV NF\n\nBangladesh",
       "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8",
-      "http_status": 206,
-      "content_type": "application/vnd.apple.mpegurl",
+      "http_status": 500,
+      "content_type": "text/html",
       "final_url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8"
     },
     {
@@ -987,24 +987,24 @@
     },
     {
       "channel": "Baby Shark TV [Backup 1]\n\nKids",
-      "url": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/ed48610d-32d9-42f2-a546-081fb24b1f5d/0.m3u8",
+      "url": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/21d10c36-4b02-4c51-a26e-bf8c10877784/0.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/ed48610d-32d9-42f2-a546-081fb24b1f5d/0.m3u8"
+      "final_url": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/21d10c36-4b02-4c51-a26e-bf8c10877784/0.m3u8"
     },
     {
       "channel": "Baby Shark TV [Backup 1]\n\nKids",
-      "url": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/ed48610d-32d9-42f2-a546-081fb24b1f5d/1.m3u8",
+      "url": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/21d10c36-4b02-4c51-a26e-bf8c10877784/1.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/ed48610d-32d9-42f2-a546-081fb24b1f5d/1.m3u8"
+      "final_url": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/21d10c36-4b02-4c51-a26e-bf8c10877784/1.m3u8"
     },
     {
       "channel": "Baby Shark TV [Backup 1]\n\nKids",
-      "url": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/ed48610d-32d9-42f2-a546-081fb24b1f5d/2.m3u8",
+      "url": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/21d10c36-4b02-4c51-a26e-bf8c10877784/2.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/ed48610d-32d9-42f2-a546-081fb24b1f5d/2.m3u8"
+      "final_url": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/21d10c36-4b02-4c51-a26e-bf8c10877784/2.m3u8"
     },
     {
       "channel": "Baby Shark TV [Backup 1]\n\nKids",
@@ -1022,10 +1022,10 @@
     },
     {
       "channel": "9XM\n\nMusic",
-      "url": "https://cc-706183qeo55ez.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/76979e74-2d8d-4f2e-8e99-ed06ab37a780/1.m3u8",
+      "url": "https://cc-706183qeo55ez.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/2f41dfed-e5d3-404a-95bc-4b59d9cb5974/1.m3u8",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://cc-706183qeo55ez.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/76979e74-2d8d-4f2e-8e99-ed06ab37a780/1.m3u8"
+      "final_url": "https://cc-706183qeo55ez.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/2f41dfed-e5d3-404a-95bc-4b59d9cb5974/1.m3u8"
     },
     {
       "channel": "9XM\n\nMusic",
@@ -1064,10 +1064,10 @@
     },
     {
       "channel": "Epic Kids Digital\n\nKids",
-      "url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/51f2e74a-0d5c-417a-b916-f33c432e7ba2/0.m3u8",
+      "url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/4e246f69-95e1-47f7-9794-2dea023f0399/0.m3u8",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/51f2e74a-0d5c-417a-b916-f33c432e7ba2/0.m3u8"
+      "final_url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/4e246f69-95e1-47f7-9794-2dea023f0399/0.m3u8"
     },
     {
       "channel": "Epic Kids Digital\n\nKids",
@@ -1120,10 +1120,10 @@
     },
     {
       "channel": "Toon Goggles\n\nKids",
-      "url": "https://d1eg24xrsfr6kv.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/01f4cac1-8024-41f4-9c81-1a51e2a2b5fc/0.m3u8",
+      "url": "https://d1eg24xrsfr6kv.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/6d9a17a2-dc25-4a41-a27f-f88a3bb4e13c/0.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d1eg24xrsfr6kv.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/01f4cac1-8024-41f4-9c81-1a51e2a2b5fc/0.m3u8"
+      "final_url": "https://d1eg24xrsfr6kv.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/6d9a17a2-dc25-4a41-a27f-f88a3bb4e13c/0.m3u8"
     },
     {
       "channel": "Toon Goggles\n\nKids",
@@ -1156,7 +1156,7 @@
     {
       "channel": "24 Hour Free Movies\n\nMovies",
       "url": "https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145/variant/22099472.m3u8",
-      "http_status": 200,
+      "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145/variant/22099472.m3u8"
     },
@@ -1240,35 +1240,35 @@
     {
       "channel": "PTC Music\n\nMusic",
       "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index_1.m3u8",
-      "http_status": 200,
+      "http_status": 206,
       "content_type": "application/x-mpegURL",
       "final_url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index_1.m3u8"
     },
     {
       "channel": "PTC Music\n\nMusic",
       "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index_4.m3u8",
-      "http_status": 200,
+      "http_status": 206,
       "content_type": "application/x-mpegURL",
       "final_url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index_4.m3u8"
     },
     {
       "channel": "Alone By History\n\nDocumentary",
       "url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_1200k_20261013T134051.m3u8",
-      "http_status": 200,
+      "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_1200k_20261013T134051.m3u8"
     },
     {
       "channel": "Alone By History\n\nDocumentary",
       "url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_3000k_20261013T134051.m3u8",
-      "http_status": 200,
+      "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_3000k_20261013T134051.m3u8"
     },
     {
       "channel": "Alone By History\n\nDocumentary",
       "url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_vtt_20261013T134051.m3u8",
-      "http_status": 200,
+      "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_vtt_20261013T134051.m3u8"
     },
@@ -1323,10 +1323,10 @@
     },
     {
       "channel": "Toon Goggles Junior [Backup 1]\n\nKids",
-      "url": "https://d3i6upqaqzosi1.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9k42dil136v1e-prod/028143dd-04fe-417a-ae61-ba481e4f91d3/0.m3u8",
+      "url": "https://d3i6upqaqzosi1.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9k42dil136v1e-prod/9816408c-08fc-40ac-8509-5b19733d24a6/0.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d3i6upqaqzosi1.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9k42dil136v1e-prod/028143dd-04fe-417a-ae61-ba481e4f91d3/0.m3u8"
+      "final_url": "https://d3i6upqaqzosi1.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9k42dil136v1e-prod/9816408c-08fc-40ac-8509-5b19733d24a6/0.m3u8"
     },
     {
       "channel": "Toon Goggles Junior [Backup 1]\n\nKids",
@@ -1533,24 +1533,24 @@
     },
     {
       "channel": "Moonbug Kids [Backup 1]\n\nKids",
-      "url": "https://dq2a9ghraf7sw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zxq18dopv0o6q/0772f8df-33c8-4688-97d9-60d867285575/0.m3u8",
+      "url": "https://dq2a9ghraf7sw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zxq18dopv0o6q/4ed7c9da-1359-486e-b87b-4cb58c130336/0.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://dq2a9ghraf7sw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zxq18dopv0o6q/0772f8df-33c8-4688-97d9-60d867285575/0.m3u8"
+      "final_url": "https://dq2a9ghraf7sw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zxq18dopv0o6q/4ed7c9da-1359-486e-b87b-4cb58c130336/0.m3u8"
     },
     {
       "channel": "Moonbug Kids [Backup 1]\n\nKids",
-      "url": "https://dq2a9ghraf7sw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zxq18dopv0o6q/0772f8df-33c8-4688-97d9-60d867285575/3.m3u8",
+      "url": "https://dq2a9ghraf7sw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zxq18dopv0o6q/4ed7c9da-1359-486e-b87b-4cb58c130336/3.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://dq2a9ghraf7sw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zxq18dopv0o6q/0772f8df-33c8-4688-97d9-60d867285575/3.m3u8"
+      "final_url": "https://dq2a9ghraf7sw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zxq18dopv0o6q/4ed7c9da-1359-486e-b87b-4cb58c130336/3.m3u8"
     },
     {
       "channel": "Moonbug Kids [Backup 1]\n\nKids",
-      "url": "https://dq2a9ghraf7sw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zxq18dopv0o6q/0772f8df-33c8-4688-97d9-60d867285575/4.m3u8",
+      "url": "https://dq2a9ghraf7sw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zxq18dopv0o6q/4ed7c9da-1359-486e-b87b-4cb58c130336/4.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://dq2a9ghraf7sw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zxq18dopv0o6q/0772f8df-33c8-4688-97d9-60d867285575/4.m3u8"
+      "final_url": "https://dq2a9ghraf7sw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zxq18dopv0o6q/4ed7c9da-1359-486e-b87b-4cb58c130336/4.m3u8"
     },
     {
       "channel": "Moonbug Kids [Backup 1]\n\nKids",
@@ -1568,17 +1568,17 @@
     },
     {
       "channel": "Documentary+ USA\n\nDocumentary",
-      "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/8aa4c135-4e50-4cbe-a603-55a566f4c4fc/0.m3u8",
+      "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/64c744eb-cb47-40ee-b27e-22c4139cba13/0.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/8aa4c135-4e50-4cbe-a603-55a566f4c4fc/0.m3u8"
+      "final_url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/64c744eb-cb47-40ee-b27e-22c4139cba13/0.m3u8"
     },
     {
       "channel": "Documentary+ USA\n\nDocumentary",
-      "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/8aa4c135-4e50-4cbe-a603-55a566f4c4fc/5.m3u8",
+      "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/64c744eb-cb47-40ee-b27e-22c4139cba13/5.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/8aa4c135-4e50-4cbe-a603-55a566f4c4fc/5.m3u8"
+      "final_url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/64c744eb-cb47-40ee-b27e-22c4139cba13/5.m3u8"
     },
     {
       "channel": "Documentary+ USA\n\nDocumentary",
@@ -1617,31 +1617,31 @@
     },
     {
       "channel": "History Hit\n\nDocumentary",
-      "url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5d43ee0f3e5467dcf00fad725bd8810bdd7e34d9fb8969242c0b0ace5d0fb1a25da6f8b43f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700a1ca4cc15fe693ebf41264011e5b47e793674fcf97d5d8197/161/1280x720_3329040/index.m3u8",
+      "url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac16ce42d0645b00c361b34dced0ab07753938117d9787f8eb08b67397b5c569a540eecf40fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d8171cd9974d156383a073c44f5cc0a7989b7b96fc95ae4a9b/185/1280x720_3329040/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5d43ee0f3e5467dcf00fad725bd8810bdd7e34d9fb8969242c0b0ace5d0fb1a25da6f8b43f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700a1ca4cc15fe693ebf41264011e5b47e793674fcf97d5d8197/161/1280x720_3329040/index.m3u8"
+      "final_url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac16ce42d0645b00c361b34dced0ab07753938117d9787f8eb08b67397b5c569a540eecf40fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d8171cd9974d156383a073c44f5cc0a7989b7b96fc95ae4a9b/185/1280x720_3329040/index.m3u8"
     },
     {
       "channel": "History Hit\n\nDocumentary",
-      "url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5d43ee0f3e5467dcf00fad725bd8810bdd7e34d9fb8969242c0b0ace5d0fb1a25da6f8b43f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700a1ca4cc15fe693ebf41264011e5b47e793674fcf97d5d8197/161/640x360_1057680/index.m3u8",
+      "url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac16ce42d0645b00c361b34dced0ab07753938117d9787f8eb08b67397b5c569a540eecf40fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d8171cd9974d156383a073c44f5cc0a7989b7b96fc95ae4a9b/185/640x360_1057680/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5d43ee0f3e5467dcf00fad725bd8810bdd7e34d9fb8969242c0b0ace5d0fb1a25da6f8b43f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700a1ca4cc15fe693ebf41264011e5b47e793674fcf97d5d8197/161/640x360_1057680/index.m3u8"
+      "final_url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac16ce42d0645b00c361b34dced0ab07753938117d9787f8eb08b67397b5c569a540eecf40fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d8171cd9974d156383a073c44f5cc0a7989b7b96fc95ae4a9b/185/640x360_1057680/index.m3u8"
     },
     {
       "channel": "History Hit\n\nDocumentary",
-      "url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5d43ee0f3e5467dcf00fad725bd8810bdd7e34d9fb8969242c0b0ace5d0fb1a25da6f8b43f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700a1ca4cc15fe693ebf41264011e5b47e793674fcf97d5d8197/161/848x480_1686360/index.m3u8",
+      "url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac16ce42d0645b00c361b34dced0ab07753938117d9787f8eb08b67397b5c569a540eecf40fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d8171cd9974d156383a073c44f5cc0a7989b7b96fc95ae4a9b/185/848x480_1686360/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5d43ee0f3e5467dcf00fad725bd8810bdd7e34d9fb8969242c0b0ace5d0fb1a25da6f8b43f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700a1ca4cc15fe693ebf41264011e5b47e793674fcf97d5d8197/161/848x480_1686360/index.m3u8"
+      "final_url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac16ce42d0645b00c361b34dced0ab07753938117d9787f8eb08b67397b5c569a540eecf40fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d8171cd9974d156383a073c44f5cc0a7989b7b96fc95ae4a9b/185/848x480_1686360/index.m3u8"
     },
     {
       "channel": "History Hit\n\nDocumentary",
-      "url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5d43ee0f3e5467dcf00fad725bd8810bdd7e34d9fb8969242c0b0ace5d0fb1a25da6f8b43f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700a1ca4cc15fe693ebf41264011e5b47e793674fcf97d5d8197/161/subs-english-vtt-en/subtitle.m3u8",
+      "url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac16ce42d0645b00c361b34dced0ab07753938117d9787f8eb08b67397b5c569a540eecf40fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d8171cd9974d156383a073c44f5cc0a7989b7b96fc95ae4a9b/185/subs-english-vtt-en/subtitle.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb553d19796c648698d43d64d4ef41a7da2419fc087a8d6933fb4b926bc10f41edbdf0c8fd37b63619d70f96690c0257597edb689e3c5d92b92ffa2a6d380871999fac78df896151f087527f35b2781e419d5f4381670a3d8cba4d46d66bf73d5d43ee0f3e5467dcf00fad725bd8810bdd7e34d9fb8969242c0b0ace5d0fb1a25da6f8b43f26e248995588caa40f74cdb036bcc62bccd59606cf1dcf54d02eafe795ab4fc44fb4bb55dc12f03b195d581dd3e02bd7a1d5d1ab54d1068a5eee6f3e2c8e6fefc44aa7c4670931ddead9b075fa5cec8c378d69398101f264a93f9062a605a6ae1beefdfb977a1068ff84776829b5fde092a3630ceb32b2e2c8cd63709cc1117a6cc0799777786fdeae9d54a7cb0799bb26cae53b4d78f390439a8fbbccbae3da04cf73b8a09efd114b40761c78ef1fc5be68c822c977b8c470700a1ca4cc15fe693ebf41264011e5b47e793674fcf97d5d8197/161/subs-english-vtt-en/subtitle.m3u8"
+      "final_url": "https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/cb563e1e65776c9098c83e78d5f162dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac16ce42d0645b00c361b34dced0ab07753938117d9787f8eb08b67397b5c569a540eecf40fc143d0676de0bd5a7c2e62a74a26f5bf27978d58eed4c438da12c223b236b5a8c2f5a2301f525c51836acc3b1b4c2a3db88d7c81c05eb7a0f401bf5abb4a347976eeaa90ff4933c4342be16835a9cd07d63fb4e10c8d6c3eb50f915cce57e00efc59f1b11cf2e5d3b5335042c94416f103809c01423f1b133a535be253b93913b8fb116a4eca6c9701233193fccc1bbec27fbd9b2c9fbd6511398fc40bcbddfabbbee1d60ab02cc4d2ecd8251a185c5256cf1d838a7dd72cea7daae51a35131817fad40692c6fa56226d4283cf0f86435b8ada8d82cd07749f334c14bb36ab3c6f09e03d6269fd5790d85b488c3501913a2df13b64d8171cd9974d156383a073c44f5cc0a7989b7b96fc95ae4a9b/185/subs-english-vtt-en/subtitle.m3u8"
     },
     {
       "channel": "History Hit\n\nDocumentary",
@@ -1719,13 +1719,6 @@
       "http_status": 206,
       "content_type": "application/x-mpegURL",
       "final_url": "https://live-bhojpuri.akamaized.net/liveabr/pub-iobhojpuqbu6yj/live_240p/chunks.m3u8"
-    },
-    {
-      "channel": "Bhojpuri Cinema\n\nMovies",
-      "url": "https://live-bhojpuri.akamaized.net/liveabr/pub-iobhojpuqbu6yj/live_720p/chunks.m3u8",
-      "http_status": 206,
-      "content_type": "application/x-mpegURL",
-      "final_url": "https://live-bhojpuri.akamaized.net/liveabr/pub-iobhojpuqbu6yj/live_720p/chunks.m3u8"
     },
     {
       "channel": "Ekamra Cinema\n\nMovies",
@@ -1919,23 +1912,16 @@
     {
       "channel": "Mastiii\n\nMusic",
       "url": "https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8",
-      "http_status": 206,
+      "http_status": 404,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8"
     },
     {
       "channel": "Mastiii\n\nMusic",
       "url": "https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8#fb:M3U_World_4K",
-      "http_status": 206,
+      "http_status": 404,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8#fb:M3U_World_4K"
-    },
-    {
-      "channel": "Mastiii\n\nMusic",
-      "url": "https://mumbai-edge.smartplaytv.in/MastiMusic/tracks-v1a1/mono.m3u8",
-      "http_status": 206,
-      "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://mumbai-edge.smartplaytv.in/MastiMusic/tracks-v1a1/mono.m3u8"
     },
     {
       "channel": "Only Music\n\nMusic",
@@ -2183,6 +2169,13 @@
       "final_url": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678-b/ndtv24x7/masterb_360p@1.m3u8"
     },
     {
+      "channel": "News18 Bangla News\n\nNews",
+      "url": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678-b/ndtv24x7/masterb_720p@3.m3u8",
+      "http_status": 206,
+      "content_type": "application/x-mpegURL",
+      "final_url": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678-b/ndtv24x7/masterb_720p@3.m3u8"
+    },
+    {
       "channel": "BTV\n\nEntertainment",
       "url": "https://nkafmbewiff.gpcdn.net/tile_2/1080p.m3u8",
       "http_status": 206,
@@ -2419,13 +2412,6 @@
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://stream.rojatv.cloud/rojatv/rojatv/index.m3u8#fb:M3U_World_4K"
-    },
-    {
-      "channel": "Roja Movies\n\nMovies",
-      "url": "https://stream.rojatv.cloud/rojatv/rojatv/tracks-v1a1/mono.m3u8",
-      "http_status": 206,
-      "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://stream.rojatv.cloud/rojatv/rojatv/tracks-v1a1/mono.m3u8"
     },
     {
       "channel": "B4U Music\n\nMusic",
@@ -2701,7 +2687,7 @@
       "final_url": "https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8"
     },
     {
-      "channel": "Channel I\n\nAyna OTT",
+      "channel": "Watch now",
       "url": "https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/tracks-v1a1/mono.ts.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
@@ -2787,7 +2773,7 @@
     {
       "channel": "Independent\n\nAyna OTT",
       "url": "https://tvsen6.aynaott.com/Wef2Vj67njeYGDqQNFB9/tracks-v1a1/mono.ts.m3u8",
-      "http_status": 206,
+      "http_status": 404,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://tvsen6.aynaott.com/Wef2Vj67njeYGDqQNFB9/tracks-v1a1/mono.ts.m3u8"
     },
@@ -2855,7 +2841,7 @@
       "final_url": "https://tvsen6.aynaott.com/da6WMXAk/index.m3u8#fb:M3U_World_4K"
     },
     {
-      "channel": "Watch now",
+      "channel": "ATN News\n\nAyna OTT",
       "url": "https://tvsen6.aynaott.com/da6WMXAk/tracks-v1a1/mono.ts.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
@@ -2947,24 +2933,24 @@
     },
     {
       "channel": "R Plus Gold\n\nMore Channels",
-      "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/c439907398ff67722824056efbf4a4b2/0.m3u8",
+      "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/16e3482ca99975d2ba77fd3f94e1f223/0.m3u8",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/c439907398ff67722824056efbf4a4b2/0.m3u8"
-    },
-    {
-      "channel": "R Plus Gold\n\nMore Channels",
-      "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/c439907398ff67722824056efbf4a4b2/2.m3u8",
-      "http_status": 206,
-      "content_type": "application/x-mpegURL",
-      "final_url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/c439907398ff67722824056efbf4a4b2/2.m3u8"
+      "final_url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/16e3482ca99975d2ba77fd3f94e1f223/0.m3u8"
     },
     {
       "channel": "Tabbar Hits\n\nMusic",
-      "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e11b0319-52e8-4190-ab03-3931cc68eac9/ada3f273465f21cdeb20c14baecd51c7/0.m3u8",
+      "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e11b0319-52e8-4190-ab03-3931cc68eac9/25ccc7c0d85396da2383329bc30bd147/0.m3u8",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e11b0319-52e8-4190-ab03-3931cc68eac9/ada3f273465f21cdeb20c14baecd51c7/0.m3u8"
+      "final_url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e11b0319-52e8-4190-ab03-3931cc68eac9/25ccc7c0d85396da2383329bc30bd147/0.m3u8"
+    },
+    {
+      "channel": "Tabbar Hits\n\nMusic",
+      "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e11b0319-52e8-4190-ab03-3931cc68eac9/25ccc7c0d85396da2383329bc30bd147/3.m3u8",
+      "http_status": 206,
+      "content_type": "application/x-mpegURL",
+      "final_url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e11b0319-52e8-4190-ab03-3931cc68eac9/25ccc7c0d85396da2383329bc30bd147/3.m3u8"
     },
     {
       "channel": "R Plus Gold\n\nMore Channels",
@@ -3025,7 +3011,7 @@
     {
       "channel": "Wild Earth\n\nDocumentary",
       "url": "https://wildearth-plex.amagi.tv/masterR1080p.m3u8",
-      "http_status": 206,
+      "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://wildearth-plex.amagi.tv/masterR1080p.m3u8"
     },
@@ -3074,7 +3060,7 @@
     {
       "channel": "9X Jhakaas\n\nMusic",
       "url": "https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8",
-      "http_status": 200,
+      "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8"
     },
@@ -3095,7 +3081,7 @@
     {
       "channel": "9X Tashan\n\nMusic",
       "url": "https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8",
-      "http_status": 206,
+      "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8"
     }
