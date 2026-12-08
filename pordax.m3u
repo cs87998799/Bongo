@@ -160,26 +160,22 @@ https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 #EXTINF:-1 tvg-id="channel-80" tvg-name="Channel 80" tvg-logo="" group-title="PordaX",Channel 80
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s.m3u8
 #EXTINF:-1 tvg-id="channel-81" tvg-name="Channel 81" tvg-logo="" group-title="PordaX",Channel 81
-https://swapnofilx.duckdns.org/api/sonyliv/channel/sonymaxhd/live.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8
 #EXTINF:-1 tvg-id="channel-82" tvg-name="Channel 82" tvg-logo="" group-title="PordaX",Channel 82
 https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
 #EXTINF:-1 tvg-id="channel-83" tvg-name="Channel 83" tvg-logo="" group-title="PordaX",Channel 83
-https://swapnofilx.duckdns.org/api/sonyliv/channel/sonymax2/live.m3u8
-#EXTINF:-1 tvg-id="channel-84" tvg-name="Channel 84" tvg-logo="" group-title="PordaX",Channel 84
 https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
-#EXTINF:-1 tvg-id="channel-85" tvg-name="Channel 85" tvg-logo="" group-title="PordaX",Channel 85
-https://swapnofilx.duckdns.org/api/sonyliv/channel/sonypixhd/live.m3u8
-#EXTINF:-1 tvg-id="channel-86" tvg-name="Channel 86" tvg-logo="" group-title="PordaX",Channel 86
+#EXTINF:-1 tvg-id="channel-84" tvg-name="Channel 84" tvg-logo="" group-title="PordaX",Channel 84
 https://swapnofilx.duckdns.org/api/sonyliv/channel/sonywah/live.m3u8
-#EXTINF:-1 tvg-id="channel-87" tvg-name="Channel 87" tvg-logo="" group-title="PordaX",Channel 87
+#EXTINF:-1 tvg-id="channel-85" tvg-name="Channel 85" tvg-logo="" group-title="PordaX",Channel 85
 https://swapnofilx.duckdns.org/api/sonyliv/channel/sonypal/live.m3u8
 #EXTINF:-1 tvg-id="sony-yay" tvg-name="Sony Yay" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/SONY_YAY_2022_Logo.png/330px-SONY_YAY_2022_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="PordaX",Sony Yay
 https://r2.amml.in/sony-yay/live.m3u8
-#EXTINF:-1 tvg-id="channel-89" tvg-name="Channel 89" tvg-logo="" group-title="PordaX",Channel 89
+#EXTINF:-1 tvg-id="channel-87" tvg-name="Channel 87" tvg-logo="" group-title="PordaX",Channel 87
 https://swapnofilx.duckdns.org/api/sonyliv/channel/sonyyay/live.m3u8
-#EXTINF:-1 tvg-id="channel-90" tvg-name="Channel 90" tvg-logo="" group-title="PordaX",Channel 90
+#EXTINF:-1 tvg-id="channel-88" tvg-name="Channel 88" tvg-logo="" group-title="PordaX",Channel 88
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
-#EXTINF:-1 tvg-id="channel-91" tvg-name="Channel 91" tvg-logo="" group-title="PordaX",Channel 91
+#EXTINF:-1 tvg-id="channel-89" tvg-name="Channel 89" tvg-logo="" group-title="PordaX",Channel 89
 https://swapnofilx.duckdns.org/api/sonyliv/channel/sonyaath/live.m3u8
 #EXTINF:-1 tvg-id="zee-tv" tvg-name="Zee TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Zee_TV_2025.svg/330px-Zee_TV_2025.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail" group-title="PordaX",Zee TV
 https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
@@ -199,27 +195,27 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-id="cartoon-network" tvg-name="Cartoon Network" tvg-logo="https://limon-iptv-image.vercel.app/Kids/CN.png" group-title="PordaX",Cartoon Network
 https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/playlist.m3u8
-#EXTINF:-1 tvg-id="channel-101" tvg-name="Channel 101" tvg-logo="" group-title="PordaX",Channel 101
+#EXTINF:-1 tvg-id="channel-99" tvg-name="Channel 99" tvg-logo="" group-title="PordaX",Channel 99
 https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=SBAsUrxODR6nk6ktHKTpoQ&e=2090795468&scheme
-#EXTINF:-1 tvg-id="channel-102" tvg-name="Channel 102" tvg-logo="" group-title="PordaX",Channel 102
+#EXTINF:-1 tvg-id="channel-100" tvg-name="Channel 100" tvg-logo="" group-title="PordaX",Channel 100
 https://tvsen5.aynaott.com/cartoonnetwork/index.m3u8
-#EXTINF:-1 tvg-id="channel-103" tvg-name="Channel 103" tvg-logo="" group-title="PordaX",Channel 103
+#EXTINF:-1 tvg-id="channel-101" tvg-name="Channel 101" tvg-logo="" group-title="PordaX",Channel 101
 https://tvsen5.aynaott.com/cartoonnetwork/index.m3u8?e=1784102579&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=9563d33da06516fd262e9156a110a8d8
 #EXTINF:-1 tvg-id="sonic-hindi" tvg-name="Sonic Hindi" tvg-logo="https://i.imgur.com/TKhRlrR.png" group-title="PordaX",Sonic Hindi
 https://iptvcable.netlify.app/Altogether-007/Cartoon/SONIC.m3u8
-#EXTINF:-1 tvg-id="channel-105" tvg-name="Channel 105" tvg-logo="" group-title="PordaX",Channel 105
+#EXTINF:-1 tvg-id="channel-103" tvg-name="Channel 103" tvg-logo="" group-title="PordaX",Channel 103
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260
-#EXTINF:-1 tvg-id="channel-106" tvg-name="Channel 106" tvg-logo="" group-title="PordaX",Channel 106
+#EXTINF:-1 tvg-id="channel-104" tvg-name="Channel 104" tvg-logo="" group-title="PordaX",Channel 104
 https://s6.hopslan.com/disneyX/index.m3u8
-#EXTINF:-1 tvg-id="channel-107" tvg-name="Channel 107" tvg-logo="" group-title="PordaX",Channel 107
+#EXTINF:-1 tvg-id="channel-105" tvg-name="Channel 105" tvg-logo="" group-title="PordaX",Channel 105
 https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
 #EXTINF:-1 tvg-id="green-gold-tv" tvg-name="Green Gold TV" tvg-logo="https://i.imgur.com/UEg6mJd.jpg" group-title="PordaX",Green Gold TV
 https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8
 #EXTINF:-1 tvg-id="9xm" tvg-name="9XM" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/9XMHindiMusicTelevisionChannelLogo.jpg/330px-9XMHindiMusicTelevisionChannelLogo.jpg" group-title="PordaX",9XM
 https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8
-#EXTINF:-1 tvg-id="channel-110" tvg-name="Channel 110" tvg-logo="" group-title="PordaX",Channel 110
+#EXTINF:-1 tvg-id="channel-108" tvg-name="Channel 108" tvg-logo="" group-title="PordaX",Channel 108
 https://tvsen6.aynaott.com/mtv/index.m3u8
-#EXTINF:-1 tvg-id="channel-111" tvg-name="Channel 111" tvg-logo="" group-title="PordaX",Channel 111
+#EXTINF:-1 tvg-id="channel-109" tvg-name="Channel 109" tvg-logo="" group-title="PordaX",Channel 109
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="yrf-music" tvg-name="YRF Music" tvg-logo="https://limon-iptv-image.vercel.app/Music/Yrf-Music.png" group-title="PordaX",YRF Music
 https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
@@ -227,11 +223,11 @@ https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/playlist/amg01412-xia
 https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="music-india" tvg-name="MUSIC INDIA" tvg-logo="https://limon-iptv-image.vercel.app/Music/Music-India.png" group-title="PordaX",MUSIC INDIA
 https://cdn.pishow.tv/ott/live/226/master.m3u8
-#EXTINF:-1 tvg-id="channel-115" tvg-name="Channel 115" tvg-logo="" group-title="PordaX",Channel 115
+#EXTINF:-1 tvg-id="channel-113" tvg-name="Channel 113" tvg-logo="" group-title="PordaX",Channel 113
 https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="b4u-music" tvg-name="B4U Music" tvg-logo="https://limon-iptv-image.vercel.app/Music/B4U-Music.png" group-title="PordaX",B4U Music
 https://amg00877-b4unew-amg00877c3-xiaomi-in-5474.playouts.now.amagi.tv/720p/index.m3u8
-#EXTINF:-1 tvg-id="channel-117" tvg-name="Channel 117" tvg-logo="" group-title="PordaX",Channel 117
+#EXTINF:-1 tvg-id="channel-115" tvg-name="Channel 115" tvg-logo="" group-title="PordaX",Channel 115
 https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="sangeet-bangla" tvg-name="Sangeet Bangla" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sangeet%20Bangla.png" group-title="PordaX",Sangeet Bangla
 https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
@@ -243,23 +239,23 @@ https://fta.ektv.in/live/378/master.m3u8
 https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="sananda-tv" tvg-name="Sananda TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d0/Sananda_TV_Logo.jpg/330px-Sananda_TV_Logo.jpg" group-title="PordaX",Sananda TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/sanandatv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="channel-123" tvg-name="Channel 123" tvg-logo="" group-title="PordaX",Channel 123
+#EXTINF:-1 tvg-id="channel-121" tvg-name="Channel 121" tvg-logo="" group-title="PordaX",Channel 121
 https://live-stream.utkalbongo.com/utkalbongo/stream9/hls/sanandanewslive.m3u8
-#EXTINF:-1 tvg-id="channel-124" tvg-name="Channel 124" tvg-logo="" group-title="PordaX",Channel 124
+#EXTINF:-1 tvg-id="channel-122" tvg-name="Channel 122" tvg-logo="" group-title="PordaX",Channel 122
 https://iptvlive.ahmed-bd-org.workers.dev/sananda-tv-1/index.m3u8
 #EXTINF:-1 tvg-id="khushboo-bangla" tvg-name="Khushboo Bangla" tvg-logo="https://limon-iptv-image.vercel.app/IN-BD/Khushboo-Bangla.png" group-title="PordaX",Khushboo Bangla
 https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/index.m3u8
 #EXTINF:-1 tvg-id="goldmines" tvg-name="Goldmines" tvg-logo="https://dtil.tmsimg.com/assets/s143087_ld_h15_aa.png?lock=720x540" group-title="PordaX",Goldmines
 https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
-#EXTINF:-1 tvg-id="channel-127" tvg-name="Channel 127" tvg-logo="" group-title="PordaX",Channel 127
+#EXTINF:-1 tvg-id="channel-125" tvg-name="Channel 125" tvg-logo="" group-title="PordaX",Channel 125
 https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="goldmines-bollywood" tvg-name="Goldmines Bollywood" tvg-logo="https://dtil.tmsimg.com/assets/s143087_ld_h15_aa.png?lock=720x540" group-title="PordaX",Goldmines Bollywood
 https://streams.tangotv.in/GOLDMINESBOLLYWOOD/ORIGIN/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="channel-129" tvg-name="Channel 129" tvg-logo="" group-title="PordaX",Channel 129
+#EXTINF:-1 tvg-id="channel-127" tvg-name="Channel 127" tvg-logo="" group-title="PordaX",Channel 127
 https://streams.tangotv.in/GOLDMINESBOLLYWOOD/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="goldmines-movies" tvg-name="Goldmines Movies" tvg-logo="https://dtil.tmsimg.com/assets/s143087_ld_h15_aa.png?lock=720x540" group-title="PordaX",Goldmines Movies
 https://cdn.pishow.tv/ott/live/1461/master.m3u8
-#EXTINF:-1 tvg-id="channel-131" tvg-name="Channel 131" tvg-logo="" group-title="PordaX",Channel 131
+#EXTINF:-1 tvg-id="channel-129" tvg-name="Channel 129" tvg-logo="" group-title="PordaX",Channel 129
 https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="enter-tv" tvg-name="Enter TV" tvg-logo="https://i.postimg.cc/g06jByt1/entertv.jpg" group-title="PordaX",Enter TV
 https://live1.entertv.com.bd/entertv/index.fmp4.m3u8
@@ -267,37 +263,37 @@ https://live1.entertv.com.bd/entertv/index.fmp4.m3u8
 https://stream8.cinerama.uz/1041/index.m3u8
 #EXTINF:-1 tvg-id="sony-sports-ten-3-hindi" tvg-name="Sony Sports Ten 3 Hindi" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540" group-title="PordaX",Sony Sports Ten 3 Hindi
 https://r2.amml.in/sony-ten-3-hd/live.m3u8
-#EXTINF:-1 tvg-id="channel-135" tvg-name="Channel 135" tvg-logo="" group-title="PordaX",Channel 135
+#EXTINF:-1 tvg-id="channel-133" tvg-name="Channel 133" tvg-logo="" group-title="PordaX",Channel 133
 https://live.incableinternet.com/ten-sports/master.m3u8
-#EXTINF:-1 tvg-id="channel-136" tvg-name="Channel 136" tvg-logo="" group-title="PordaX",Channel 136
+#EXTINF:-1 tvg-id="channel-134" tvg-name="Channel 134" tvg-logo="" group-title="PordaX",Channel 134
 https://live.msnetworks.net/ten-sports/master.m3u8
 #EXTINF:-1 tvg-id="star-sports-1-hindi" tvg-name="Star Sports 1 Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_1_Hindi.png" group-title="PordaX",Star Sports 1 Hindi
 https://starsportshindiii.pages.dev/index.m3u8
-#EXTINF:-1 tvg-id="channel-138" tvg-name="Channel 138" tvg-logo="" group-title="PordaX",Channel 138
+#EXTINF:-1 tvg-id="channel-136" tvg-name="Channel 136" tvg-logo="" group-title="PordaX",Channel 136
 https://starsportshindiii.pages.dev/720p.m3u8
 #EXTINF:-1 tvg-id="cricket-gold" tvg-name="Cricket Gold" tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" group-title="PordaX",Cricket Gold
 https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
 #EXTINF:-1 tvg-id="dd-sports" tvg-name="DD Sports" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="PordaX",DD Sports
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
-#EXTINF:-1 tvg-id="channel-141" tvg-name="Channel 141" tvg-logo="" group-title="PordaX",Channel 141
+#EXTINF:-1 tvg-id="channel-139" tvg-name="Channel 139" tvg-logo="" group-title="PordaX",Channel 139
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
-#EXTINF:-1 tvg-id="channel-142" tvg-name="Channel 142" tvg-logo="" group-title="PordaX",Channel 142
+#EXTINF:-1 tvg-id="channel-140" tvg-name="Channel 140" tvg-logo="" group-title="PordaX",Channel 140
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index_3.m3u8
 #EXTINF:-1 tvg-id="mr-bean-hd" tvg-name="Mr Bean HD" tvg-logo="" group-title="PordaX",Mr Bean HD
 https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
-#EXTINF:-1 tvg-id="channel-144" tvg-name="Channel 144" tvg-logo="" group-title="PordaX",Channel 144
+#EXTINF:-1 tvg-id="channel-142" tvg-name="Channel 142" tvg-logo="" group-title="PordaX",Channel 142
 https://tv.kbhub.online/Cartoon/Mr-Bean-Animated.m3u8
 #EXTINF:-1 tvg-id="motu-patlu" tvg-name="Motu Patlu" tvg-logo="" group-title="PordaX",Motu Patlu
 https://183.giatvcdn.com/giatvplayout7/giatv-212241/playlist.m3u8
-#EXTINF:-1 tvg-id="channel-146" tvg-name="Channel 146" tvg-logo="" group-title="PordaX",Channel 146
+#EXTINF:-1 tvg-id="channel-144" tvg-name="Channel 144" tvg-logo="" group-title="PordaX",Channel 144
 https://live20.bozztv.com/giatvplayout7/giatv-209622/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="channel-147" tvg-name="Channel 147" tvg-logo="" group-title="PordaX",Channel 147
+#EXTINF:-1 tvg-id="channel-145" tvg-name="Channel 145" tvg-logo="" group-title="PordaX",Channel 145
 https://tv.kbhub.online/Cartoon/Motu-Patlu.m3u8
 #EXTINF:-1 tvg-id="doraemon-tv" tvg-name="Doraemon TV" tvg-logo="" group-title="PordaX",Doraemon TV
 https://183.giatvcdn.com/giatvplayout7/giatv-212251/playlist.m3u8
-#EXTINF:-1 tvg-id="channel-149" tvg-name="Channel 149" tvg-logo="" group-title="PordaX",Channel 149
+#EXTINF:-1 tvg-id="channel-147" tvg-name="Channel 147" tvg-logo="" group-title="PordaX",Channel 147
 https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="channel-150" tvg-name="Channel 150" tvg-logo="" group-title="PordaX",Channel 150
+#EXTINF:-1 tvg-id="channel-148" tvg-name="Channel 148" tvg-logo="" group-title="PordaX",Channel 148
 https://tv.kbhub.online/Cartoon/Doraemon-TV.m3u8
 #EXTINF:-1 tvg-id="hooray-kids" tvg-name="Hooray Kids" tvg-logo="" group-title="PordaX",Hooray Kids
 https://d3go3d9yw1x2sb.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-obhh0sw25szth/5cc02970-213a-4eea-af2f-6a0dc11ca3a3/0.m3u8
@@ -345,7 +341,7 @@ https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
 https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:-1 tvg-id="a-sports-hd" tvg-name="A Sports HD" tvg-logo="" group-title="PordaX",A Sports HD
 https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8
-#EXTINF:-1 tvg-id="channel-174" tvg-name="Channel 174" tvg-logo="" group-title="PordaX",Channel 174
+#EXTINF:-1 tvg-id="channel-172" tvg-name="Channel 172" tvg-logo="" group-title="PordaX",Channel 172
 https://playztv-apps.pages.dev/a-sports/index.m3u8
 #EXTINF:-1 tvg-id="ptv-sports" tvg-name="PTV Sports" tvg-logo="" group-title="PordaX",PTV Sports
 https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8
@@ -355,11 +351,11 @@ https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlistR1080
 https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="a-spor" tvg-name="A Spor" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="PordaX",A Spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1 tvg-id="channel-179" tvg-name="Channel 179" tvg-logo="" group-title="PordaX",Channel 179
+#EXTINF:-1 tvg-id="channel-177" tvg-name="Channel 177" tvg-logo="" group-title="PordaX",Channel 177
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8
 #EXTINF:-1 tvg-id="willow-cricket-2-hd" tvg-name="Willow Cricket 2 HD" tvg-logo="" group-title="PordaX",Willow Cricket 2 HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8
-#EXTINF:-1 tvg-id="channel-181" tvg-name="Channel 181" tvg-logo="" group-title="PordaX",Channel 181
+#EXTINF:-1 tvg-id="channel-179" tvg-name="Channel 179" tvg-logo="" group-title="PordaX",Channel 179
 https://swapnofilx.duckdns.org/api/sports-channels/willow/live.m3u8
 #EXTINF:-1 tvg-id="willow-cricket-hd" tvg-name="Willow Cricket HD" tvg-logo="" group-title="PordaX",Willow Cricket HD
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
@@ -367,7 +363,7 @@ https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
 https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 #EXTINF:-1 tvg-id="fox-sports" tvg-name="Fox Sports" tvg-logo="" group-title="PordaX",Fox Sports
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
-#EXTINF:-1 tvg-id="channel-185" tvg-name="Channel 185" tvg-logo="" group-title="PordaX",Channel 185
+#EXTINF:-1 tvg-id="channel-183" tvg-name="Channel 183" tvg-logo="" group-title="PordaX",Channel 183
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports720p.m3u8
 #EXTINF:-1 tvg-id="bein-sports-xtra" tvg-name="beIN SPORTS XTRA" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="PordaX",beIN SPORTS XTRA
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
