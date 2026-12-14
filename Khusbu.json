@@ -2,8 +2,8 @@
   "website": "https://nexflixtv.lovable.app/",
   "watch_pages_found": 216,
   "watch_pages_scanned": 216,
-  "network_resources_seen": 1985,
-  "total_playlist_candidates": 483,
+  "network_resources_seen": 2050,
+  "total_playlist_candidates": 480,
   "results": [
     {
       "channel": "Ananda TV\n\nBangladesh",
@@ -15,8 +15,8 @@
     {
       "channel": "Channel 1\n\nBangladesh",
       "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8",
-      "http_status": 206,
-      "content_type": "application/vnd.apple.mpegurl",
+      "http_status": 500,
+      "content_type": "text/html",
       "final_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8"
     },
     {
@@ -77,24 +77,24 @@
     },
     {
       "channel": "&TV\n\nIndian Entertainment",
-      "url": "https://3f56f997.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/fefcf949-8ace-454b-bd5e-3b2be8c1df04/1.m3u8",
+      "url": "https://3f56f997.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/3468cda4-1116-4386-a8e7-23f87acf58ee/1.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://3f56f997.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/fefcf949-8ace-454b-bd5e-3b2be8c1df04/1.m3u8"
+      "final_url": "https://3f56f997.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/3468cda4-1116-4386-a8e7-23f87acf58ee/1.m3u8"
     },
     {
       "channel": "&TV\n\nIndian Entertainment",
-      "url": "https://3f56f997.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/fefcf949-8ace-454b-bd5e-3b2be8c1df04/5.m3u8",
+      "url": "https://3f56f997.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/3468cda4-1116-4386-a8e7-23f87acf58ee/5.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://3f56f997.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/fefcf949-8ace-454b-bd5e-3b2be8c1df04/5.m3u8"
+      "final_url": "https://3f56f997.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/3468cda4-1116-4386-a8e7-23f87acf58ee/5.m3u8"
     },
     {
       "channel": "&TV\n\nIndian Entertainment",
-      "url": "https://3f56f997.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/fefcf949-8ace-454b-bd5e-3b2be8c1df04/6.m3u8",
+      "url": "https://3f56f997.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/3468cda4-1116-4386-a8e7-23f87acf58ee/6.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://3f56f997.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/fefcf949-8ace-454b-bd5e-3b2be8c1df04/6.m3u8"
+      "final_url": "https://3f56f997.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/3468cda4-1116-4386-a8e7-23f87acf58ee/6.m3u8"
     },
     {
       "channel": "&TV\n\nIndian Entertainment",
@@ -105,45 +105,45 @@
     },
     {
       "channel": "AMC Thrillers\n\nInternational",
-      "url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/c8f04a6e-012f-482b-9c6a-84ebfa00de5e/0.m3u8",
+      "url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/cb78030d-2fac-4dcc-bbae-f5482a25adf3/0.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/c8f04a6e-012f-482b-9c6a-84ebfa00de5e/0.m3u8"
+      "final_url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/cb78030d-2fac-4dcc-bbae-f5482a25adf3/0.m3u8"
     },
     {
       "channel": "AMC Thrillers\n\nInternational",
-      "url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/c8f04a6e-012f-482b-9c6a-84ebfa00de5e/1.m3u8",
+      "url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/cb78030d-2fac-4dcc-bbae-f5482a25adf3/1.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/c8f04a6e-012f-482b-9c6a-84ebfa00de5e/1.m3u8"
+      "final_url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/cb78030d-2fac-4dcc-bbae-f5482a25adf3/1.m3u8"
     },
     {
       "channel": "AMC Thrillers\n\nInternational",
-      "url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/c8f04a6e-012f-482b-9c6a-84ebfa00de5e/2.m3u8",
+      "url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/cb78030d-2fac-4dcc-bbae-f5482a25adf3/2.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/c8f04a6e-012f-482b-9c6a-84ebfa00de5e/2.m3u8"
+      "final_url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/cb78030d-2fac-4dcc-bbae-f5482a25adf3/2.m3u8"
     },
     {
       "channel": "AMC Thrillers\n\nInternational",
-      "url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/c8f04a6e-012f-482b-9c6a-84ebfa00de5e/3.m3u8",
+      "url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/cb78030d-2fac-4dcc-bbae-f5482a25adf3/3.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/c8f04a6e-012f-482b-9c6a-84ebfa00de5e/3.m3u8"
+      "final_url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/cb78030d-2fac-4dcc-bbae-f5482a25adf3/3.m3u8"
     },
     {
       "channel": "AMC Thrillers\n\nInternational",
-      "url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/c8f04a6e-012f-482b-9c6a-84ebfa00de5e/4.m3u8",
+      "url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/cb78030d-2fac-4dcc-bbae-f5482a25adf3/4.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/c8f04a6e-012f-482b-9c6a-84ebfa00de5e/4.m3u8"
+      "final_url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/cb78030d-2fac-4dcc-bbae-f5482a25adf3/4.m3u8"
     },
     {
       "channel": "AMC Thrillers\n\nInternational",
-      "url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/c8f04a6e-012f-482b-9c6a-84ebfa00de5e/5.m3u8",
+      "url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/cb78030d-2fac-4dcc-bbae-f5482a25adf3/5.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/c8f04a6e-012f-482b-9c6a-84ebfa00de5e/5.m3u8"
+      "final_url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/cb78030d-2fac-4dcc-bbae-f5482a25adf3/5.m3u8"
     },
     {
       "channel": "AMC Thrillers\n\nInternational",
@@ -161,10 +161,10 @@
     },
     {
       "channel": "Bahrain Quran\n\nReligious",
-      "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/chunklist_w1924274331_b2487000.m3u8",
+      "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/chunklist_w819313000_b2487000.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/chunklist_w1924274331_b2487000.m3u8"
+      "final_url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/chunklist_w819313000_b2487000.m3u8"
     },
     {
       "channel": "Bahrain Quran\n\nReligious",
@@ -175,10 +175,10 @@
     },
     {
       "channel": "Bahrain Sports 2\n\nSports",
-      "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/chunklist_w762883923_b2487000.m3u8",
+      "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/chunklist_w2084216687_b2487000.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/chunklist_w762883923_b2487000.m3u8"
+      "final_url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/chunklist_w2084216687_b2487000.m3u8"
     },
     {
       "channel": "Bahrain Sports 2\n\nSports",
@@ -189,10 +189,10 @@
     },
     {
       "channel": "Bahrain Sports 1\n\nSports",
-      "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/chunklist_w463223245_b1307000.m3u8",
+      "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/chunklist_w1552258998_b1307000.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/chunklist_w463223245_b1307000.m3u8"
+      "final_url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/chunklist_w1552258998_b1307000.m3u8"
     },
     {
       "channel": "Bahrain Sports 1\n\nSports",
@@ -203,45 +203,45 @@
     },
     {
       "channel": "AMC Presents\n\nInternational",
-      "url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/87abb9bc-aeb7-41ba-869c-b657636e62a5/0.m3u8",
+      "url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/199c1f10-8fe3-484d-8dda-1b2a0cc63f5a/0.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/87abb9bc-aeb7-41ba-869c-b657636e62a5/0.m3u8"
+      "final_url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/199c1f10-8fe3-484d-8dda-1b2a0cc63f5a/0.m3u8"
     },
     {
       "channel": "AMC Presents\n\nInternational",
-      "url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/87abb9bc-aeb7-41ba-869c-b657636e62a5/1.m3u8",
+      "url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/199c1f10-8fe3-484d-8dda-1b2a0cc63f5a/1.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/87abb9bc-aeb7-41ba-869c-b657636e62a5/1.m3u8"
+      "final_url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/199c1f10-8fe3-484d-8dda-1b2a0cc63f5a/1.m3u8"
     },
     {
       "channel": "AMC Presents\n\nInternational",
-      "url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/87abb9bc-aeb7-41ba-869c-b657636e62a5/2.m3u8",
+      "url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/199c1f10-8fe3-484d-8dda-1b2a0cc63f5a/2.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/87abb9bc-aeb7-41ba-869c-b657636e62a5/2.m3u8"
+      "final_url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/199c1f10-8fe3-484d-8dda-1b2a0cc63f5a/2.m3u8"
     },
     {
       "channel": "AMC Presents\n\nInternational",
-      "url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/87abb9bc-aeb7-41ba-869c-b657636e62a5/3.m3u8",
+      "url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/199c1f10-8fe3-484d-8dda-1b2a0cc63f5a/3.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/87abb9bc-aeb7-41ba-869c-b657636e62a5/3.m3u8"
+      "final_url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/199c1f10-8fe3-484d-8dda-1b2a0cc63f5a/3.m3u8"
     },
     {
       "channel": "AMC Presents\n\nInternational",
-      "url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/87abb9bc-aeb7-41ba-869c-b657636e62a5/4.m3u8",
+      "url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/199c1f10-8fe3-484d-8dda-1b2a0cc63f5a/4.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/87abb9bc-aeb7-41ba-869c-b657636e62a5/4.m3u8"
+      "final_url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/199c1f10-8fe3-484d-8dda-1b2a0cc63f5a/4.m3u8"
     },
     {
       "channel": "AMC Presents\n\nInternational",
-      "url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/87abb9bc-aeb7-41ba-869c-b657636e62a5/5.m3u8",
+      "url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/199c1f10-8fe3-484d-8dda-1b2a0cc63f5a/5.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/87abb9bc-aeb7-41ba-869c-b657636e62a5/5.m3u8"
+      "final_url": "https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/199c1f10-8fe3-484d-8dda-1b2a0cc63f5a/5.m3u8"
     },
     {
       "channel": "AMC Presents\n\nInternational",
@@ -252,10 +252,10 @@
     },
     {
       "channel": "Afarin TV\n\nKids",
-      "url": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/main_stream.m3u8?s=f986b0212fa3b3760d434a56",
+      "url": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/main_stream.m3u8?s=84d82237d87eff5f991059fc",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/main_stream.m3u8?s=f986b0212fa3b3760d434a56"
+      "final_url": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/main_stream.m3u8?s=84d82237d87eff5f991059fc"
     },
     {
       "channel": "Afarin TV\n\nKids",
@@ -294,38 +294,38 @@
     },
     {
       "channel": "Autentic History\n\nDocumentaries",
-      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/9786ce3b-125b-4b2a-ae59-be5c3fed979a/0.m3u8",
+      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/93bc9793-0f1f-4ffd-8847-a388c624433a/0.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/9786ce3b-125b-4b2a-ae59-be5c3fed979a/0.m3u8"
+      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/93bc9793-0f1f-4ffd-8847-a388c624433a/0.m3u8"
     },
     {
       "channel": "Autentic History\n\nDocumentaries",
-      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/9786ce3b-125b-4b2a-ae59-be5c3fed979a/1.m3u8",
+      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/93bc9793-0f1f-4ffd-8847-a388c624433a/1.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/9786ce3b-125b-4b2a-ae59-be5c3fed979a/1.m3u8"
+      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/93bc9793-0f1f-4ffd-8847-a388c624433a/1.m3u8"
     },
     {
       "channel": "Autentic History\n\nDocumentaries",
-      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/9786ce3b-125b-4b2a-ae59-be5c3fed979a/2.m3u8",
+      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/93bc9793-0f1f-4ffd-8847-a388c624433a/2.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/9786ce3b-125b-4b2a-ae59-be5c3fed979a/2.m3u8"
+      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/93bc9793-0f1f-4ffd-8847-a388c624433a/2.m3u8"
     },
     {
       "channel": "Autentic History\n\nDocumentaries",
-      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/9786ce3b-125b-4b2a-ae59-be5c3fed979a/3.m3u8",
+      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/93bc9793-0f1f-4ffd-8847-a388c624433a/3.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/9786ce3b-125b-4b2a-ae59-be5c3fed979a/3.m3u8"
+      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/93bc9793-0f1f-4ffd-8847-a388c624433a/3.m3u8"
     },
     {
       "channel": "Autentic History\n\nDocumentaries",
-      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/9786ce3b-125b-4b2a-ae59-be5c3fed979a/4.m3u8",
+      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/93bc9793-0f1f-4ffd-8847-a388c624433a/4.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/9786ce3b-125b-4b2a-ae59-be5c3fed979a/4.m3u8"
+      "final_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/93bc9793-0f1f-4ffd-8847-a388c624433a/4.m3u8"
     },
     {
       "channel": "Autentic History\n\nDocumentaries",
@@ -343,24 +343,24 @@
     },
     {
       "channel": "ACE TV Sports\n\nSports",
-      "url": "https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13ce17d5544b00a681b34dbbe51b07753938117da7e2e89b08967312b0f099e0b5ae1a85bc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6133afe758a64dab7d867ab0061a7ff75da9364e777988ce51/111/1280x720_2500000/index.m3u8",
+      "url": "https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584cd139e67a5643eb5a235065d4e844ac7704c49d5b8f7a2096a5df346d7a535ecc5e58b4f13cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee48006d003bb211ee6b2be8e1891b3e8327a0a1018e83656725d/98/1280x720_2500000/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13ce17d5544b00a681b34dbbe51b07753938117da7e2e89b08967312b0f099e0b5ae1a85bc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6133afe758a64dab7d867ab0061a7ff75da9364e777988ce51/111/1280x720_2500000/index.m3u8"
+      "final_url": "https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584cd139e67a5643eb5a235065d4e844ac7704c49d5b8f7a2096a5df346d7a535ecc5e58b4f13cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee48006d003bb211ee6b2be8e1891b3e8327a0a1018e83656725d/98/1280x720_2500000/index.m3u8"
     },
     {
       "channel": "ACE TV Sports\n\nSports",
-      "url": "https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13ce17d5544b00a681b34dbbe51b07753938117da7e2e89b08967312b0f099e0b5ae1a85bc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6133afe758a64dab7d867ab0061a7ff75da9364e777988ce51/111/1920x1080_3500000/index.m3u8",
+      "url": "https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584cd139e67a5643eb5a235065d4e844ac7704c49d5b8f7a2096a5df346d7a535ecc5e58b4f13cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee48006d003bb211ee6b2be8e1891b3e8327a0a1018e83656725d/98/1920x1080_3500000/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13ce17d5544b00a681b34dbbe51b07753938117da7e2e89b08967312b0f099e0b5ae1a85bc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6133afe758a64dab7d867ab0061a7ff75da9364e777988ce51/111/1920x1080_3500000/index.m3u8"
+      "final_url": "https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584cd139e67a5643eb5a235065d4e844ac7704c49d5b8f7a2096a5df346d7a535ecc5e58b4f13cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee48006d003bb211ee6b2be8e1891b3e8327a0a1018e83656725d/98/1920x1080_3500000/index.m3u8"
     },
     {
       "channel": "ACE TV Sports\n\nSports",
-      "url": "https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13ce17d5544b00a681b34dbbe51b07753938117da7e2e89b08967312b0f099e0b5ae1a85bc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6133afe758a64dab7d867ab0061a7ff75da9364e777988ce51/111/640x360_1000000/index.m3u8",
+      "url": "https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584cd139e67a5643eb5a235065d4e844ac7704c49d5b8f7a2096a5df346d7a535ecc5e58b4f13cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee48006d003bb211ee6b2be8e1891b3e8327a0a1018e83656725d/98/640x360_1000000/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac13ce17d5544b00a681b34dbbe51b07753938117da7e2e89b08967312b0f099e0b5ae1a85bc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6133afe758a64dab7d867ab0061a7ff75da9364e777988ce51/111/640x360_1000000/index.m3u8"
+      "final_url": "https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584cd139e67a5643eb5a235065d4e844ac7704c49d5b8f7a2096a5df346d7a535ecc5e58b4f13cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee48006d003bb211ee6b2be8e1891b3e8327a0a1018e83656725d/98/640x360_1000000/index.m3u8"
     },
     {
       "channel": "ACE TV Sports\n\nSports",
@@ -370,7 +370,7 @@
       "final_url": "https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/playlist.m3u8"
     },
     {
-      "channel": "CGTN Documentary\n\nDocumentaries",
+      "channel": "BBC Earth\n\nDocumentaries",
       "url": "https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/1080p-en-cc/index.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
@@ -382,13 +382,6 @@
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/240p-en-cc/index.m3u8"
-    },
-    {
-      "channel": "BBC Earth\n\nDocumentaries",
-      "url": "https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/720p-en-cc/index.m3u8",
-      "http_status": 206,
-      "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/720p-en-cc/index.m3u8"
     },
     {
       "channel": "BBC Earth\n\nDocumentaries",
@@ -406,59 +399,59 @@
     },
     {
       "channel": "Action Hollywood Movies\n\nInternational",
-      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac138b3295740b1596c1b34dbbe51b07753938117827d7b83b0dc673c2b5a0ccd095ae2a05ac1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6834afe754a74dab7dd1db718d8aff2f540c7afd98966212c7/186/1280x720_2657600/index.m3u8",
+      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584c846de62c0142bf5a235065d4e844ac7704c49d0382292a96a88c623d750e5dce085ce2a33cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880c62822e7928c06c75692590d44d7565df29b0af829c89a12f/122/1280x720_2657600/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac138b3295740b1596c1b34dbbe51b07753938117827d7b83b0dc673c2b5a0ccd095ae2a05ac1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6834afe754a74dab7dd1db718d8aff2f540c7afd98966212c7/186/1280x720_2657600/index.m3u8"
+      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584c846de62c0142bf5a235065d4e844ac7704c49d0382292a96a88c623d750e5dce085ce2a33cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880c62822e7928c06c75692590d44d7565df29b0af829c89a12f/122/1280x720_2657600/index.m3u8"
     },
     {
       "channel": "Action Hollywood Movies\n\nInternational",
-      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac138b3295740b1596c1b34dbbe51b07753938117827d7b83b0dc673c2b5a0ccd095ae2a05ac1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6834afe754a74dab7dd1db718d8aff2f540c7afd98966212c7/186/1920x1080_4716800/index.m3u8",
+      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584c846de62c0142bf5a235065d4e844ac7704c49d0382292a96a88c623d750e5dce085ce2a33cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880c62822e7928c06c75692590d44d7565df29b0af829c89a12f/122/1920x1080_4716800/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac138b3295740b1596c1b34dbbe51b07753938117827d7b83b0dc673c2b5a0ccd095ae2a05ac1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6834afe754a74dab7dd1db718d8aff2f540c7afd98966212c7/186/1920x1080_4716800/index.m3u8"
+      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584c846de62c0142bf5a235065d4e844ac7704c49d0382292a96a88c623d750e5dce085ce2a33cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880c62822e7928c06c75692590d44d7565df29b0af829c89a12f/122/1920x1080_4716800/index.m3u8"
     },
     {
       "channel": "Action Hollywood Movies\n\nInternational",
-      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac138b3295740b1596c1b34dbbe51b07753938117827d7b83b0dc673c2b5a0ccd095ae2a05ac1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6834afe754a74dab7dd1db718d8aff2f540c7afd98966212c7/186/640x360_1020800/index.m3u8",
+      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584c846de62c0142bf5a235065d4e844ac7704c49d0382292a96a88c623d750e5dce085ce2a33cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880c62822e7928c06c75692590d44d7565df29b0af829c89a12f/122/640x360_1020800/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac138b3295740b1596c1b34dbbe51b07753938117827d7b83b0dc673c2b5a0ccd095ae2a05ac1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6834afe754a74dab7dd1db718d8aff2f540c7afd98966212c7/186/640x360_1020800/index.m3u8"
+      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584c846de62c0142bf5a235065d4e844ac7704c49d0382292a96a88c623d750e5dce085ce2a33cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880c62822e7928c06c75692590d44d7565df29b0af829c89a12f/122/640x360_1020800/index.m3u8"
     },
     {
       "channel": "Action Hollywood Movies\n\nInternational",
-      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac138b3295740b1596c1b34dbbe51b07753938117827d7b83b0dc673c2b5a0ccd095ae2a05ac1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6834afe754a74dab7dd1db718d8aff2f540c7afd98966212c7/186/848x480_1249600/index.m3u8",
+      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584c846de62c0142bf5a235065d4e844ac7704c49d0382292a96a88c623d750e5dce085ce2a33cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880c62822e7928c06c75692590d44d7565df29b0af829c89a12f/122/848x480_1249600/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac138b3295740b1596c1b34dbbe51b07753938117827d7b83b0dc673c2b5a0ccd095ae2a05ac1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6834afe754a74dab7dd1db718d8aff2f540c7afd98966212c7/186/848x480_1249600/index.m3u8"
+      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584c846de62c0142bf5a235065d4e844ac7704c49d0382292a96a88c623d750e5dce085ce2a33cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880c62822e7928c06c75692590d44d7565df29b0af829c89a12f/122/848x480_1249600/index.m3u8"
     },
     {
       "channel": "Action Hollywood Movies\n\nBackup",
-      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac16de52c0147b05b6c1b34dbbe08b0775393811782762a88b0d4346c75590996580ce7a75dc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6433afe71fa24dab7def76be21f644beb900ccdc3e7f427904/141/1280x720_2657600/index.m3u8",
+      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584c863fe02b0147eb51235065d4eb44ac7704c49d0382292a96a88c623d750e5dce085ce2a33cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee78cbe5197e3183838d1760b75f80fd23932e6d9eb277bc2a0/5/1280x720_2657600/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac16de52c0147b05b6c1b34dbbe08b0775393811782762a88b0d4346c75590996580ce7a75dc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6433afe71fa24dab7def76be21f644beb900ccdc3e7f427904/141/1280x720_2657600/index.m3u8"
+      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584c863fe02b0147eb51235065d4eb44ac7704c49d0382292a96a88c623d750e5dce085ce2a33cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee78cbe5197e3183838d1760b75f80fd23932e6d9eb277bc2a0/5/1280x720_2657600/index.m3u8"
     },
     {
       "channel": "Action Hollywood Movies\n\nBackup",
-      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac16de52c0147b05b6c1b34dbbe08b0775393811782762a88b0d4346c75590996580ce7a75dc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6433afe71fa24dab7def76be21f644beb900ccdc3e7f427904/141/1920x1080_4716800/index.m3u8",
+      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584c863fe02b0147eb51235065d4eb44ac7704c49d0382292a96a88c623d750e5dce085ce2a33cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee78cbe5197e3183838d1760b75f80fd23932e6d9eb277bc2a0/5/1920x1080_4716800/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac16de52c0147b05b6c1b34dbbe08b0775393811782762a88b0d4346c75590996580ce7a75dc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6433afe71fa24dab7def76be21f644beb900ccdc3e7f427904/141/1920x1080_4716800/index.m3u8"
+      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584c863fe02b0147eb51235065d4eb44ac7704c49d0382292a96a88c623d750e5dce085ce2a33cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee78cbe5197e3183838d1760b75f80fd23932e6d9eb277bc2a0/5/1920x1080_4716800/index.m3u8"
     },
     {
       "channel": "Action Hollywood Movies\n\nBackup",
-      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac16de52c0147b05b6c1b34dbbe08b0775393811782762a88b0d4346c75590996580ce7a75dc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6433afe71fa24dab7def76be21f644beb900ccdc3e7f427904/141/640x360_1020800/index.m3u8",
+      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584c863fe02b0147eb51235065d4eb44ac7704c49d0382292a96a88c623d750e5dce085ce2a33cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee78cbe5197e3183838d1760b75f80fd23932e6d9eb277bc2a0/5/640x360_1020800/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac16de52c0147b05b6c1b34dbbe08b0775393811782762a88b0d4346c75590996580ce7a75dc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6433afe71fa24dab7def76be21f644beb900ccdc3e7f427904/141/640x360_1020800/index.m3u8"
+      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584c863fe02b0147eb51235065d4eb44ac7704c49d0382292a96a88c623d750e5dce085ce2a33cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee78cbe5197e3183838d1760b75f80fd23932e6d9eb277bc2a0/5/640x360_1020800/index.m3u8"
     },
     {
       "channel": "Action Hollywood Movies\n\nBackup",
-      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac16de52c0147b05b6c1b34dbbe08b0775393811782762a88b0d4346c75590996580ce7a75dc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6433afe71fa24dab7def76be21f644beb900ccdc3e7f427904/141/848x480_1249600/index.m3u8",
+      "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584c863fe02b0147eb51235065d4eb44ac7704c49d0382292a96a88c623d750e5dce085ce2a33cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee78cbe5197e3183838d1760b75f80fd23932e6d9eb277bc2a0/5/848x480_1249600/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac16de52c0147b05b6c1b34dbbe08b0775393811782762a88b0d4346c75590996580ce7a75dc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cba0f6433afe71fa24dab7def76be21f644beb900ccdc3e7f427904/141/848x480_1249600/index.m3u8"
+      "final_url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584c863fe02b0147eb51235065d4eb44ac7704c49d0382292a96a88c623d750e5dce085ce2a33cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee78cbe5197e3183838d1760b75f80fd23932e6d9eb277bc2a0/5/848x480_1249600/index.m3u8"
     },
     {
       "channel": "LooLoo Kids TV\n\nKids",
@@ -469,38 +462,38 @@
     },
     {
       "channel": "LooLoo Kids TV\n\nKids",
-      "url": "https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139b02a5415b00f3e1b34dbbe51b07753938117d9787ad9b08e34387e0f5f9a5c5ab4a95cc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cbb0962822e7e79c76c7593d82c73ab3246977dac9da084336816/72/1280x720_3000140/index.m3u8",
+      "url": "https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584cdd3fe32a5241be5e235065d4e844ac7704c49d5b8f2c2e96addf673a2c590ecc5b54e4a63cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880868822e1a27c06c75b1f368db49e693998345041569ff7532/168/1280x720_3000140/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139b02a5415b00f3e1b34dbbe51b07753938117d9787ad9b08e34387e0f5f9a5c5ab4a95cc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cbb0962822e7e79c76c7593d82c73ab3246977dac9da084336816/72/1280x720_3000140/index.m3u8"
+      "final_url": "https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584cdd3fe32a5241be5e235065d4e844ac7704c49d5b8f2c2e96addf673a2c590ecc5b54e4a63cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880868822e1a27c06c75b1f368db49e693998345041569ff7532/168/1280x720_3000140/index.m3u8"
     },
     {
       "channel": "LooLoo Kids TV\n\nKids",
-      "url": "https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139b02a5415b00f3e1b34dbbe51b07753938117d9787ad9b08e34387e0f5f9a5c5ab4a95cc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cbb0962822e7e79c76c7593d82c73ab3246977dac9da084336816/72/1920x1080_5129264/index.m3u8",
+      "url": "https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584cdd3fe32a5241be5e235065d4e844ac7704c49d5b8f2c2e96addf673a2c590ecc5b54e4a63cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880868822e1a27c06c75b1f368db49e693998345041569ff7532/168/1920x1080_5129264/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139b02a5415b00f3e1b34dbbe51b07753938117d9787ad9b08e34387e0f5f9a5c5ab4a95cc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cbb0962822e7e79c76c7593d82c73ab3246977dac9da084336816/72/1920x1080_5129264/index.m3u8"
+      "final_url": "https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584cdd3fe32a5241be5e235065d4e844ac7704c49d5b8f2c2e96addf673a2c590ecc5b54e4a63cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880868822e1a27c06c75b1f368db49e693998345041569ff7532/168/1920x1080_5129264/index.m3u8"
     },
     {
       "channel": "LooLoo Kids TV\n\nKids",
-      "url": "https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139b02a5415b00f3e1b34dbbe51b07753938117d9787ad9b08e34387e0f5f9a5c5ab4a95cc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cbb0962822e7e79c76c7593d82c73ab3246977dac9da084336816/72/640x360_1442883/index.m3u8",
+      "url": "https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584cdd3fe32a5241be5e235065d4e844ac7704c49d5b8f2c2e96addf673a2c590ecc5b54e4a63cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880868822e1a27c06c75b1f368db49e693998345041569ff7532/168/640x360_1442883/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139b02a5415b00f3e1b34dbbe51b07753938117d9787ad9b08e34387e0f5f9a5c5ab4a95cc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cbb0962822e7e79c76c7593d82c73ab3246977dac9da084336816/72/640x360_1442883/index.m3u8"
+      "final_url": "https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584cdd3fe32a5241be5e235065d4e844ac7704c49d5b8f2c2e96addf673a2c590ecc5b54e4a63cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880868822e1a27c06c75b1f368db49e693998345041569ff7532/168/640x360_1442883/index.m3u8"
     },
     {
       "channel": "LooLoo Kids TV\n\nKids",
-      "url": "https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139b02a5415b00f3e1b34dbbe51b07753938117d9787ad9b08e34387e0f5f9a5c5ab4a95cc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cbb0962822e7e79c76c7593d82c73ab3246977dac9da084336816/72/854x480_1478083/index.m3u8",
+      "url": "https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584cdd3fe32a5241be5e235065d4e844ac7704c49d5b8f2c2e96addf673a2c590ecc5b54e4a63cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880868822e1a27c06c75b1f368db49e693998345041569ff7532/168/854x480_1478083/index.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb563f007f707b8f9fcd2167d3f362dba65928d80b6c852a6ab454876da91e588eac8d9ab30ea778149719b1670e74412c278b458b1b5495a523ec4e317f106a999ea20881db4d54e7c70e282aa3194f07af4c4ccf20502597ba4c4ac139b02a5415b00f3e1b34dbbe51b07753938117d9787ad9b08e34387e0f5f9a5c5ab4a95cc1afdb757d09976c83367af04c57dae71c909049ef90b71fcf07d335d33ca7a08efaf38d564ba3499429ed261d50625c94856b9aca5cccbad0096bda19a0216fd6235837bece1ea63edb6f7b3a30ab5d5f59a1a82884723eb801d76c8c39896aad069de0248b80b4c54b4d35a58b0e2f77e0ad98dbaa6e73916ff5b7f19d6b24cfc9422c0e894cc832273da7f8c93f8dd75ac3e574cbe73f5d1bc8834a9698fdd2bde0cd799d23cbd5fdd76811192d5754f43ac8ff41d227c860d2a75146784857a68e5ad48cbb0962822e7e79c76c7593d82c73ab3246977dac9da084336816/72/854x480_1478083/index.m3u8"
+      "final_url": "https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02757-loolookids-llkdefast-rakutende/cb5138007971639092c32162d9d33bdd844c3bdd0b61cb3071aa448f1dc01e5295c0a89da803ff20549970d865137d201d27974cb92953bc873eb754377b09779c88c1239bc64f5cadd90d2a3ad02b4800bc570ad526543c8abf584cdd3fe32a5241be5e235065d4e844ac7704c49d5b8f2c2e96addf673a2c590ecc5b54e4a63cf3c5c9659423a1939b2e2df63d7882dc1b8d8148abe3900ada16c554d92eafec81ab4ec44fb4bb5ed708f020011803709c927090c827d690fa3b7ff4f94f379d901d07d37e6c1cffdf70df3d04df87c5b57cef8420936934ba4fbb478d338b6ca533a68b658da2a1d64e4d38eb91153167e8ddf1dba0751fb468eebaa9c52b2aa6a0403107e87dc82e2e0f95ffe01d908c40c5e16dd6e2293e30d29e489ed2e3d1bff0be4b9a24d8cebbcd6e1500305270e137c7b664d53cc502c18c7405595e4fb99545cee5880868822e1a27c06c75b1f368db49e693998345041569ff7532/168/854x480_1478083/index.m3u8"
     },
     {
       "channel": "Al Wafa Tarim TV\n\nReligious",
       "url": "https://ammedia.siar.us/ammedia/live/playlist.m3u8",
-      "http_status": 206,
-      "content_type": "text/plain",
-      "final_url": "https://ammedia.siar.us/ammedia/live/playlist.m3u8"
+      "http_status": "ERROR",
+      "content_type": "",
+      "error": "HTTPSConnectionPool(host='ammedia.siar.us', port=443): Max retries exceeded with url: /ammedia/live/playlist.m3u8 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] cert"
     },
     {
       "channel": "Artflix Movie Classics\n\nInternational",
@@ -539,10 +532,10 @@
     },
     {
       "channel": "Channel S UK\n\nBangladesh",
-      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/live-orgin/chsukoff.stream/chunks.m3u8?nimblesessionid=1381146970",
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/live-orgin/chsukoff.stream/chunks.m3u8?nimblesessionid=1383517696",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/live-orgin/chsukoff.stream/chunks.m3u8?nimblesessionid=1381146970"
+      "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/live-orgin/chsukoff.stream/chunks.m3u8?nimblesessionid=1383517696"
     },
     {
       "channel": "Channel S UK\n\nBangladesh",
@@ -553,38 +546,24 @@
     },
     {
       "channel": "Amar Bangla Digital\n\nBackup",
-      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/amardigital.stream/live-orgin/amardigital.stream/chunks.m3u8?nimblesessionid=1381162960",
-      "http_status": 200,
-      "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/amardigital.stream/live-orgin/amardigital.stream/chunks.m3u8?nimblesessionid=1381162960"
-    },
-    {
-      "channel": "Amar Bangla Digital\n\nBackup",
       "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/amardigital.stream/playlist.m3u8",
-      "http_status": 200,
-      "content_type": "application/vnd.apple.mpegurl",
+      "http_status": 404,
+      "content_type": "text/html",
       "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/amardigital.stream/playlist.m3u8"
     },
     {
       "channel": "Biswa Bangla 24\n\nBangladesh",
-      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/biswabanglatv.stream/live-orgin/biswabanglatv.stream/chunks.m3u8?nimblesessionid=1381146356",
-      "http_status": 200,
-      "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/biswabanglatv.stream/live-orgin/biswabanglatv.stream/chunks.m3u8?nimblesessionid=1381146356"
-    },
-    {
-      "channel": "Biswa Bangla 24\n\nBangladesh",
       "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8",
-      "http_status": 200,
-      "content_type": "application/vnd.apple.mpegurl",
+      "http_status": 404,
+      "content_type": "text/html",
       "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8"
     },
     {
       "channel": "Channel S\n\nBangladesh",
-      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/chunks.m3u8?nimblesessionid=1381146876",
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/chunks.m3u8?nimblesessionid=1383517606",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/chunks.m3u8?nimblesessionid=1381146876"
+      "final_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/chunks.m3u8?nimblesessionid=1383517606"
     },
     {
       "channel": "Channel S\n\nBangladesh",
@@ -595,10 +574,10 @@
     },
     {
       "channel": "ATN Bangla UK\n\nBangladesh",
-      "url": "https://app.ncare.live/live-orgin/atnbanglauk-off.stream/live-orgin/atnbanglauk-off.stream/chunks.m3u8?nimblesessionid=1381145884",
+      "url": "https://app.ncare.live/live-orgin/atnbanglauk-off.stream/live-orgin/atnbanglauk-off.stream/chunks.m3u8?nimblesessionid=1383516505",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://app.ncare.live/live-orgin/atnbanglauk-off.stream/live-orgin/atnbanglauk-off.stream/chunks.m3u8?nimblesessionid=1381145884"
+      "final_url": "https://app.ncare.live/live-orgin/atnbanglauk-off.stream/live-orgin/atnbanglauk-off.stream/chunks.m3u8?nimblesessionid=1383516505"
     },
     {
       "channel": "ATN Bangla UK\n\nBangladesh",
@@ -617,8 +596,8 @@
     {
       "channel": "Ayna TV\n\nBangladesh",
       "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8",
-      "http_status": 206,
-      "content_type": "application/vnd.apple.mpegurl",
+      "http_status": 500,
+      "content_type": "",
       "final_url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8"
     },
     {
@@ -638,8 +617,8 @@
     {
       "channel": "Channel I\n\nBangladesh",
       "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/tracks-v1a1/mono.m3u8",
-      "http_status": 500,
-      "content_type": "text/html",
+      "http_status": 206,
+      "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/tracks-v1a1/mono.m3u8"
     },
     {
@@ -707,17 +686,17 @@
     },
     {
       "channel": "Ax Men\n\nDocumentaries",
-      "url": "https://bcadcc64.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BeE1lbl9ITFM/8a60282e-387a-411f-a267-705f5d0385f4/0.m3u8",
+      "url": "https://bcadcc64.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BeE1lbl9ITFM/27f4e652-b00c-4b90-8956-16fbbe4cdb9b/0.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://bcadcc64.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BeE1lbl9ITFM/8a60282e-387a-411f-a267-705f5d0385f4/0.m3u8"
+      "final_url": "https://bcadcc64.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BeE1lbl9ITFM/27f4e652-b00c-4b90-8956-16fbbe4cdb9b/0.m3u8"
     },
     {
       "channel": "Ax Men\n\nDocumentaries",
-      "url": "https://bcadcc64.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BeE1lbl9ITFM/8a60282e-387a-411f-a267-705f5d0385f4/2.m3u8",
+      "url": "https://bcadcc64.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BeE1lbl9ITFM/27f4e652-b00c-4b90-8956-16fbbe4cdb9b/2.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://bcadcc64.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BeE1lbl9ITFM/8a60282e-387a-411f-a267-705f5d0385f4/2.m3u8"
+      "final_url": "https://bcadcc64.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BeE1lbl9ITFM/27f4e652-b00c-4b90-8956-16fbbe4cdb9b/2.m3u8"
     },
     {
       "channel": "Ax Men\n\nDocumentaries",
@@ -749,10 +728,10 @@
     },
     {
       "channel": "9XM\n\nIndian Music",
-      "url": "https://cc-706183qeo55ez.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/4e65da71-0fbe-4cd3-b6c3-7c8d6e1ef626/1.m3u8",
+      "url": "https://cc-706183qeo55ez.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/9dcd302b-4232-4e1f-87b7-f53ede13513c/1.m3u8",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://cc-706183qeo55ez.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/4e65da71-0fbe-4cd3-b6c3-7c8d6e1ef626/1.m3u8"
+      "final_url": "https://cc-706183qeo55ez.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/9dcd302b-4232-4e1f-87b7-f53ede13513c/1.m3u8"
     },
     {
       "channel": "9XM\n\nIndian Music",
@@ -763,10 +742,10 @@
     },
     {
       "channel": "Epic Bhojpuri Digital\n\nIndian Movies",
-      "url": "https://cc-8hy4a26pz2uos.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/b2a13118-1311-4e2a-815a-9607f199c8a5/0.m3u8",
+      "url": "https://cc-8hy4a26pz2uos.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/5327eed1-3f88-48f3-bbc8-49642a30b689/0.m3u8",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://cc-8hy4a26pz2uos.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/b2a13118-1311-4e2a-815a-9607f199c8a5/0.m3u8"
+      "final_url": "https://cc-8hy4a26pz2uos.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/5327eed1-3f88-48f3-bbc8-49642a30b689/0.m3u8"
     },
     {
       "channel": "Epic Bhojpuri Digital\n\nIndian Movies",
@@ -777,10 +756,10 @@
     },
     {
       "channel": "DocuBay TV\n\nDocumentaries",
-      "url": "https://cc-mgr91yrk4pehy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/3a832697-a4e9-4004-b4ff-09f0541adf84/0.m3u8",
+      "url": "https://cc-mgr91yrk4pehy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/526e6c0f-6c91-4756-b398-efe8b1ac531a/0.m3u8",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://cc-mgr91yrk4pehy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/3a832697-a4e9-4004-b4ff-09f0541adf84/0.m3u8"
+      "final_url": "https://cc-mgr91yrk4pehy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/526e6c0f-6c91-4756-b398-efe8b1ac531a/0.m3u8"
     },
     {
       "channel": "DocuBay TV\n\nDocumentaries",
@@ -791,10 +770,10 @@
     },
     {
       "channel": "Green Gold TV\n\nKids",
-      "url": "https://cc-szrmqvu8zkg16.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/f572de85-8211-4ff0-bfe8-19ebd988b7d2/0.m3u8",
+      "url": "https://cc-szrmqvu8zkg16.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/bb2535a3-1f9e-43ac-b9b6-4e6e3cd1c4c0/0.m3u8",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://cc-szrmqvu8zkg16.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/f572de85-8211-4ff0-bfe8-19ebd988b7d2/0.m3u8"
+      "final_url": "https://cc-szrmqvu8zkg16.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/bb2535a3-1f9e-43ac-b9b6-4e6e3cd1c4c0/0.m3u8"
     },
     {
       "channel": "Green Gold TV\n\nKids",
@@ -805,10 +784,10 @@
     },
     {
       "channel": "Epic Kids\n\nKids",
-      "url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/2824cbc5-35a1-4a1e-9d07-d0d8e07129fe/0.m3u8",
+      "url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/44f20346-5ba5-42a7-ab7a-646f4f49aa1c/0.m3u8",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/2824cbc5-35a1-4a1e-9d07-d0d8e07129fe/0.m3u8"
+      "final_url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/44f20346-5ba5-42a7-ab7a-646f4f49aa1c/0.m3u8"
     },
     {
       "channel": "Epic Kids\n\nKids",
@@ -819,10 +798,10 @@
     },
     {
       "channel": "Epic Crimes\n\nDocumentaries",
-      "url": "https://cc-wsuyg2uxeak04.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/ae0444dc-dcb2-4ee7-969d-691a91d14724/0.m3u8",
+      "url": "https://cc-wsuyg2uxeak04.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/c91d0426-d392-4492-990c-c49586e797be/0.m3u8",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://cc-wsuyg2uxeak04.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/ae0444dc-dcb2-4ee7-969d-691a91d14724/0.m3u8"
+      "final_url": "https://cc-wsuyg2uxeak04.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/c91d0426-d392-4492-990c-c49586e797be/0.m3u8"
     },
     {
       "channel": "Epic Crimes\n\nDocumentaries",
@@ -840,10 +819,10 @@
     },
     {
       "channel": "Deen TV\n\nReligious",
-      "url": "https://cd198.anystream.uk:9092/iqapp/d33ntv/chunks.m3u8?nimblesessionid=171319767",
+      "url": "https://cd198.anystream.uk:9092/iqapp/d33ntv/chunks.m3u8?nimblesessionid=172247946",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://cd198.anystream.uk:9092/iqapp/d33ntv/chunks.m3u8?nimblesessionid=171319767"
+      "final_url": "https://cd198.anystream.uk:9092/iqapp/d33ntv/chunks.m3u8?nimblesessionid=172247946"
     },
     {
       "channel": "Deen TV\n\nReligious",
@@ -959,13 +938,6 @@
     },
     {
       "channel": "Chithiram\n\nIndian Movies",
-      "url": "https://cdn.pishow.tv/ott/live/1243/1243_2.m3u8",
-      "http_status": 206,
-      "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://cdn.pishow.tv/ott/live/1243/1243_2.m3u8"
-    },
-    {
-      "channel": "Chithiram\n\nIndian Movies",
       "url": "https://cdn.pishow.tv/ott/live/1243/master.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
@@ -1026,13 +998,6 @@
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://cdn.pishow.tv/ott/live/1613/1613_1.m3u8"
-    },
-    {
-      "channel": "9X Tashan\n\nBackup",
-      "url": "https://cdn.pishow.tv/ott/live/1613/1613_2.m3u8",
-      "http_status": 206,
-      "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://cdn.pishow.tv/ott/live/1613/1613_2.m3u8"
     },
     {
       "channel": "9X Tashan\n\nBackup",
@@ -1134,10 +1099,10 @@
     },
     {
       "channel": "Channel WIN\n\nReligious",
-      "url": "https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8?hls_ctx=1c93ez04",
+      "url": "https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8?hls_ctx=71305s22",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8?hls_ctx=1c93ez04"
+      "final_url": "https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8?hls_ctx=71305s22"
     },
     {
       "channel": "7X Punjabi\n\nIndian Music",
@@ -1232,24 +1197,24 @@
     },
     {
       "channel": "Deadly Women\n\nDocumentaries",
-      "url": "https://d1mgh147xpmgs8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c1w8i9yzp8w93/c9bfefae-5829-4155-8750-7cd6859a832e/0.m3u8",
+      "url": "https://d1mgh147xpmgs8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c1w8i9yzp8w93/d23cb8d5-3dc0-4243-91e7-cd05ab143b88/0.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d1mgh147xpmgs8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c1w8i9yzp8w93/c9bfefae-5829-4155-8750-7cd6859a832e/0.m3u8"
+      "final_url": "https://d1mgh147xpmgs8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c1w8i9yzp8w93/d23cb8d5-3dc0-4243-91e7-cd05ab143b88/0.m3u8"
     },
     {
       "channel": "Deadly Women\n\nDocumentaries",
-      "url": "https://d1mgh147xpmgs8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c1w8i9yzp8w93/c9bfefae-5829-4155-8750-7cd6859a832e/3.m3u8",
+      "url": "https://d1mgh147xpmgs8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c1w8i9yzp8w93/d23cb8d5-3dc0-4243-91e7-cd05ab143b88/3.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d1mgh147xpmgs8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c1w8i9yzp8w93/c9bfefae-5829-4155-8750-7cd6859a832e/3.m3u8"
+      "final_url": "https://d1mgh147xpmgs8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c1w8i9yzp8w93/d23cb8d5-3dc0-4243-91e7-cd05ab143b88/3.m3u8"
     },
     {
       "channel": "Deadly Women\n\nDocumentaries",
-      "url": "https://d1mgh147xpmgs8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c1w8i9yzp8w93/c9bfefae-5829-4155-8750-7cd6859a832e/4.m3u8",
+      "url": "https://d1mgh147xpmgs8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c1w8i9yzp8w93/d23cb8d5-3dc0-4243-91e7-cd05ab143b88/4.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d1mgh147xpmgs8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c1w8i9yzp8w93/c9bfefae-5829-4155-8750-7cd6859a832e/4.m3u8"
+      "final_url": "https://d1mgh147xpmgs8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c1w8i9yzp8w93/d23cb8d5-3dc0-4243-91e7-cd05ab143b88/4.m3u8"
     },
     {
       "channel": "Deadly Women\n\nDocumentaries",
@@ -1274,17 +1239,17 @@
     },
     {
       "channel": "Cricket Gold\n\nSports",
-      "url": "https://d1nj4u39ja4cn0.cloudfront.net/v1/manifest/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/668e0ebf-1a04-4970-8e70-507dd28c7e8d/0.m3u8",
+      "url": "https://d1nj4u39ja4cn0.cloudfront.net/v1/manifest/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/3e77f52e-bf19-444a-9351-b01b0135f238/0.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d1nj4u39ja4cn0.cloudfront.net/v1/manifest/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/668e0ebf-1a04-4970-8e70-507dd28c7e8d/0.m3u8"
+      "final_url": "https://d1nj4u39ja4cn0.cloudfront.net/v1/manifest/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/3e77f52e-bf19-444a-9351-b01b0135f238/0.m3u8"
     },
     {
       "channel": "Cricket Gold\n\nSports",
-      "url": "https://d1nj4u39ja4cn0.cloudfront.net/v1/manifest/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/668e0ebf-1a04-4970-8e70-507dd28c7e8d/1.m3u8",
+      "url": "https://d1nj4u39ja4cn0.cloudfront.net/v1/manifest/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/3e77f52e-bf19-444a-9351-b01b0135f238/1.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d1nj4u39ja4cn0.cloudfront.net/v1/manifest/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/668e0ebf-1a04-4970-8e70-507dd28c7e8d/1.m3u8"
+      "final_url": "https://d1nj4u39ja4cn0.cloudfront.net/v1/manifest/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/3e77f52e-bf19-444a-9351-b01b0135f238/1.m3u8"
     },
     {
       "channel": "Cricket Gold\n\nSports",
@@ -1323,38 +1288,38 @@
     },
     {
       "channel": "Crime Scene TV\n\nDocumentaries",
-      "url": "https://d1si3n1st4nkgb.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_samsungtvplus-xumo/7495a974-30eb-43bc-8f51-60d2d98beda2/0.m3u8",
+      "url": "https://d1si3n1st4nkgb.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_samsungtvplus-xumo/da473455-d7ec-40b9-b035-f16efd7dca7a/0.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d1si3n1st4nkgb.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_samsungtvplus-xumo/7495a974-30eb-43bc-8f51-60d2d98beda2/0.m3u8"
+      "final_url": "https://d1si3n1st4nkgb.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_samsungtvplus-xumo/da473455-d7ec-40b9-b035-f16efd7dca7a/0.m3u8"
     },
     {
       "channel": "Crime Scene TV\n\nDocumentaries",
-      "url": "https://d1si3n1st4nkgb.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_samsungtvplus-xumo/7495a974-30eb-43bc-8f51-60d2d98beda2/5.m3u8",
+      "url": "https://d1si3n1st4nkgb.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_samsungtvplus-xumo/da473455-d7ec-40b9-b035-f16efd7dca7a/5.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d1si3n1st4nkgb.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_samsungtvplus-xumo/7495a974-30eb-43bc-8f51-60d2d98beda2/5.m3u8"
+      "final_url": "https://d1si3n1st4nkgb.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_samsungtvplus-xumo/da473455-d7ec-40b9-b035-f16efd7dca7a/5.m3u8"
     },
     {
       "channel": "Crime Scene TV\n\nDocumentaries",
-      "url": "https://d1si3n1st4nkgb.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_samsungtvplus-xumo/7495a974-30eb-43bc-8f51-60d2d98beda2/6.m3u8",
+      "url": "https://d1si3n1st4nkgb.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_samsungtvplus-xumo/da473455-d7ec-40b9-b035-f16efd7dca7a/6.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d1si3n1st4nkgb.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_samsungtvplus-xumo/7495a974-30eb-43bc-8f51-60d2d98beda2/6.m3u8"
+      "final_url": "https://d1si3n1st4nkgb.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_samsungtvplus-xumo/da473455-d7ec-40b9-b035-f16efd7dca7a/6.m3u8"
     },
     {
       "channel": "Crime & Justice\n\nDocumentaries",
-      "url": "https://d1vsdt3c2xcxl2.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-h309rib7av3rk/6e183671-5655-4269-9664-debd0b8687ca/0.m3u8",
+      "url": "https://d1vsdt3c2xcxl2.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-h309rib7av3rk/3ed733ff-d7b8-4991-957e-81ce6596caff/0.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d1vsdt3c2xcxl2.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-h309rib7av3rk/6e183671-5655-4269-9664-debd0b8687ca/0.m3u8"
+      "final_url": "https://d1vsdt3c2xcxl2.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-h309rib7av3rk/3ed733ff-d7b8-4991-957e-81ce6596caff/0.m3u8"
     },
     {
       "channel": "Crime & Justice\n\nDocumentaries",
-      "url": "https://d1vsdt3c2xcxl2.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-h309rib7av3rk/6e183671-5655-4269-9664-debd0b8687ca/5.m3u8",
+      "url": "https://d1vsdt3c2xcxl2.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-h309rib7av3rk/3ed733ff-d7b8-4991-957e-81ce6596caff/5.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d1vsdt3c2xcxl2.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-h309rib7av3rk/6e183671-5655-4269-9664-debd0b8687ca/5.m3u8"
+      "final_url": "https://d1vsdt3c2xcxl2.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-h309rib7av3rk/3ed733ff-d7b8-4991-957e-81ce6596caff/5.m3u8"
     },
     {
       "channel": "Crime & Justice\n\nDocumentaries",
@@ -1365,24 +1330,24 @@
     },
     {
       "channel": "Barbie and Friends\n\nKids",
-      "url": "https://d1xqdnwy1bo05f.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/c1604ac1-23bb-4212-a061-273663ab718d/0.m3u8",
+      "url": "https://d1xqdnwy1bo05f.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/5551015c-bc62-4085-831d-914731bc1527/0.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d1xqdnwy1bo05f.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/c1604ac1-23bb-4212-a061-273663ab718d/0.m3u8"
+      "final_url": "https://d1xqdnwy1bo05f.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/5551015c-bc62-4085-831d-914731bc1527/0.m3u8"
     },
     {
       "channel": "Barbie and Friends\n\nKids",
-      "url": "https://d1xqdnwy1bo05f.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/c1604ac1-23bb-4212-a061-273663ab718d/4.m3u8",
+      "url": "https://d1xqdnwy1bo05f.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/5551015c-bc62-4085-831d-914731bc1527/4.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d1xqdnwy1bo05f.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/c1604ac1-23bb-4212-a061-273663ab718d/4.m3u8"
+      "final_url": "https://d1xqdnwy1bo05f.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/5551015c-bc62-4085-831d-914731bc1527/4.m3u8"
     },
     {
       "channel": "Barbie and Friends\n\nKids",
-      "url": "https://d1xqdnwy1bo05f.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/c1604ac1-23bb-4212-a061-273663ab718d/5.m3u8",
+      "url": "https://d1xqdnwy1bo05f.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/5551015c-bc62-4085-831d-914731bc1527/5.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d1xqdnwy1bo05f.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/c1604ac1-23bb-4212-a061-273663ab718d/5.m3u8"
+      "final_url": "https://d1xqdnwy1bo05f.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/5551015c-bc62-4085-831d-914731bc1527/5.m3u8"
     },
     {
       "channel": "Barbie and Friends\n\nKids",
@@ -1393,17 +1358,17 @@
     },
     {
       "channel": "Kartoon Channel!\n\nKids",
-      "url": "https://d2z0ysa6dgxhlc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ajxyy4yaic6nq/b3bcc230-adbf-44f1-9fbd-383d78dc99ea/0.m3u8",
+      "url": "https://d2z0ysa6dgxhlc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ajxyy4yaic6nq/f2a5f89c-0ee1-45fc-bdbe-da90fff736c4/0.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d2z0ysa6dgxhlc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ajxyy4yaic6nq/b3bcc230-adbf-44f1-9fbd-383d78dc99ea/0.m3u8"
+      "final_url": "https://d2z0ysa6dgxhlc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ajxyy4yaic6nq/f2a5f89c-0ee1-45fc-bdbe-da90fff736c4/0.m3u8"
     },
     {
       "channel": "Kartoon Channel!\n\nKids",
-      "url": "https://d2z0ysa6dgxhlc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ajxyy4yaic6nq/b3bcc230-adbf-44f1-9fbd-383d78dc99ea/4.m3u8",
+      "url": "https://d2z0ysa6dgxhlc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ajxyy4yaic6nq/f2a5f89c-0ee1-45fc-bdbe-da90fff736c4/4.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d2z0ysa6dgxhlc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ajxyy4yaic6nq/b3bcc230-adbf-44f1-9fbd-383d78dc99ea/4.m3u8"
+      "final_url": "https://d2z0ysa6dgxhlc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ajxyy4yaic6nq/f2a5f89c-0ee1-45fc-bdbe-da90fff736c4/4.m3u8"
     },
     {
       "channel": "Kartoon Channel!\n\nKids",
@@ -1415,21 +1380,21 @@
     {
       "channel": "Alone\n\nDocumentaries",
       "url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_1200k_20261207T144918.m3u8",
-      "http_status": 206,
+      "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_1200k_20261207T144918.m3u8"
     },
     {
       "channel": "Alone\n\nDocumentaries",
       "url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_3000k_20261207T144918.m3u8",
-      "http_status": 206,
+      "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_3000k_20261207T144918.m3u8"
     },
     {
       "channel": "Alone\n\nDocumentaries",
       "url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_vtt_20261207T144918.m3u8",
-      "http_status": 206,
+      "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_vtt_20261207T144918.m3u8"
     },
@@ -1442,17 +1407,17 @@
     },
     {
       "channel": "ADN TV+\n\nKids",
-      "url": "https://d3b73b34o7cvkq.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/4e265078-0210-4610-8a68-28b4680e7e4d/0.m3u8",
+      "url": "https://d3b73b34o7cvkq.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/7970f32d-0c52-4763-8170-53040e4e56d9/0.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d3b73b34o7cvkq.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/4e265078-0210-4610-8a68-28b4680e7e4d/0.m3u8"
+      "final_url": "https://d3b73b34o7cvkq.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/7970f32d-0c52-4763-8170-53040e4e56d9/0.m3u8"
     },
     {
       "channel": "ADN TV+\n\nKids",
-      "url": "https://d3b73b34o7cvkq.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/4e265078-0210-4610-8a68-28b4680e7e4d/4.m3u8",
+      "url": "https://d3b73b34o7cvkq.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/7970f32d-0c52-4763-8170-53040e4e56d9/4.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d3b73b34o7cvkq.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/4e265078-0210-4610-8a68-28b4680e7e4d/4.m3u8"
+      "final_url": "https://d3b73b34o7cvkq.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/7970f32d-0c52-4763-8170-53040e4e56d9/4.m3u8"
     },
     {
       "channel": "ADN TV+\n\nKids",
@@ -1463,17 +1428,17 @@
     },
     {
       "channel": "Alright! TV\n\nIndian Entertainment",
-      "url": "https://d3c7vdfq3tyeyw.cloudfront.net/v1/manifest/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/1fc80cc8-5a35-4893-98e9-4dbb6e9ec2db/0.m3u8",
+      "url": "https://d3c7vdfq3tyeyw.cloudfront.net/v1/manifest/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/a991fdc6-fd5b-46d4-b032-f246c9aa8963/0.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d3c7vdfq3tyeyw.cloudfront.net/v1/manifest/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/1fc80cc8-5a35-4893-98e9-4dbb6e9ec2db/0.m3u8"
+      "final_url": "https://d3c7vdfq3tyeyw.cloudfront.net/v1/manifest/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/a991fdc6-fd5b-46d4-b032-f246c9aa8963/0.m3u8"
     },
     {
       "channel": "Amrita TV\n\nIndian Entertainment",
-      "url": "https://d3c7vdfq3tyeyw.cloudfront.net/v1/manifest/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/1fc80cc8-5a35-4893-98e9-4dbb6e9ec2db/4.m3u8",
+      "url": "https://d3c7vdfq3tyeyw.cloudfront.net/v1/manifest/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/a991fdc6-fd5b-46d4-b032-f246c9aa8963/4.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d3c7vdfq3tyeyw.cloudfront.net/v1/manifest/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/1fc80cc8-5a35-4893-98e9-4dbb6e9ec2db/4.m3u8"
+      "final_url": "https://d3c7vdfq3tyeyw.cloudfront.net/v1/manifest/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/a991fdc6-fd5b-46d4-b032-f246c9aa8963/4.m3u8"
     },
     {
       "channel": "Alright! TV\n\nIndian Entertainment",
@@ -1533,10 +1498,10 @@
     },
     {
       "channel": "Duck TV\n\nKids",
-      "url": "https://d6lk10bkdgfae.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n0stmvwxmsf5c/b07cb770-7326-49cd-8af5-904ebf7ecf04/0.m3u8",
+      "url": "https://d6lk10bkdgfae.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n0stmvwxmsf5c/001d9b6c-1830-4fd2-8c76-bedfbdd4cc2e/0.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://d6lk10bkdgfae.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n0stmvwxmsf5c/b07cb770-7326-49cd-8af5-904ebf7ecf04/0.m3u8"
+      "final_url": "https://d6lk10bkdgfae.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n0stmvwxmsf5c/001d9b6c-1830-4fd2-8c76-bedfbdd4cc2e/0.m3u8"
     },
     {
       "channel": "Duck TV\n\nKids",
@@ -1680,6 +1645,13 @@
     },
     {
       "channel": "Lego Channel\n\nKids",
+      "url": "https://dltiqboxjw21d.cloudfront.net/index/1.m3u8",
+      "http_status": 206,
+      "content_type": "application/vnd.apple.mpegurl",
+      "final_url": "https://dltiqboxjw21d.cloudfront.net/index/1.m3u8"
+    },
+    {
+      "channel": "Lego Channel\n\nKids",
       "url": "https://dltiqboxjw21d.cloudfront.net/index/2.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
@@ -1691,6 +1663,20 @@
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://dltiqboxjw21d.cloudfront.net/index/3.m3u8"
+    },
+    {
+      "channel": "Lego Channel\n\nKids",
+      "url": "https://dltiqboxjw21d.cloudfront.net/index/4.m3u8",
+      "http_status": 206,
+      "content_type": "application/vnd.apple.mpegurl",
+      "final_url": "https://dltiqboxjw21d.cloudfront.net/index/4.m3u8"
+    },
+    {
+      "channel": "Lego Channel\n\nKids",
+      "url": "https://dltiqboxjw21d.cloudfront.net/index/5.m3u8",
+      "http_status": 206,
+      "content_type": "application/vnd.apple.mpegurl",
+      "final_url": "https://dltiqboxjw21d.cloudfront.net/index/5.m3u8"
     },
     {
       "channel": "Lego Channel\n\nKids",
@@ -1799,17 +1785,17 @@
     },
     {
       "channel": "Documentary+ USA\n\nDocumentaries",
-      "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/a3e23bdc-39b8-4fd5-b0c4-ceb8f00ef657/0.m3u8",
+      "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/280052be-326b-4883-b5c1-a250d5526180/0.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/a3e23bdc-39b8-4fd5-b0c4-ceb8f00ef657/0.m3u8"
+      "final_url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/280052be-326b-4883-b5c1-a250d5526180/0.m3u8"
     },
     {
       "channel": "Documentary+ USA\n\nDocumentaries",
-      "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/a3e23bdc-39b8-4fd5-b0c4-ceb8f00ef657/5.m3u8",
+      "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/280052be-326b-4883-b5c1-a250d5526180/5.m3u8",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/a3e23bdc-39b8-4fd5-b0c4-ceb8f00ef657/5.m3u8"
+      "final_url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/280052be-326b-4883-b5c1-a250d5526180/5.m3u8"
     },
     {
       "channel": "Documentary+ USA\n\nDocumentaries",
@@ -2176,11 +2162,11 @@
       "final_url": "https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_240p/chunks.m3u8"
     },
     {
-      "channel": "Ananda TV\n\nBangladesh",
-      "url": "https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_480p/chunks.m3u8",
+      "channel": "Enterr10 Bangla\n\nSerial",
+      "url": "https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_480p/chunks.m3u8"
+      "final_url": "https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8"
     },
     {
       "channel": "Bhojpuri Cinema\n\nIndian Movies",
@@ -2227,7 +2213,7 @@
     {
       "channel": "Al Jazeera\n\nInternational",
       "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8",
-      "http_status": 206,
+      "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8"
     },
@@ -2379,7 +2365,7 @@
       "final_url": "https://livetv.tarangplus.in/alankar-origin/live/alankar-origin/live_240p/chunks.m3u8"
     },
     {
-      "channel": "Alright! TV\n\nIndian Entertainment",
+      "channel": "Alankar TV\n\nIndian Entertainment",
       "url": "https://livetv.tarangplus.in/alankar-origin/live/alankar-origin/live_360p/chunks.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
@@ -2394,10 +2380,10 @@
     },
     {
       "channel": "Balle Balle\n\nIndian Music",
-      "url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/720p/index.m3u8?s=ae81018705a55b34e80e613b#EXT-X-STREAM-INF:BANDWIDTH=1825982,RESOLUTION=896x504,CODECS=",
+      "url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/720p/index.m3u8?s=08d7d283cfc475247489cbb7#EXT-X-STREAM-INF:BANDWIDTH=1825981,RESOLUTION=896x504,CODECS=",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/720p/index.m3u8?s=ae81018705a55b34e80e613b#EXT-X-STREAM-INF:BANDWIDTH=1825982,RESOLUTION=896x504,CODECS="
+      "final_url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/720p/index.m3u8?s=08d7d283cfc475247489cbb7#EXT-X-STREAM-INF:BANDWIDTH=1825981,RESOLUTION=896x504,CODECS="
     },
     {
       "channel": "Balle Balle\n\nIndian Music",
@@ -2408,24 +2394,24 @@
     },
     {
       "channel": "Balle Balle\n\nIndian Music",
-      "url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/source/index.m3u8?s=ae81018705a55b34e80e613b",
+      "url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/source/index.m3u8?s=08d7d283cfc475247489cbb7",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/source/index.m3u8?s=ae81018705a55b34e80e613b"
+      "final_url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/source/index.m3u8?s=08d7d283cfc475247489cbb7"
     },
     {
       "channel": "Balle Balle\n\nIndian Music",
-      "url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/source/index.m3u8?s=ae81018705a55b34e80e613b#EXT-X-STREAM-INF:BANDWIDTH=2375982,RESOLUTION=1280x720,CODECS=",
+      "url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/source/index.m3u8?s=08d7d283cfc475247489cbb7#EXT-X-STREAM-INF:BANDWIDTH=2375981,RESOLUTION=1280x720,CODECS=",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/source/index.m3u8?s=ae81018705a55b34e80e613b#EXT-X-STREAM-INF:BANDWIDTH=2375982,RESOLUTION=1280x720,CODECS="
+      "final_url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/source/index.m3u8?s=08d7d283cfc475247489cbb7#EXT-X-STREAM-INF:BANDWIDTH=2375981,RESOLUTION=1280x720,CODECS="
     },
     {
       "channel": "Balle Balle\n\nIndian Music",
-      "url": "https://mcncdndigital.com/balleballetv/720p/index.m3u8?s=1a6fad4f34f9a38fa7eeed71#EXT-X-STREAM-INF:BANDWIDTH=1825982,RESOLUTION=896x504,CODECS=",
+      "url": "https://mcncdndigital.com/balleballetv/720p/index.m3u8?s=19ecbb985291af13683d7146#EXT-X-STREAM-INF:BANDWIDTH=1825981,RESOLUTION=896x504,CODECS=",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://mcncdndigital.com/balleballetv/720p/index.m3u8?s=1a6fad4f34f9a38fa7eeed71#EXT-X-STREAM-INF:BANDWIDTH=1825982,RESOLUTION=896x504,CODECS="
+      "final_url": "https://mcncdndigital.com/balleballetv/720p/index.m3u8?s=19ecbb985291af13683d7146#EXT-X-STREAM-INF:BANDWIDTH=1825981,RESOLUTION=896x504,CODECS="
     },
     {
       "channel": "Balle Balle\n\nIndian Music",
@@ -2436,17 +2422,17 @@
     },
     {
       "channel": "Balle Balle\n\nIndian Music",
-      "url": "https://mcncdndigital.com/balleballetv/source/index.m3u8?s=1a6fad4f34f9a38fa7eeed71",
+      "url": "https://mcncdndigital.com/balleballetv/source/index.m3u8?s=19ecbb985291af13683d7146",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://mcncdndigital.com/balleballetv/source/index.m3u8?s=1a6fad4f34f9a38fa7eeed71"
+      "final_url": "https://mcncdndigital.com/balleballetv/source/index.m3u8?s=19ecbb985291af13683d7146"
     },
     {
       "channel": "Balle Balle\n\nIndian Music",
-      "url": "https://mcncdndigital.com/balleballetv/source/index.m3u8?s=1a6fad4f34f9a38fa7eeed71#EXT-X-STREAM-INF:BANDWIDTH=2375982,RESOLUTION=1280x720,CODECS=",
+      "url": "https://mcncdndigital.com/balleballetv/source/index.m3u8?s=19ecbb985291af13683d7146#EXT-X-STREAM-INF:BANDWIDTH=2375981,RESOLUTION=1280x720,CODECS=",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://mcncdndigital.com/balleballetv/source/index.m3u8?s=1a6fad4f34f9a38fa7eeed71#EXT-X-STREAM-INF:BANDWIDTH=2375982,RESOLUTION=1280x720,CODECS="
+      "final_url": "https://mcncdndigital.com/balleballetv/source/index.m3u8?s=19ecbb985291af13683d7146#EXT-X-STREAM-INF:BANDWIDTH=2375981,RESOLUTION=1280x720,CODECS="
     },
     {
       "channel": "DS9 Music\n\nIndian Music",
@@ -2576,17 +2562,17 @@
     },
     {
       "channel": "Dua Channel\n\nReligious",
-      "url": "https://newyork.zeuscdn724.com/H9/360p/index.m3u8?s=baaa8bdb0505531e2f5ebc96#EXT-X-STREAM-INF:BANDWIDTH=528808,RESOLUTION=426x240,CODECS=",
+      "url": "https://newyork.zeuscdn724.com/H9/360p/index.m3u8?s=56a9d2d2630ceba625c41c12#EXT-X-STREAM-INF:BANDWIDTH=528808,RESOLUTION=426x240,CODECS=",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://newyork.zeuscdn724.com/H9/360p/index.m3u8?s=baaa8bdb0505531e2f5ebc96#EXT-X-STREAM-INF:BANDWIDTH=528808,RESOLUTION=426x240,CODECS="
+      "final_url": "https://newyork.zeuscdn724.com/H9/360p/index.m3u8?s=56a9d2d2630ceba625c41c12#EXT-X-STREAM-INF:BANDWIDTH=528808,RESOLUTION=426x240,CODECS="
     },
     {
       "channel": "Dua Channel\n\nReligious",
-      "url": "https://newyork.zeuscdn724.com/H9/576p/index.m3u8?s=baaa8bdb0505531e2f5ebc96#EXT-X-STREAM-INF:BANDWIDTH=913808,RESOLUTION=640x360,CODECS=",
+      "url": "https://newyork.zeuscdn724.com/H9/576p/index.m3u8?s=56a9d2d2630ceba625c41c12#EXT-X-STREAM-INF:BANDWIDTH=913808,RESOLUTION=640x360,CODECS=",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://newyork.zeuscdn724.com/H9/576p/index.m3u8?s=baaa8bdb0505531e2f5ebc96#EXT-X-STREAM-INF:BANDWIDTH=913808,RESOLUTION=640x360,CODECS="
+      "final_url": "https://newyork.zeuscdn724.com/H9/576p/index.m3u8?s=56a9d2d2630ceba625c41c12#EXT-X-STREAM-INF:BANDWIDTH=913808,RESOLUTION=640x360,CODECS="
     },
     {
       "channel": "Dua Channel\n\nReligious",
@@ -2597,17 +2583,17 @@
     },
     {
       "channel": "Dua Channel\n\nReligious",
-      "url": "https://newyork.zeuscdn724.com/H9/source/index.m3u8?s=baaa8bdb0505531e2f5ebc96",
+      "url": "https://newyork.zeuscdn724.com/H9/source/index.m3u8?s=56a9d2d2630ceba625c41c12",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://newyork.zeuscdn724.com/H9/source/index.m3u8?s=baaa8bdb0505531e2f5ebc96"
+      "final_url": "https://newyork.zeuscdn724.com/H9/source/index.m3u8?s=56a9d2d2630ceba625c41c12"
     },
     {
       "channel": "Dua Channel\n\nReligious",
-      "url": "https://newyork.zeuscdn724.com/H9/source/index.m3u8?s=baaa8bdb0505531e2f5ebc96#EXT-X-STREAM-INF:BANDWIDTH=1793808,RESOLUTION=1024x576,CODECS=",
+      "url": "https://newyork.zeuscdn724.com/H9/source/index.m3u8?s=56a9d2d2630ceba625c41c12#EXT-X-STREAM-INF:BANDWIDTH=1793808,RESOLUTION=1024x576,CODECS=",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://newyork.zeuscdn724.com/H9/source/index.m3u8?s=baaa8bdb0505531e2f5ebc96#EXT-X-STREAM-INF:BANDWIDTH=1793808,RESOLUTION=1024x576,CODECS="
+      "final_url": "https://newyork.zeuscdn724.com/H9/source/index.m3u8?s=56a9d2d2630ceba625c41c12#EXT-X-STREAM-INF:BANDWIDTH=1793808,RESOLUTION=1024x576,CODECS="
     },
     {
       "channel": "BTV National\n\nBangladesh",
@@ -2793,17 +2779,17 @@
     },
     {
       "channel": "Drive In Movie Channel\n\nIndian Movies",
-      "url": "https://sofast-yupptv.vgcdn.net/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/03d4068c51d5ceade33b71de2592614e/0.m3u8?ads.network_name=yuppfast",
+      "url": "https://sofast-yupptv.vgcdn.net/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/f4ab0fa4bbafeb81c28f171a0f5dca91/0.m3u8?ads.network_name=yuppfast",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://sofast-yupptv.vgcdn.net/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/03d4068c51d5ceade33b71de2592614e/0.m3u8?ads.network_name=yuppfast"
+      "final_url": "https://sofast-yupptv.vgcdn.net/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/f4ab0fa4bbafeb81c28f171a0f5dca91/0.m3u8?ads.network_name=yuppfast"
     },
     {
       "channel": "Drive In Movie Channel\n\nIndian Movies",
-      "url": "https://sofast-yupptv.vgcdn.net/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/03d4068c51d5ceade33b71de2592614e/2.m3u8?ads.network_name=yuppfast",
+      "url": "https://sofast-yupptv.vgcdn.net/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/f4ab0fa4bbafeb81c28f171a0f5dca91/2.m3u8?ads.network_name=yuppfast",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://sofast-yupptv.vgcdn.net/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/03d4068c51d5ceade33b71de2592614e/2.m3u8?ads.network_name=yuppfast"
+      "final_url": "https://sofast-yupptv.vgcdn.net/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/f4ab0fa4bbafeb81c28f171a0f5dca91/2.m3u8?ads.network_name=yuppfast"
     },
     {
       "channel": "Drive In Movie Channel\n\nIndian Movies",
@@ -2814,17 +2800,17 @@
     },
     {
       "channel": "Drive In Movie Channel\n\nIndian Movies",
-      "url": "https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/03d4068c51d5ceade33b71de2592614e/0.m3u8?ads.network_name=yuppfast#EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=2500000,CODECS=",
+      "url": "https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/f4ab0fa4bbafeb81c28f171a0f5dca91/0.m3u8?ads.network_name=yuppfast#EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=2500000,CODECS=",
       "http_status": 404,
       "content_type": "text/plain; charset=utf-8",
-      "final_url": "https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/03d4068c51d5ceade33b71de2592614e/0.m3u8?ads.network_name=yuppfast#EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=2500000,CODECS="
+      "final_url": "https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/f4ab0fa4bbafeb81c28f171a0f5dca91/0.m3u8?ads.network_name=yuppfast#EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=2500000,CODECS="
     },
     {
       "channel": "Drive In Movie Channel\n\nIndian Movies",
-      "url": "https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/03d4068c51d5ceade33b71de2592614e/1.m3u8?ads.network_name=yuppfast#EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=3500000,CODECS=",
+      "url": "https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/f4ab0fa4bbafeb81c28f171a0f5dca91/1.m3u8?ads.network_name=yuppfast#EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=3500000,CODECS=",
       "http_status": 404,
       "content_type": "text/plain; charset=utf-8",
-      "final_url": "https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/03d4068c51d5ceade33b71de2592614e/1.m3u8?ads.network_name=yuppfast#EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=3500000,CODECS="
+      "final_url": "https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/f4ab0fa4bbafeb81c28f171a0f5dca91/1.m3u8?ads.network_name=yuppfast#EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=3500000,CODECS="
     },
     {
       "channel": "Channel Europe\n\nBangladesh",
@@ -2841,31 +2827,31 @@
       "final_url": "https://stream.ecable.tv/afrobeats/index.m3u8"
     },
     {
-      "channel": "Al Jazeera\n\nInternational",
-      "url": "https://stream.ecable.tv/afrobeats/tracks-v1/mono.m3u8",
+      "channel": "Afrobeats\n\nInternational",
+      "url": "https://stream.ecable.tv/afrobeats/tracks-v1a1/mono.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://stream.ecable.tv/afrobeats/tracks-v1/mono.m3u8"
+      "final_url": "https://stream.ecable.tv/afrobeats/tracks-v1a1/mono.m3u8"
     },
     {
       "channel": "Afrobeats\n\nInternational",
-      "url": "https://stream.ecable.tv/afrobeats/tracks-v3/mono.m3u8",
+      "url": "https://stream.ecable.tv/afrobeats/tracks-v2a1/mono.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://stream.ecable.tv/afrobeats/tracks-v3/mono.m3u8"
+      "final_url": "https://stream.ecable.tv/afrobeats/tracks-v2a1/mono.m3u8"
     },
     {
       "channel": "Afrobeats\n\nInternational",
-      "url": "https://stream.ecable.tv/afrobeats/tracks-v5/mono.m3u8",
+      "url": "https://stream.ecable.tv/afrobeats/tracks-v5a1/mono.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://stream.ecable.tv/afrobeats/tracks-v5/mono.m3u8"
+      "final_url": "https://stream.ecable.tv/afrobeats/tracks-v5a1/mono.m3u8"
     },
     {
       "channel": "+MaisUm\n\nInternational",
       "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
-      "http_status": 206,
-      "content_type": "application/vnd.apple.mpegurl",
+      "http_status": 500,
+      "content_type": "text/html",
       "final_url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
     },
     {
@@ -2925,7 +2911,7 @@
       "final_url": "https://streamer3.premio.link/alqamar/playlist.m3u8"
     },
     {
-      "channel": "Al Quran Al Kareem TV\n\nReligious",
+      "channel": "Al Qamar\n\nReligious",
       "url": "https://streamer3.premio.link/alqamar/tracks-v1a1/mono.m3u8",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
@@ -3010,31 +2996,31 @@
     },
     {
       "channel": "Colour Blind\n\nIndian Movies",
-      "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/7e58f6fd-62bc-49bc-9ec6-2766ed521743/02347cb0a0cc0fc744fb195b9c8e8dbc/0.m3u8",
+      "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/7e58f6fd-62bc-49bc-9ec6-2766ed521743/c25f5b73838af53c89eed810c6a4d954/0.m3u8",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/7e58f6fd-62bc-49bc-9ec6-2766ed521743/02347cb0a0cc0fc744fb195b9c8e8dbc/0.m3u8"
+      "final_url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/7e58f6fd-62bc-49bc-9ec6-2766ed521743/c25f5b73838af53c89eed810c6a4d954/0.m3u8"
     },
     {
       "channel": "Colour Blind\n\nIndian Movies",
-      "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/7e58f6fd-62bc-49bc-9ec6-2766ed521743/02347cb0a0cc0fc744fb195b9c8e8dbc/2.m3u8",
+      "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/7e58f6fd-62bc-49bc-9ec6-2766ed521743/c25f5b73838af53c89eed810c6a4d954/2.m3u8",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/7e58f6fd-62bc-49bc-9ec6-2766ed521743/02347cb0a0cc0fc744fb195b9c8e8dbc/2.m3u8"
+      "final_url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/7e58f6fd-62bc-49bc-9ec6-2766ed521743/c25f5b73838af53c89eed810c6a4d954/2.m3u8"
     },
     {
       "channel": "Chrono\n\nSports",
-      "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/d375ebca-9cd0-475e-ad4d-0cde6634de9c/e141adb1d30feae6e173b304fe790dbe/0.m3u8",
+      "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/d375ebca-9cd0-475e-ad4d-0cde6634de9c/3f08149cf89e0a1edab2538d40922abb/0.m3u8",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/d375ebca-9cd0-475e-ad4d-0cde6634de9c/920d5152321e0067a7b9bec027bdc03f/0.m3u8"
+      "final_url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/d375ebca-9cd0-475e-ad4d-0cde6634de9c/6de5145e33aefa82efa96ead42b59307/0.m3u8"
     },
     {
       "channel": "Chrono\n\nSports",
-      "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/d375ebca-9cd0-475e-ad4d-0cde6634de9c/e141adb1d30feae6e173b304fe790dbe/2.m3u8",
+      "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/d375ebca-9cd0-475e-ad4d-0cde6634de9c/3f08149cf89e0a1edab2538d40922abb/2.m3u8",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/d375ebca-9cd0-475e-ad4d-0cde6634de9c/920d5152321e0067a7b9bec027bdc03f/2.m3u8"
+      "final_url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/d375ebca-9cd0-475e-ad4d-0cde6634de9c/6de5145e33aefa82efa96ead42b59307/2.m3u8"
     },
     {
       "channel": "Colour Blind\n\nIndian Movies",
@@ -3150,17 +3136,10 @@
     },
     {
       "channel": "R Plus Gold\n\nIndian Bangla",
-      "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/5e48eaff559a9b4da5c4ba8720deb7b8/0.m3u8",
+      "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/205308962d549838c5b9bfaf5d43b148/0.m3u8",
       "http_status": 206,
       "content_type": "application/x-mpegURL",
-      "final_url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/5e48eaff559a9b4da5c4ba8720deb7b8/0.m3u8"
-    },
-    {
-      "channel": "Ruposhi Bangla\n\nIndian Bangla",
-      "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/5e48eaff559a9b4da5c4ba8720deb7b8/2.m3u8",
-      "http_status": 206,
-      "content_type": "application/x-mpegURL",
-      "final_url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/5e48eaff559a9b4da5c4ba8720deb7b8/2.m3u8"
+      "final_url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/bba718c089e0981d8c8aa2bef226083b/0.m3u8"
     },
     {
       "channel": "R Plus Gold\n\nIndian Bangla",
@@ -3171,10 +3150,10 @@
     },
     {
       "channel": "8XM\n\nPakistani",
-      "url": "https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/live/131H/chunks.m3u8?nimblesessionid=773486179",
+      "url": "https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/live/131H/chunks.m3u8?nimblesessionid=774420010",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/live/131H/chunks.m3u8?nimblesessionid=773486179"
+      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/live/131H/chunks.m3u8?nimblesessionid=774420010"
     },
     {
       "channel": "8XM\n\nPakistani",
@@ -3185,17 +3164,17 @@
     },
     {
       "channel": "AVT Khyber\n\nPakistani",
-      "url": "https://vodzong.mjunoon.tv:8087/streamtest/AVTKhyber-114/live/114M/chunks.m3u8?nimblesessionid=773486268",
+      "url": "https://vodzong.mjunoon.tv:8087/streamtest/AVTKhyber-114/live/114M/chunks.m3u8?nimblesessionid=774420107",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/AVTKhyber-114/live/114M/chunks.m3u8?nimblesessionid=773486268"
+      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/AVTKhyber-114/live/114M/chunks.m3u8?nimblesessionid=774420107"
     },
     {
       "channel": "AVT Khyber\n\nPakistani",
-      "url": "https://vodzong.mjunoon.tv:8087/streamtest/AVTKhyber-114/live/114M/chunks.m3u8?nimblesessionid=773486268#EXT-X-STREAM-INF:BANDWIDTH=402231,RESOLUTION=640x360,CODECS=",
+      "url": "https://vodzong.mjunoon.tv:8087/streamtest/AVTKhyber-114/live/114M/chunks.m3u8?nimblesessionid=774420107#EXT-X-STREAM-INF:BANDWIDTH=421681,RESOLUTION=640x360,CODECS=",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/AVTKhyber-114/live/114M/chunks.m3u8?nimblesessionid=773486268#EXT-X-STREAM-INF:BANDWIDTH=402231,RESOLUTION=640x360,CODECS="
+      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/AVTKhyber-114/live/114M/chunks.m3u8?nimblesessionid=774420107#EXT-X-STREAM-INF:BANDWIDTH=421681,RESOLUTION=640x360,CODECS="
     },
     {
       "channel": "AVT Khyber\n\nPakistani",
@@ -3206,10 +3185,10 @@
     },
     {
       "channel": "Animal Planet\n\nDocumentaries",
-      "url": "https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/live/158-3M/chunks.m3u8?nimblesessionid=773486770",
+      "url": "https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/live/158-3M/chunks.m3u8?nimblesessionid=774420660",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/live/158-3M/chunks.m3u8?nimblesessionid=773486770"
+      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/live/158-3M/chunks.m3u8?nimblesessionid=774420660"
     },
     {
       "channel": "Animal Planet\n\nDocumentaries",
@@ -3220,17 +3199,17 @@
     },
     {
       "channel": "Bol Entertainment\n\nPakistani",
-      "url": "https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/live/159-4M/chunks.m3u8?nimblesessionid=773486302",
+      "url": "https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/live/159-4M/chunks.m3u8?nimblesessionid=774420135",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/live/159-4M/chunks.m3u8?nimblesessionid=773486302"
+      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/live/159-4M/chunks.m3u8?nimblesessionid=774420135"
     },
     {
       "channel": "Bol Entertainment\n\nPakistani",
-      "url": "https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/live/159-4M/chunks.m3u8?nimblesessionid=773486302#EXT-X-STREAM-INF:BANDWIDTH=624563,RESOLUTION=640x360,CODECS=",
+      "url": "https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/live/159-4M/chunks.m3u8?nimblesessionid=774420135#EXT-X-STREAM-INF:BANDWIDTH=409688,RESOLUTION=640x360,CODECS=",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/live/159-4M/chunks.m3u8?nimblesessionid=773486302#EXT-X-STREAM-INF:BANDWIDTH=624563,RESOLUTION=640x360,CODECS="
+      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/live/159-4M/chunks.m3u8?nimblesessionid=774420135#EXT-X-STREAM-INF:BANDWIDTH=409688,RESOLUTION=640x360,CODECS="
     },
     {
       "channel": "Bol Entertainment\n\nPakistani",
@@ -3241,17 +3220,17 @@
     },
     {
       "channel": "KTN TV\n\nPakistani",
-      "url": "https://vodzong.mjunoon.tv:8087/streamtest/KTN-149/live/149M/chunks.m3u8?nimblesessionid=773486525",
+      "url": "https://vodzong.mjunoon.tv:8087/streamtest/KTN-149/live/149M/chunks.m3u8?nimblesessionid=774420387",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/KTN-149/live/149M/chunks.m3u8?nimblesessionid=773486525"
+      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/KTN-149/live/149M/chunks.m3u8?nimblesessionid=774420387"
     },
     {
       "channel": "KTN TV\n\nPakistani",
-      "url": "https://vodzong.mjunoon.tv:8087/streamtest/KTN-149/live/149M/chunks.m3u8?nimblesessionid=773486525#EXT-X-STREAM-INF:BANDWIDTH=160973,RESOLUTION=480x270,CODECS=",
+      "url": "https://vodzong.mjunoon.tv:8087/streamtest/KTN-149/live/149M/chunks.m3u8?nimblesessionid=774420387#EXT-X-STREAM-INF:BANDWIDTH=195261,RESOLUTION=480x270,CODECS=",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/KTN-149/live/149M/chunks.m3u8?nimblesessionid=773486525#EXT-X-STREAM-INF:BANDWIDTH=160973,RESOLUTION=480x270,CODECS="
+      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/KTN-149/live/149M/chunks.m3u8?nimblesessionid=774420387#EXT-X-STREAM-INF:BANDWIDTH=195261,RESOLUTION=480x270,CODECS="
     },
     {
       "channel": "KTN TV\n\nPakistani",
@@ -3262,17 +3241,17 @@
     },
     {
       "channel": "See TV\n\nPakistani",
-      "url": "https://vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/live/156M/chunks.m3u8?nimblesessionid=773486555",
+      "url": "https://vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/live/156M/chunks.m3u8?nimblesessionid=774420424",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/live/156M/chunks.m3u8?nimblesessionid=773486555"
+      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/live/156M/chunks.m3u8?nimblesessionid=774420424"
     },
     {
       "channel": "See TV\n\nPakistani",
-      "url": "https://vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/live/156M/chunks.m3u8?nimblesessionid=773486555#EXT-X-STREAM-INF:BANDWIDTH=178742,RESOLUTION=480x270,CODECS=",
+      "url": "https://vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/live/156M/chunks.m3u8?nimblesessionid=774420424#EXT-X-STREAM-INF:BANDWIDTH=209508,RESOLUTION=480x270,CODECS=",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/live/156M/chunks.m3u8?nimblesessionid=773486555#EXT-X-STREAM-INF:BANDWIDTH=178742,RESOLUTION=480x270,CODECS="
+      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/live/156M/chunks.m3u8?nimblesessionid=774420424#EXT-X-STREAM-INF:BANDWIDTH=209508,RESOLUTION=480x270,CODECS="
     },
     {
       "channel": "See TV\n\nPakistani",
@@ -3283,17 +3262,17 @@
     },
     {
       "channel": "Waseb TV\n\nPakistani",
-      "url": "https://vodzong.mjunoon.tv:8087/streamtest/WASEB-130/live/130M/chunks.m3u8?nimblesessionid=773486644",
+      "url": "https://vodzong.mjunoon.tv:8087/streamtest/WASEB-130/live/130M/chunks.m3u8?nimblesessionid=774420521",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/WASEB-130/live/130M/chunks.m3u8?nimblesessionid=773486644"
+      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/WASEB-130/live/130M/chunks.m3u8?nimblesessionid=774420521"
     },
     {
       "channel": "Waseb TV\n\nPakistani",
-      "url": "https://vodzong.mjunoon.tv:8087/streamtest/WASEB-130/live/130M/chunks.m3u8?nimblesessionid=773486644#EXT-X-STREAM-INF:BANDWIDTH=170973,RESOLUTION=480x270,CODECS=",
+      "url": "https://vodzong.mjunoon.tv:8087/streamtest/WASEB-130/live/130M/chunks.m3u8?nimblesessionid=774420521#EXT-X-STREAM-INF:BANDWIDTH=188714,RESOLUTION=480x270,CODECS=",
       "http_status": 206,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/WASEB-130/live/130M/chunks.m3u8?nimblesessionid=773486644#EXT-X-STREAM-INF:BANDWIDTH=170973,RESOLUTION=480x270,CODECS="
+      "final_url": "https://vodzong.mjunoon.tv:8087/streamtest/WASEB-130/live/130M/chunks.m3u8?nimblesessionid=774420521#EXT-X-STREAM-INF:BANDWIDTH=188714,RESOLUTION=480x270,CODECS="
     },
     {
       "channel": "Waseb TV\n\nPakistani",
@@ -3311,15 +3290,15 @@
     },
     {
       "channel": "ACI Sport TV\n\nSports",
-      "url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8_output_0.m3u8?session=MTnYdH4f45Na4wJb6NME8K",
+      "url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8_output_0.m3u8?session=NCmCBGo54uoDUPhy6r4ehY",
       "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
-      "final_url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8_output_0.m3u8?session=MTnYdH4f45Na4wJb6NME8K"
+      "final_url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8_output_0.m3u8?session=NCmCBGo54uoDUPhy6r4ehY"
     },
     {
       "channel": "9XM\n\nBackup",
       "url": "https://wiselp.wiseplayout.com/9XM/HD1080/HD1080.m3u8",
-      "http_status": 206,
+      "http_status": 200,
       "content_type": "application/vnd.apple.mpegurl",
       "final_url": "https://wiselp.wiseplayout.com/9XM/HD1080/HD1080.m3u8"
     },
@@ -3374,10 +3353,10 @@
     },
     {
       "channel": "Boogle Bollywood\n\nIndian Music",
-      "url": "https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/hdntl=exp=1797234461~acl=%2f*~data=hdntl~hmac=19afecab2011fb73b88fc76a2d8abcbfb1c6fc0f33240071982914ceb780519c/chunklist_b2628000.m3u8",
+      "url": "https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/hdntl=exp=1797322397~acl=%2f*~data=hdntl~hmac=2c738a8c823ba290a7b98a14da6c16ae647eccd6ed814f1137590c3e31edcd93/chunklist_b2628000.m3u8",
       "http_status": 403,
       "content_type": "text/html",
-      "final_url": "https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/hdntl=exp=1797234461~acl=%2F*~data=hdntl~hmac=19afecab2011fb73b88fc76a2d8abcbfb1c6fc0f33240071982914ceb780519c/chunklist_b2628000.m3u8"
+      "final_url": "https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/hdntl=exp=1797322397~acl=%2F*~data=hdntl~hmac=2c738a8c823ba290a7b98a14da6c16ae647eccd6ed814f1137590c3e31edcd93/chunklist_b2628000.m3u8"
     },
     {
       "channel": "Boogle Bollywood\n\nIndian Music",
