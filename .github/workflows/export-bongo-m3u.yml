@@ -3,7 +3,7 @@ name: Export Bongo Live TV M3U
 on:
   workflow_dispatch:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "*/30 * * * *"
 
 permissions:
   contents: write
