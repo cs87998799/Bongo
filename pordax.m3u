@@ -975,63 +975,43 @@ https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8
 https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="channel-488" tvg-name="Channel 488" tvg-logo="" group-title="PordaX",Channel 488
 https://pordax.pages.dev/api/livetv/proxy?url=http%3A%2F%2F27.124.71.27%2FT-Sports%2Findex.m3u8
+#EXTINF:-1 tvg-id="channel-489" tvg-name="Channel 489" tvg-logo="" group-title="PordaX",Channel 489
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8
+#EXTINF:-1 tvg-id="channel-490" tvg-name="Channel 490" tvg-logo="" group-title="PordaX",Channel 490
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8
+#EXTINF:-1 tvg-id="channel-491" tvg-name="Channel 491" tvg-logo="" group-title="PordaX",Channel 491
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8
+#EXTINF:-1 tvg-id="channel-492" tvg-name="Channel 492" tvg-logo="" group-title="PordaX",Channel 492
+https://pordax.pages.dev/api/livetv/proxy?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8
 #EXTINF:-1 tvg-id="lapilus-vs-mckee" tvg-name="Lapilus vs Mckee" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797289635540x302.jpg" group-title="PordaX",Lapilus vs Mckee
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
-#EXTINF:-1 tvg-id="burnley-vs-stoke-city" tvg-name="Burnley vs Stoke City" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="PordaX",Burnley vs Stoke City
-http://193.47.62.50/hls/IVVVAaaa.m3u8
-#EXTINF:-1 tvg-id="middlesbrough-vs-portsmouth" tvg-name="Middlesbrough vs Portsmouth" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="PordaX",Middlesbrough vs Portsmouth
-http://193.47.62.41/hls/POPOPOAAAQQ.m3u8
-#EXTINF:-1 tvg-id="norwich-city-vs-wolverhampton" tvg-name="Norwich City vs Wolverhampton" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="PordaX",Norwich City vs Wolverhampton
-http://193.47.62.44/hls/BFFFAAAQQ.m3u8
-#EXTINF:-1 tvg-id="southampton-vs-blackburn-rovers" tvg-name="Southampton vs Blackburn Rovers" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="PordaX",Southampton vs Blackburn Rovers
-http://193.47.62.50/hls/IVVVAaaaa.m3u8
-#EXTINF:-1 tvg-id="wrexham-vs-queens-park-rangers" tvg-name="Wrexham vs Queens Park Rangers" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="PordaX",Wrexham vs Queens Park Rangers
-http://193.47.62.55/hls/BKKKAAAAQ.m3u8
-#EXTINF:-1 tvg-id="reading-vs-leicester-city" tvg-name="Reading vs Leicester City" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/24/image/dark" group-title="PordaX",Reading vs Leicester City
-http://193.47.62.50/hls/IVVVAaa.m3u8
-#EXTINF:-1 tvg-id="grimsby-town-vs-barnet" tvg-name="Grimsby Town vs Barnet" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/25/image/dark" group-title="PordaX",Grimsby Town vs Barnet
-http://193.47.62.50/hls/IVVV.m3u8
-#EXTINF:-1 tvg-id="channel-497" tvg-name="Channel 497" tvg-logo="" group-title="PordaX",Channel 497
-http://193.47.62.55/hls/Q5555.m3u8
-#EXTINF:-1 tvg-id="bournemouth-vs-coventry-city" tvg-name="Bournemouth vs Coventry City" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="PordaX",Bournemouth vs Coventry City
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558660_gqzm.m3u8?auth_key=1797695523-0-0-caec02c65e7bb0c81e9c1d33de1edda6&token=278e217cfffa0fd6&device=4&platform=rrty
-#EXTINF:-1 tvg-id="channel-499" tvg-name="Channel 499" tvg-logo="" group-title="PordaX",Channel 499
-http://193.47.62.50/hls/Q5555A.m3u8
-#EXTINF:-1 tvg-id="leeds-united-vs-fulham" tvg-name="Leeds United vs Fulham" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="PordaX",Leeds United vs Fulham
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558674_gqzm.m3u8?auth_key=1797695524-0-0-66558fedf8780c4a6a91185f56ecc648&token=bbdf9afa4f8557f9&device=4&platform=rrty
-#EXTINF:-1 tvg-id="channel-501" tvg-name="Channel 501" tvg-logo="" group-title="PordaX",Channel 501
-http://193.47.62.44/hls/Q5555AA.m3u8
-#EXTINF:-1 tvg-id="manchester-city-vs-hull-city" tvg-name="Manchester City vs Hull City" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="PordaX",Manchester City vs Hull City
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558681_gqzm.m3u8?auth_key=1797695399-0-0-e9d1bc969f945498abee8d66991a4c55&token=86af870f8e40822a&device=4&platform=rrty
-#EXTINF:-1 tvg-id="channel-503" tvg-name="Channel 503" tvg-logo="" group-title="PordaX",Channel 503
+#EXTINF:-1 tvg-id="barcelona-vs-real-sociedad" tvg-name="Barcelona vs Real Sociedad" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797413590540x302.jpg" group-title="PordaX",Barcelona vs Real Sociedad
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-#EXTINF:-1 tvg-id="valencia-vs-espanyol" tvg-name="Valencia vs Espanyol" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="PordaX",Valencia vs Espanyol
-http://193.47.62.59/hls/PDDD.m3u8
-#EXTINF:-1 tvg-id="excelsior-vs-az-alkmaar" tvg-name="Excelsior vs AZ Alkmaar" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark" group-title="PordaX",Excelsior vs AZ Alkmaar
-http://193.47.62.59/hls/PDDDAAAA.m3u8
-#EXTINF:-1 tvg-id="galatasaray-vs-alanyaspor" tvg-name="Galatasaray vs Alanyaspor" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark" group-title="PordaX",Galatasaray vs Alanyaspor
-http://193.47.62.59/hls/SIIIA.m3u8
-#EXTINF:-1 tvg-id="south-africa-vs-england" tvg-name="South Africa vs England" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark" group-title="PordaX",South Africa vs England
-https://vodnewv2.in-maa-1.linodeobjects.com/promos/Tapmadpromo/master.m3u8
-#EXTINF:-1 tvg-id="india-vs-sri-lanka" tvg-name="India vs Sri Lanka" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark" group-title="PordaX",India vs Sri Lanka
-https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
-#EXTINF:-1 tvg-id="channel-509" tvg-name="Channel 509" tvg-logo="" group-title="PordaX",Channel 509
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8
-#EXTINF:-1 tvg-id="channel-510" tvg-name="Channel 510" tvg-logo="" group-title="PordaX",Channel 510
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8
-#EXTINF:-1 tvg-id="channel-511" tvg-name="Channel 511" tvg-logo="" group-title="PordaX",Channel 511
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8
-#EXTINF:-1 tvg-id="channel-512" tvg-name="Channel 512" tvg-logo="" group-title="PordaX",Channel 512
-https://pordax.pages.dev/api/livetv/proxy?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8
-#EXTINF:-1 tvg-id="channel-513" tvg-name="Channel 513" tvg-logo="" group-title="PordaX",Channel 513
+#EXTINF:-1 tvg-id="vfl-bochum-1848-vs-1-fc-magdeburg" tvg-name="VfL Bochum 1848 vs 1. FC Magdeburg" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark" group-title="PordaX",VfL Bochum 1848 vs 1. FC Magdeburg
+http://193.47.62.59/hls/J000.m3u8
+#EXTINF:-1 tvg-id="channel-496" tvg-name="Channel 496" tvg-logo="" group-title="PordaX",Channel 496
+http://193.47.62.59/hls/J000AAAAAQ.m3u8
+#EXTINF:-1 tvg-id="as-roma-vs-juventus" tvg-name="AS Roma vs Juventus" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="PordaX",AS Roma vs Juventus
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549249_gqzm.m3u8?auth_key=1797712640-0-0-6392733c0eee824cc0d81dd190a3873b&token=76294c745a1955d3&device=4&platform=rrty
+#EXTINF:-1 tvg-id="channel-498" tvg-name="Channel 498" tvg-logo="" group-title="PordaX",Channel 498
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565677_gqzm.m3u8?auth_key=1797713743-0-0-5928901e559be8aa567354aed0fcad88&token=70e09814ec7a53a7&device=4&platform=rrty
+#EXTINF:-1 tvg-id="channel-499" tvg-name="Channel 499" tvg-logo="" group-title="PordaX",Channel 499
+http://193.47.62.41/hls/FF666A.m3u8
+#EXTINF:-1 tvg-id="fc-barcelona-vs-real-sociedad" tvg-name="FC Barcelona vs Real Sociedad" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="PordaX",FC Barcelona vs Real Sociedad
+https://pullal-ibo.njyg56.com/live/sd-6MweaGyxBAdSmzxHKC.m3u8?auth_key=1798055471-0-0-3f76ba6b8926446ef4d8d6b5bccd1e01
+#EXTINF:-1 tvg-id="channel-501" tvg-name="Channel 501" tvg-logo="" group-title="PordaX",Channel 501
+http://193.47.62.59/hls/H444A.m3u8
+#EXTINF:-1 tvg-id="saint-pierre-milizac-vs-paris-saint-germain" tvg-name="Saint-Pierre Milizac vs Paris Saint-Germain" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="PordaX",Saint-Pierre Milizac vs Paris Saint-Germain
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4675552_gqzm.m3u8?auth_key=1797713867-0-0-54f18b0cfff3f871e461b53caddff789&token=877ebbf48771f7f7&device=4&platform=rrty
+#EXTINF:-1 tvg-id="channel-503" tvg-name="Channel 503" tvg-logo="" group-title="PordaX",Channel 503
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="channel-514" tvg-name="Channel 514" tvg-logo="" group-title="PordaX",Channel 514
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/16/47/03-09999.ts
-#EXTINF:-1 tvg-id="channel-515" tvg-name="Channel 515" tvg-logo="" group-title="PordaX",Channel 515
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/16/47/13-09999.ts
-#EXTINF:-1 tvg-id="channel-516" tvg-name="Channel 516" tvg-logo="" group-title="PordaX",Channel 516
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/16/47/23-09999.ts
-#EXTINF:-1 tvg-id="channel-517" tvg-name="Channel 517" tvg-logo="" group-title="PordaX",Channel 517
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/16/47/33-09999.ts
-#EXTINF:-1 tvg-id="channel-518" tvg-name="Channel 518" tvg-logo="" group-title="PordaX",Channel 518
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/16/47/43-09999.ts
+#EXTINF:-1 tvg-id="channel-504" tvg-name="Channel 504" tvg-logo="" group-title="PordaX",Channel 504
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/21/01/16-09959.ts
+#EXTINF:-1 tvg-id="channel-505" tvg-name="Channel 505" tvg-logo="" group-title="PordaX",Channel 505
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/21/01/26-09037.ts
+#EXTINF:-1 tvg-id="channel-506" tvg-name="Channel 506" tvg-logo="" group-title="PordaX",Channel 506
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/21/01/35-09999.ts
+#EXTINF:-1 tvg-id="channel-507" tvg-name="Channel 507" tvg-logo="" group-title="PordaX",Channel 507
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/21/01/45-09999.ts
+#EXTINF:-1 tvg-id="channel-508" tvg-name="Channel 508" tvg-logo="" group-title="PordaX",Channel 508
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/21/01/55-09999.ts

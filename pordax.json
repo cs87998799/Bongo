@@ -1,7 +1,7 @@
 {
   "website": "https://pordax.pages.dev/livetv",
-  "checked_at": "2026-12-19T16:47:58.914448+00:00",
-  "total_streams": 518,
+  "checked_at": "2026-12-19T21:02:15.812197+00:00",
+  "total_streams": 508,
   "streams": [
     {
       "name": "Bangla Vision",
@@ -3908,6 +3908,38 @@
       "source": "network"
     },
     {
+      "name": "Channel 489",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8",
+      "format": "/",
+      "group": "PordaX",
+      "source": "network"
+    },
+    {
+      "name": "Channel 490",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8"
+    },
+    {
+      "name": "Channel 491",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8",
+      "format": "/",
+      "group": "PordaX",
+      "source": "network"
+    },
+    {
+      "name": "Channel 492",
+      "logo": "",
+      "url": "https://pordax.pages.dev/api/livetv/proxy?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8",
+      "format": "/api/livetv/proxy",
+      "group": "PordaX",
+      "source": "network"
+    },
+    {
       "name": "Lapilus vs Mckee",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797289635540x302.jpg",
       "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
@@ -3916,73 +3948,41 @@
       "source": "https://pordax.pages.dev/api/livetv/events"
     },
     {
-      "name": "Burnley vs Stoke City",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "url": "http://193.47.62.50/hls/IVVVAaaa.m3u8",
+      "name": "Barcelona vs Real Sociedad",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797413590540x302.jpg",
+      "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/events"
     },
     {
-      "name": "Middlesbrough vs Portsmouth",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "url": "http://193.47.62.41/hls/POPOPOAAAQQ.m3u8",
+      "name": "VfL Bochum 1848 vs 1. FC Magdeburg",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+      "url": "http://193.47.62.59/hls/J000.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/events"
     },
     {
-      "name": "Norwich City vs Wolverhampton",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "url": "http://193.47.62.44/hls/BFFFAAAQQ.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/events"
-    },
-    {
-      "name": "Southampton vs Blackburn Rovers",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "url": "http://193.47.62.50/hls/IVVVAaaaa.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/events"
-    },
-    {
-      "name": "Wrexham vs Queens Park Rangers",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "url": "http://193.47.62.55/hls/BKKKAAAAQ.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/events"
-    },
-    {
-      "name": "Reading vs Leicester City",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-      "url": "http://193.47.62.50/hls/IVVVAaa.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/events"
-    },
-    {
-      "name": "Grimsby Town vs Barnet",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/25/image/dark",
-      "url": "http://193.47.62.50/hls/IVVV.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/events"
-    },
-    {
-      "name": "Channel 497",
+      "name": "Channel 496",
       "logo": "",
-      "url": "http://193.47.62.55/hls/Q5555.m3u8",
+      "url": "http://193.47.62.59/hls/J000AAAAAQ.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/events"
     },
     {
-      "name": "Bournemouth vs Coventry City",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558660_gqzm.m3u8?auth_key=1797695523-0-0-caec02c65e7bb0c81e9c1d33de1edda6&token=278e217cfffa0fd6&device=4&platform=rrty",
+      "name": "AS Roma vs Juventus",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549249_gqzm.m3u8?auth_key=1797712640-0-0-6392733c0eee824cc0d81dd190a3873b&token=76294c745a1955d3&device=4&platform=rrty",
+      "format": "m3u8",
+      "group": "PordaX",
+      "source": "https://pordax.pages.dev/api/livetv/events"
+    },
+    {
+      "name": "Channel 498",
+      "logo": "",
+      "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565677_gqzm.m3u8?auth_key=1797713743-0-0-5928901e559be8aa567354aed0fcad88&token=70e09814ec7a53a7&device=4&platform=rrty",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/events"
@@ -3990,15 +3990,15 @@
     {
       "name": "Channel 499",
       "logo": "",
-      "url": "http://193.47.62.50/hls/Q5555A.m3u8",
+      "url": "http://193.47.62.41/hls/FF666A.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/events"
     },
     {
-      "name": "Leeds United vs Fulham",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558674_gqzm.m3u8?auth_key=1797695524-0-0-66558fedf8780c4a6a91185f56ecc648&token=bbdf9afa4f8557f9&device=4&platform=rrty",
+      "name": "FC Barcelona vs Real Sociedad",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "url": "https://pullal-ibo.njyg56.com/live/sd-6MweaGyxBAdSmzxHKC.m3u8?auth_key=1798055471-0-0-3f76ba6b8926446ef4d8d6b5bccd1e01",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/events"
@@ -4006,15 +4006,15 @@
     {
       "name": "Channel 501",
       "logo": "",
-      "url": "http://193.47.62.44/hls/Q5555AA.m3u8",
+      "url": "http://193.47.62.59/hls/H444A.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/events"
     },
     {
-      "name": "Manchester City vs Hull City",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558681_gqzm.m3u8?auth_key=1797695399-0-0-e9d1bc969f945498abee8d66991a4c55&token=86af870f8e40822a&device=4&platform=rrty",
+      "name": "Saint-Pierre Milizac vs Paris Saint-Germain",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+      "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4675552_gqzm.m3u8?auth_key=1797713867-0-0-54f18b0cfff3f871e461b53caddff789&token=877ebbf48771f7f7&device=4&platform=rrty",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/events"
@@ -4022,127 +4022,47 @@
     {
       "name": "Channel 503",
       "logo": "",
-      "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/events"
-    },
-    {
-      "name": "Valencia vs Espanyol",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "url": "http://193.47.62.59/hls/PDDD.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/events"
-    },
-    {
-      "name": "Excelsior vs AZ Alkmaar",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "url": "http://193.47.62.59/hls/PDDDAAAA.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/events"
-    },
-    {
-      "name": "Galatasaray vs Alanyaspor",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "url": "http://193.47.62.59/hls/SIIIA.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/events"
-    },
-    {
-      "name": "South Africa vs England",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
-      "url": "https://vodnewv2.in-maa-1.linodeobjects.com/promos/Tapmadpromo/master.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/events"
-    },
-    {
-      "name": "India vs Sri Lanka",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-      "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/events"
-    },
-    {
-      "name": "Channel 509",
-      "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8",
-      "format": "/",
-      "group": "PordaX",
-      "source": "network"
-    },
-    {
-      "name": "Channel 510",
-      "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8",
-      "format": "/",
-      "group": "PordaX",
-      "source": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8"
-    },
-    {
-      "name": "Channel 511",
-      "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8",
-      "format": "/",
-      "group": "PordaX",
-      "source": "network"
-    },
-    {
-      "name": "Channel 512",
-      "logo": "",
-      "url": "https://pordax.pages.dev/api/livetv/proxy?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8",
-      "format": "/api/livetv/proxy",
-      "group": "PordaX",
-      "source": "network"
-    },
-    {
-      "name": "Channel 513",
-      "logo": "",
       "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "network"
     },
     {
-      "name": "Channel 514",
+      "name": "Channel 504",
       "logo": "",
-      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/16/47/03-09999.ts",
+      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/21/01/16-09959.ts",
       "format": "ts",
       "group": "PordaX",
       "source": "network"
     },
     {
-      "name": "Channel 515",
+      "name": "Channel 505",
       "logo": "",
-      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/16/47/13-09999.ts",
+      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/21/01/26-09037.ts",
       "format": "ts",
       "group": "PordaX",
       "source": "network"
     },
     {
-      "name": "Channel 516",
+      "name": "Channel 506",
       "logo": "",
-      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/16/47/23-09999.ts",
+      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/21/01/35-09999.ts",
       "format": "ts",
       "group": "PordaX",
       "source": "network"
     },
     {
-      "name": "Channel 517",
+      "name": "Channel 507",
       "logo": "",
-      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/16/47/33-09999.ts",
+      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/21/01/45-09999.ts",
       "format": "ts",
       "group": "PordaX",
       "source": "network"
     },
     {
-      "name": "Channel 518",
+      "name": "Channel 508",
       "logo": "",
-      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/16/47/43-09999.ts",
+      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/21/01/55-09999.ts",
       "format": "ts",
       "group": "PordaX",
       "source": "network"

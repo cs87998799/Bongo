@@ -1,6 +1,6 @@
 PORDAX LIVE TV DETECTION REPORT
-Checked: 2026-12-19T16:47:58.914448+00:00
-Total stream URLs: 518
+Checked: 2026-12-19T21:02:15.812197+00:00
+Total stream URLs: 508
 
 CHANNELS:
 Bangla Vision | M3U8 | Logo: https://i.imgur.com/nCWgp38.png | https://tvsen5.aynaott.com/tgUzrtunsdrhnsn/index.m3u8
@@ -491,33 +491,23 @@ Tennis Channel 2 | M3U8 | Logo: https://i.imgur.com/tsljAnY.png | https://mumbai
 Channel 486 | M3U8 | Logo: NOT FOUND | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8
 Swerve Combat | M3U8 | Logo: https://i.imgur.com/eFZh7aG.png | https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
 Channel 488 | /API/LIVETV/PROXY | Logo: NOT FOUND | https://pordax.pages.dev/api/livetv/proxy?url=http%3A%2F%2F27.124.71.27%2FT-Sports%2Findex.m3u8
+Channel 489 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8
+Channel 490 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8
+Channel 491 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8
+Channel 492 | /API/LIVETV/PROXY | Logo: NOT FOUND | https://pordax.pages.dev/api/livetv/proxy?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8
 Lapilus vs Mckee | M3U8 | Logo: https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797289635540x302.jpg | https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
-Burnley vs Stoke City | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/18/image/dark | http://193.47.62.50/hls/IVVVAaaa.m3u8
-Middlesbrough vs Portsmouth | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/18/image/dark | http://193.47.62.41/hls/POPOPOAAAQQ.m3u8
-Norwich City vs Wolverhampton | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/18/image/dark | http://193.47.62.44/hls/BFFFAAAQQ.m3u8
-Southampton vs Blackburn Rovers | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/18/image/dark | http://193.47.62.50/hls/IVVVAaaaa.m3u8
-Wrexham vs Queens Park Rangers | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/18/image/dark | http://193.47.62.55/hls/BKKKAAAAQ.m3u8
-Reading vs Leicester City | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/24/image/dark | http://193.47.62.50/hls/IVVVAaa.m3u8
-Grimsby Town vs Barnet | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/25/image/dark | http://193.47.62.50/hls/IVVV.m3u8
-Channel 497 | M3U8 | Logo: NOT FOUND | http://193.47.62.55/hls/Q5555.m3u8
-Bournemouth vs Coventry City | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/17/image/dark | https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558660_gqzm.m3u8?auth_key=1797695523-0-0-caec02c65e7bb0c81e9c1d33de1edda6&token=278e217cfffa0fd6&device=4&platform=rrty
-Channel 499 | M3U8 | Logo: NOT FOUND | http://193.47.62.50/hls/Q5555A.m3u8
-Leeds United vs Fulham | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/17/image/dark | https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558674_gqzm.m3u8?auth_key=1797695524-0-0-66558fedf8780c4a6a91185f56ecc648&token=bbdf9afa4f8557f9&device=4&platform=rrty
-Channel 501 | M3U8 | Logo: NOT FOUND | http://193.47.62.44/hls/Q5555AA.m3u8
-Manchester City vs Hull City | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/17/image/dark | https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558681_gqzm.m3u8?auth_key=1797695399-0-0-e9d1bc969f945498abee8d66991a4c55&token=86af870f8e40822a&device=4&platform=rrty
-Channel 503 | M3U8 | Logo: NOT FOUND | https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-Valencia vs Espanyol | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/8/image/dark | http://193.47.62.59/hls/PDDD.m3u8
-Excelsior vs AZ Alkmaar | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/37/image/dark | http://193.47.62.59/hls/PDDDAAAA.m3u8
-Galatasaray vs Alanyaspor | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/52/image/dark | http://193.47.62.59/hls/SIIIA.m3u8
-South Africa vs England | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark | https://vodnewv2.in-maa-1.linodeobjects.com/promos/Tapmadpromo/master.m3u8
-India vs Sri Lanka | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark | https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
-Channel 509 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8
-Channel 510 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8
-Channel 511 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8
-Channel 512 | /API/LIVETV/PROXY | Logo: NOT FOUND | https://pordax.pages.dev/api/livetv/proxy?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8
-Channel 513 | M3U8 | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
-Channel 514 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/16/47/03-09999.ts
-Channel 515 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/16/47/13-09999.ts
-Channel 516 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/16/47/23-09999.ts
-Channel 517 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/16/47/33-09999.ts
-Channel 518 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/16/47/43-09999.ts
+Barcelona vs Real Sociedad | M3U8 | Logo: https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797413590540x302.jpg | https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+VfL Bochum 1848 vs 1. FC Magdeburg | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/44/image/dark | http://193.47.62.59/hls/J000.m3u8
+Channel 496 | M3U8 | Logo: NOT FOUND | http://193.47.62.59/hls/J000AAAAAQ.m3u8
+AS Roma vs Juventus | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/23/image/dark | https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549249_gqzm.m3u8?auth_key=1797712640-0-0-6392733c0eee824cc0d81dd190a3873b&token=76294c745a1955d3&device=4&platform=rrty
+Channel 498 | M3U8 | Logo: NOT FOUND | https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565677_gqzm.m3u8?auth_key=1797713743-0-0-5928901e559be8aa567354aed0fcad88&token=70e09814ec7a53a7&device=4&platform=rrty
+Channel 499 | M3U8 | Logo: NOT FOUND | http://193.47.62.41/hls/FF666A.m3u8
+FC Barcelona vs Real Sociedad | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/8/image/dark | https://pullal-ibo.njyg56.com/live/sd-6MweaGyxBAdSmzxHKC.m3u8?auth_key=1798055471-0-0-3f76ba6b8926446ef4d8d6b5bccd1e01
+Channel 501 | M3U8 | Logo: NOT FOUND | http://193.47.62.59/hls/H444A.m3u8
+Saint-Pierre Milizac vs Paris Saint-Germain | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/335/image/dark | https://rrty-sound.hunbiad.cn/rrty/sd-1-4675552_gqzm.m3u8?auth_key=1797713867-0-0-54f18b0cfff3f871e461b53caddff789&token=877ebbf48771f7f7&device=4&platform=rrty
+Channel 503 | M3U8 | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
+Channel 504 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/21/01/16-09959.ts
+Channel 505 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/21/01/26-09037.ts
+Channel 506 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/21/01/35-09999.ts
+Channel 507 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/21/01/45-09999.ts
+Channel 508 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/19/21/01/55-09999.ts
