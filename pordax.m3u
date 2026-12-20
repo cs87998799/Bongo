@@ -745,7 +745,7 @@ https://stream8.cinerama.uz/1041/tracks-v1a1/mono.m3u8
 https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8
 #EXTINF:-1 tvg-id="ten-sports" tvg-name="TEN Sports" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sony_TEN_logo_new.png/330px-Sony_TEN_logo_new.png" group-title="PordaX",TEN Sports
 https://live.incableinternet.com/ten-sports/master.m3u8
-#EXTINF:-1 tvg-id="international-league-t20" tvg-name="International League T20" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10" group-title="PordaX",International League T20
+#EXTINF:-1 tvg-id="channel-374" tvg-name="Channel 374" tvg-logo="" group-title="PordaX",Channel 374
 https://live.msnetworks.net/ten-sports/master.m3u8
 #EXTINF:-1 tvg-id="star-sports-1-hindi" tvg-name="Star Sports 1 Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_1_Hindi.png" group-title="PordaX",Star Sports 1 Hindi
 https://starsportshindiii.pages.dev/index.m3u8
@@ -1001,65 +1001,63 @@ https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8
 https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="channel-501" tvg-name="Channel 501" tvg-logo="" group-title="PordaX",Channel 501
 https://pordax.pages.dev/api/livetv/proxy?url=http%3A%2F%2F27.124.71.27%2FT-Sports%2Findex.m3u8
-#EXTINF:-1 tvg-id="channel-502" tvg-name="Channel 502" tvg-logo="" group-title="PordaX",Channel 502
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8
-#EXTINF:-1 tvg-id="channel-503" tvg-name="Channel 503" tvg-logo="" group-title="PordaX",Channel 503
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8
-#EXTINF:-1 tvg-id="channel-504" tvg-name="Channel 504" tvg-logo="" group-title="PordaX",Channel 504
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8
-#EXTINF:-1 tvg-id="channel-505" tvg-name="Channel 505" tvg-logo="" group-title="PordaX",Channel 505
-https://pordax.pages.dev/api/livetv/proxy?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8
-#EXTINF:-1 tvg-id="channel-506" tvg-name="Channel 506" tvg-logo="" group-title="PordaX",Channel 506
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="channel-507" tvg-name="Channel 507" tvg-logo="" group-title="PordaX",Channel 507
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/20/17/03/09-09999.ts
-#EXTINF:-1 tvg-id="qualifier-leg-london-gbr" tvg-name="Qualifier Leg - London (GBR)" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797237978540x302.jpg" group-title="PordaX",Qualifier Leg - London (GBR)
-https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
-#EXTINF:-1 tvg-id="celta-vs-atletico-madrid" tvg-name="Celta vs Atletico Madrid" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797414112540x302.jpg" group-title="PordaX",Celta vs Atletico Madrid
+#EXTINF:-1 tvg-id="deportivo-vs-real-madrid" tvg-name="Deportivo vs Real Madrid" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797414593540x302.jpg" group-title="PordaX",Deportivo vs Real Madrid
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
-#EXTINF:-1 tvg-id="ilt-international-league-t20" tvg-name="ILT International League T20" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10" group-title="PordaX",ILT International League T20
-https://falconstream.zee5.com/cmaf/live/2109038/ILT20S5-M01-201226_HIN/master.m3u8?hdntl=exp=1797864564~acl=%2f*~id=GTX-780s_0-1-6z51111264_bot_e150a85711e9a4028141f97a2ff1~data=hdntl,2109038,ILT20S5-M01-201226,HIN,a7ead6a2bce5071594f64474c431b8e8024ba51b019ffceac0f32372bf22d2aa~hmac=35eb1ce6c7eaf3cacca997537070d8658f2fbd1b571b2427b1158d01b07cbd31
-#EXTINF:-1 tvg-id="channel-511" tvg-name="Channel 511" tvg-logo="" group-title="PordaX",Channel 511
-http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
-#EXTINF:-1 tvg-id="celta-vigo-vs-atl-tico-madrid" tvg-name="Celta Vigo vs Atlético Madrid" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="PordaX",Celta Vigo vs Atlético Madrid
-http://193.47.62.50/hls/VYYYAA.m3u8
-#EXTINF:-1 tvg-id="go-ahead-eagles-vs-afc-ajax" tvg-name="Go Ahead Eagles vs AFC Ajax" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark" group-title="PordaX",Go Ahead Eagles vs AFC Ajax
-http://193.47.62.50/hls/VYYYAAAAQQQQ.m3u8
-#EXTINF:-1 tvg-id="be-ikta-jk-vs-aykur-rizespor" tvg-name="Beşiktaş JK vs Çaykur Rizespor" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark" group-title="PordaX",Beşiktaş JK vs Çaykur Rizespor
-http://193.47.62.50/hls/K444A.m3u8
+#EXTINF:-1 tvg-id="nfl-redzone" tvg-name="NFL Redzone" tvg-logo="https://static.flashscore.com/res/image/data/W6t8omXI-prCDKdX1.png" group-title="PordaX",NFL Redzone
+http://193.47.62.41/hls/HH888AAAA.m3u8
+#EXTINF:-1 tvg-id="psv-eindhoven-vs-pec-zwolle" tvg-name="PSV Eindhoven vs PEC Zwolle" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark" group-title="PordaX",PSV Eindhoven vs PEC Zwolle
+http://193.47.62.50/hls/I666QQQQQAAAA.m3u8
+#EXTINF:-1 tvg-id="channel-505" tvg-name="Channel 505" tvg-logo="" group-title="PordaX",Channel 505
+http://193.47.62.50/hls/UYYY.m3u8
+#EXTINF:-1 tvg-id="atalanta-vs-ssc-napoli" tvg-name="Atalanta vs SSC Napoli" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="PordaX",Atalanta vs SSC Napoli
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549216_gqzm.m3u8?auth_key=1797798285-0-0-08c412f16f158bab4408300a38eda026&token=ed3c967c7de8ae90&device=4&platform=rrty
+#EXTINF:-1 tvg-id="channel-507" tvg-name="Channel 507" tvg-logo="" group-title="PordaX",Channel 507
+http://193.47.62.48/hls/UYYYA.m3u8
+#EXTINF:-1 tvg-id="brooklyn-nets-vs-washington-wizards" tvg-name="Brooklyn Nets vs Washington Wizards" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="PordaX",Brooklyn Nets vs Washington Wizards
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8
+#EXTINF:-1 tvg-id="rc-lens-vs-us-reipertswiller" tvg-name="RC Lens vs US Reipertswiller" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="PordaX",RC Lens vs US Reipertswiller
+http://193.47.62.48/hls/UYYYAAA.m3u8
+#EXTINF:-1 tvg-id="channel-510" tvg-name="Channel 510" tvg-logo="" group-title="PordaX",Channel 510
+http://193.47.62.52/hls/UCCCaa.m3u8
+#EXTINF:-1 tvg-id="deportivo-de-a-coru-a-vs-real-madrid" tvg-name="Deportivo de A Coruña vs Real Madrid" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="PordaX",Deportivo de A Coruña vs Real Madrid
+https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4565676_gqzm.m3u8?auth_key=1797798411-0-0-8b3f8539236e06d96ed4e33e37603cae&token=8bfcc7f628d360ef&device=4&platform=rrty
+#EXTINF:-1 tvg-id="santa-clara-vs-vit-ria-sc" tvg-name="Santa Clara vs Vitória SC" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="PordaX",Santa Clara vs Vitória SC
+http://193.47.62.48/hls/UYYYAAAQQAA.m3u8
+#EXTINF:-1 tvg-id="channel-513" tvg-name="Channel 513" tvg-logo="" group-title="PordaX",Channel 513
+http://193.47.62.48/hls/UYYYAAAQQ.m3u8
+#EXTINF:-1 tvg-id="toronto-raptors-vs-houston-rockets" tvg-name="Toronto Raptors vs Houston Rockets" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="PordaX",Toronto Raptors vs Houston Rockets
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5a97f897-0789-4375-a8f8-349359630111/master.m3u8
 #EXTINF:-1 tvg-id="channel-515" tvg-name="Channel 515" tvg-logo="" group-title="PordaX",Channel 515
-http://193.47.62.50/hls/K444AA.m3u8
-#EXTINF:-1 tvg-id="al-nassr-vs-al-kholood" tvg-name="Al-Nassr vs Al-Kholood" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="PordaX",Al-Nassr vs Al-Kholood
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4658725_gqzm.m3u8?auth_key=1797785993-0-0-7445913e8e8885720080dd3363d06bff&token=3c61f76c97d281b0&device=4&platform=rrty
+http://193.47.62.48/hls/UYYYAAAQQA.m3u8
+#EXTINF:-1 tvg-id="memphis-grizzlies-vs-phoenix-suns" tvg-name="Memphis Grizzlies vs Phoenix Suns" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="PordaX",Memphis Grizzlies vs Phoenix Suns
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e1569009-e205-450e-8348-cd0b39d0b45e/master.m3u8
 #EXTINF:-1 tvg-id="channel-517" tvg-name="Channel 517" tvg-logo="" group-title="PordaX",Channel 517
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558657_gqzm.m3u8?auth_key=1797787605-0-0-02c08f05dc91ccd2f4bbafd5abcd9bab&token=e22d7fe37c344caf&device=4&platform=rrty
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8
 #EXTINF:-1 tvg-id="channel-518" tvg-name="Channel 518" tvg-logo="" group-title="PordaX",Channel 518
-http://193.47.62.55/hls/UCCCa.m3u8
-#EXTINF:-1 tvg-id="arsenal-vs-manchester-united" tvg-name="Arsenal vs Manchester United" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="PordaX",Arsenal vs Manchester United
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=
-#EXTINF:-1 tvg-id="1-fc-union-berlin-vs-tsg-hoffenheim" tvg-name="1. FC Union Berlin vs TSG Hoffenheim" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark" group-title="PordaX",1. FC Union Berlin vs TSG Hoffenheim
-http://193.47.62.50/hls/K444AAAAAQQQ.m3u8
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8
+#EXTINF:-1 tvg-id="channel-519" tvg-name="Channel 519" tvg-logo="" group-title="PordaX",Channel 519
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8
+#EXTINF:-1 tvg-id="channel-520" tvg-name="Channel 520" tvg-logo="" group-title="PordaX",Channel 520
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FpVzteoMc_GETyY_hTl0uxJBR3IMJbSt6SIKjK5FUgAzJCK68px9adRwkL0V-a7kcnNUy-S0dHgx32usuaP6YKfjEQ6HTQlTQeWubEnEDL56dzvkbFLv3QyzmUtZFYVc-0Ql87iHmTHD2V23R_UMeObbNMLJqWzOGNbMXaCrDShPu2KNsE4gGKdBwh_yTITlBGKT5hu-j2vjgWcCrPgBLimGkr1ULLUZKlujXKw3vEmIp0sy46vjXdXCj3TqGlQEMTbiG3xu2rfAnQTiK_NhxL1nMZLbEKEGtqoejtqzoISQBFTOfjgFitMnKmuY51gM0L2TdWsK5mWynpwzl1YoEV2-RcXUfQSCoVhavYUZUySYo1f8JwE8.ts
 #EXTINF:-1 tvg-id="channel-521" tvg-name="Channel 521" tvg-logo="" group-title="PordaX",Channel 521
-http://193.47.62.50/hls/L777AAAA.m3u8
-#EXTINF:-1 tvg-id="genoa-vs-udinese" tvg-name="Genoa vs Udinese" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="PordaX",Genoa vs Udinese
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549223_gqzm.m3u8?auth_key=1797788841-0-0-87622036bf0fc5ed6e65f6814aabf468&token=473ee709292b0ad5&device=4&platform=rrty
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FtE2aaJdWj6uPWvnY8sgRncDWTevMYERtQArroA962Yv783C5RHQuqtokUXsoEyIm9d5r___1qcdTUFnAh5043b98OX1WcvBoJGDKS8SvosZyPj7-lU7UqAAdkSfUpBQcpPKw7AuKjzrGoH-o-xJlKGIbr020ENWqITr-kiYTSNhPbIdm1TWvr1H2Y3HYNCcksAB6XFEm0SLJJPD6C19x3ggFX3FFfAn3eYhxUIziamgOt1QjECUCqgdxa7ct4Yf8HAW69jVpaU_NJwp0kGuYM605b7OKUODqul8oCAyQPsw7xtqFiioNRyd_7HoeAX2JO_Xa1Xxz8yav2Xish3aarIp4TWDIDUaUuEl14TpX4lo60JrysMk.ts
+#EXTINF:-1 tvg-id="channel-522" tvg-name="Channel 522" tvg-logo="" group-title="PordaX",Channel 522
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FFloqcDWpfS3qGJik9sOkUWN-ywOgO9h8mB_vlScmZ9rYde7BMHKbfq6EfHgFEPadIPRguUT_J4qKbVk_LvS27lrCqWBPaMy9P4xYTJTXkeA_LOYigoXrYyW7rH9f4yjVTREnX_bweon_QeGY2gARVje2jwy7P0pCBvGiHvJIcVBTYSaxB1bzi2xKvSDDcGFYOuYSqdUhb76_Qon9TjJVxlJPcR4KeAdF2OX3N6chqO_P3KaNn7wS0yHr0LelkwRCwIkgaila3mcEvMPH58O33w4ET6U8U-zDfabrabwXu65f-ByMGt1R1M7gz9C_5kW2iomWAZdxgol_3A3Gg4MNK1bvo4KVMSe88PApSksQa4tZWfVbIsw.ts
 #EXTINF:-1 tvg-id="channel-523" tvg-name="Channel 523" tvg-logo="" group-title="PordaX",Channel 523
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/20/17/03/19-09999.ts
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FzUwP8vmALKw0Jj5Lr_3HFGZu3dadcSRLCyCxjVEtsiiR08nOjn-p6kUjYNcRL-LI0VZVl0JR_0AffkOx35uGI1YQMxR5aLEfDGGC_rHjaNwBRqKS6Ii16JV2weDbb8WnPJxSQPK7Ddi_q8nbYSL4qenpkhs3VMaFVPOdAQrgU6_d2SAhShVZrXglaKOlCrUeea1NAsP4roJfy41pU_2j_J84jbhTKhws4qPRdJPeSCTnNDvUb7Y1t66ThtDVigLzSnfnnx2YGLdH1jghNcSgtJVbry1-t2iyUufm5hwvLGIiyMGtmBL3ltjwGoJUni1RyflGOc_ftaGuwQVBayLTFWqt-AGtSfieOLcTVtWdK5smBaCabuU.ts
 #EXTINF:-1 tvg-id="channel-524" tvg-name="Channel 524" tvg-logo="" group-title="PordaX",Channel 524
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/20/17/03/29-09999.ts
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FEexomibFzix2YEGQEeUDGOur3Qbs0x286X_A9EAFHzVumEnvdpfPfAuTNzRwk16wAvq7Zvv1xT1UDXO7Jv_YUww3ru8zTAQKFy2WXszoIb183YDi5U2j9rz1h0Hq0b9rst5YNlEtYgTgGhUbZemZ3veSTI73tdBsSIOgvUtIuAXw_BzYHTXuHDXQAGuPsX0wljqkewv0ge-KXZFPSZcU-tONtq6Brl8wB_5TmArD06UpYL1-t8ZBHUyPcMVsQKCdp6Hebtm-BAEHL0oxTLPWOH9UWoHKw7mTCgKJ9tC8geFs6ES0sfmdqGruWpqKAWWugDvnxl-2U6tNFi9umF8MzDITxFbkV6LJELNSUGuf9etKlzUzb4E.ts
 #EXTINF:-1 tvg-id="channel-525" tvg-name="Channel 525" tvg-logo="" group-title="PordaX",Channel 525
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FA0YyUWAPqp5kZdfpO00G9JfZ4We4rbkfmTeIQ88JY349N4A4IOMm9yFR9XMpmaYMcB4_BINshDehcmEuJQHZtnOg1q2TNo-JeEqBAaA4Ca-g9KVeYF0Hq4FA8b4mlTpkzKVYpXrFIXc2PKJjeiydsrUNuA9Zuo5o2AYsN7o_Hej0imBHAgCp7ngrDW1SBXY7mfApiY4tGEx-k63R9d6oxnbasHJSsbf0tH4d1IqCsmvDlqmfspT-3x2VN0IVG1D26g8p1kUTAYv_LWBIwu7XcJM1ERkYMsFLX3qrAayq.ts
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252F9wHxdCWCEKFtXsPZmue6JlqPFGGqUjdwvKSuBVssP0Q2ypI86FMWzIPyj91s2aqtfnGAEHW3URHpey-xb7BGOlqabnSA9Ys1xCJBfQnr0Q5EyldpQUBJ52Lx2hl5Ppn5LjFgW_YkiccVHcMQJfcZC3HsdYDpTmRcyI2o9_JXhlunfPieh1qr_F7-gTlBdgjDxIk3kL_q7Cg78vRyHM3Zu8UCCuKOF76irGVWbrlNxy04QNsk8NaCoTWrGqqPQ3fDdsn1ZTPbf_1OUUDrHK7Cap4FrIZFtvekiMneay_cf0VljPNt7FYC0JPjkeEGz97Mlgy4ZHcY-6Jr2DIuRbSCfnIw_PclkUygVKrkrrlzP1yH9E3Vk4U.ts
 #EXTINF:-1 tvg-id="channel-526" tvg-name="Channel 526" tvg-logo="" group-title="PordaX",Channel 526
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FCsJ4COo8tbSrCtBpVLH2_MA0bkb_uOB5yf4BwuJSOM67kiC4n9yyyCVkCG3y7OUU8O6rqJXUcDWCAGkakSluFA2Lrelf3ElJPgy9ra5JTGLcUS0bM6FN4bYqUnugcdjQSSeAJTo6wi45IMZOlGybMRmPBFHous7GTGkDF5Nr2Wyv5xvrR5I0hU3OpIYSi0UhgA3k0_qD2iNRUH7TTpC57Iw79EvjzKCdKuCz2vz4dMrTkBa-Lvl9Rd9Vs-Y-m7ViChyvtxZWmJSH8gMctMnoWoro5Hso3rWGuZHbsigi.ts
+https://pordax.pages.dev/api/livetv/proxy?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8
 #EXTINF:-1 tvg-id="channel-527" tvg-name="Channel 527" tvg-logo="" group-title="PordaX",Channel 527
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252F0UZB5Cn-nbrf0I6AXW8HsJPpJbHNM_iJnW_sCDyLHO9Aw1iBVRAcp3d-N4YMNJaDI7DoqajxVIFNiX8ZKojDfd4XOssr5QVgYDjKRQrc9DgtYPBRRqShcg9KoFEA1He03Q8V2BImPOjCsaksoEB-YFzDfQp8TwAHmn7iYEwVjzN-PFioYInYkcPaLmWNQ4JR0xnktjBMum-lYjWi-0_731PfylGow0AbnW1wDDHQDdqY3v8aUMjkuy1Dp9kk0jNZMbVUJ7vW7NzWy4bzueMDnv2aZnCYMeDtrhZOjzpb.ts
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="channel-528" tvg-name="Channel 528" tvg-logo="" group-title="PordaX",Channel 528
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FgqvXtJIpwgEdFKOLJRZ2i8oHEj2MJloBOdwwu21NPpjPMYyZRoN3nKe3_STV3bq75O_OgnOLJlHTI8RQRxowAEqcZYgMAKtCQBStzbVwfHOrAR64WaSQie9z8p5NqzeyrUAu-BdUKf0dmwAXprHc8dvZKrnP1_IRJN81HG0Kq4j9jDux9GloB5Q6-sYR7H9pqosusjywD5Bmd6phumRK211j1RfoXfdYmoi3lghvmW60CIwe26HjKagBFkXRUL96Pb4mQHqduQ6ND2ceMNH83x3Bs6Ky2O0aYQvSN9DV.ts
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/20/21/18/41-09999.ts
 #EXTINF:-1 tvg-id="channel-529" tvg-name="Channel 529" tvg-logo="" group-title="PordaX",Channel 529
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FtwllFdpNaSwmYG5aGot35rv5oQFh98uYxBVbxObM7Myr6qfwZI0EomJfKu-M7UZ250mLmeYzks5DUZ2y2msnfwaYzYE5VQu0S5kBQ1aAZSm0ZntoK7iJXk1NIqyrAYDE4MwAbji5WlZO95zPsUab38VL6qd5TBXFJqKKDi3A5ccTQqBwJYREdpRTBq4ipVqReGJd0ocAe_DOkiHqef-J_IQxOpg4lyN-mgFecOA9oUKQTQxQ8QsUrkGTT9XnLzqL-5QomsaImR6H5S7-SAf1VsVMYXzzvR43jtvPbr2j.ts
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/20/21/18/51-09999.ts
 #EXTINF:-1 tvg-id="channel-530" tvg-name="Channel 530" tvg-logo="" group-title="PordaX",Channel 530
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FA5ub00F_j5aLgHaTXsf76mrdbXZ_SYZWhWQ80HEXzKr1PiJshuem7s_1XG2Dxhhk26BDbAN_j2XI0KTgBPCQQhFMEbuF0HG7iLmKQ5qDOCzkvfEr5EpAQ05_vNViTxek8tJ2ER33qZ5ohfSgjksnUR-nWXT_y5zR6oL9XbcSmsk1xTP_4YytbLUtpDm8arx4A8Kh9HaJP-70S9QqpAI1fpnlpiKCj89y2eIXeVNlQ3lgbNAJZ57P9cOhadvkHeqgPVzdxdaR5bdhqf8py8eh-mR7b7FF4VQbaDyOIQdj.ts
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/20/21/19/01-09999.ts
 #EXTINF:-1 tvg-id="channel-531" tvg-name="Channel 531" tvg-logo="" group-title="PordaX",Channel 531
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/20/17/03/39-09999.ts
-#EXTINF:-1 tvg-id="channel-532" tvg-name="Channel 532" tvg-logo="" group-title="PordaX",Channel 532
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/20/17/03/49-09999.ts
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/20/21/19/11-09999.ts
