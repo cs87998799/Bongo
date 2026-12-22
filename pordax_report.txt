@@ -1,6 +1,6 @@
 PORDAX LIVE TV DETECTION REPORT
-Checked: 2026-12-21T14:42:22.400659+00:00
-Total stream URLs: 481
+Checked: 2026-12-22T00:15:16.668793+00:00
+Total stream URLs: 485
 
 CHANNELS:
 Bangla Vision | M3U8 | Logo: https://i.imgur.com/nCWgp38.png | https://tvsen5.aynaott.com/tgUzrtunsdrhnsn/index.m3u8
@@ -49,41 +49,41 @@ BTV Chattogram | M3U8 | Logo: https://thumb.wikimedia.org/wikipedia/commons/thum
 Bangla TV | M3U8 | Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bangla_TV_logo.svg/330px-Bangla_TV_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail | https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
 Channel 45 | M3U8 | Logo: NOT FOUND | https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8
 Channel 46 | M3U8 | Logo: NOT FOUND | https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
-Channel 47 | M3U8 | Logo: NOT FOUND | https://cdn.ghuddi.live/Bangla_TV/Bangla_TV_BD/playlist.m3u8
 Bijoy TV | M3U8 | Logo: https://limon-iptv-image.vercel.app/BD/Bijoy-TV.png | https://tvsen6.aynaott.com/N8Xfbsdhsdhsdhb/index.m3u8
-Channel 49 | M3U8 | Logo: NOT FOUND | https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
-Channel 50 | M3U8 | Logo: https://backoffice.channel24bd.tv/media/common/logo-fb-pages.png | https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8
-Channel 51 | M3U8 | Logo: NOT FOUND | https://drk6xq0vhn.gpcdn.net/hls/channel_24_720/index.m3u8
-Channel 52 | M3U8 | Logo: NOT FOUND | https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
-Channel 53 | M3U8 | Logo: NOT FOUND | https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8
-Channel 54 | M3U8 | Logo: https://www.channelionline.com/brand/channel-i-logo.webp | https://tvsen3.b-cdn.net/qUud8Nxs/index.m3u8
-Channel 55 | M3U8 | Logo: NOT FOUND | https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/tracks-v1a1/mono.m3u8
-Channel 56 | M3U8 | Logo: NOT FOUND | https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
-Channel 57 | M3U8 | Logo: NOT FOUND | https://nkafmbewiff.gpcdn.net/tile_5/1080p.m3u8
-Channel 58 | M3U8 | Logo: NOT FOUND | https://iptv-proxy.ahmed-bd-org.workers.dev/channel-i/index.m3u8
-Channel 59 | M3U8 | Logo: NOT FOUND | https://iptvlive.ahmed-bd-org.workers.dev/channel-i-hd-1/index.m3u8
-Channel 60 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/bioscope/hls/bs_live_2208953348638375939/master.m3u8
-Channel 61 | M3U8 | Logo: NOT FOUND | https://playztv-apps.pages.dev/channel-i/index.m3u8
+Channel 48 | M3U8 | Logo: NOT FOUND | https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
+Channel 49 | M3U8 | Logo: https://backoffice.channel24bd.tv/media/common/logo-fb-pages.png | https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8
+Channel 50 | M3U8 | Logo: NOT FOUND | https://drk6xq0vhn.gpcdn.net/hls/channel_24_720/index.m3u8
+Channel 51 | M3U8 | Logo: NOT FOUND | https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
+Channel 52 | M3U8 | Logo: NOT FOUND | https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8
+Channel 53 | M3U8 | Logo: https://www.channelionline.com/brand/channel-i-logo.webp | https://tvsen3.b-cdn.net/qUud8Nxs/index.m3u8
+Channel 54 | M3U8 | Logo: NOT FOUND | https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/tracks-v1a1/mono.m3u8
+Channel 55 | M3U8 | Logo: NOT FOUND | https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
+Channel 56 | M3U8 | Logo: NOT FOUND | https://nkafmbewiff.gpcdn.net/tile_5/1080p.m3u8
+Channel 57 | M3U8 | Logo: NOT FOUND | https://iptv-proxy.ahmed-bd-org.workers.dev/channel-i/index.m3u8
+Channel 58 | M3U8 | Logo: NOT FOUND | https://iptvlive.ahmed-bd-org.workers.dev/channel-i-hd-1/index.m3u8
+Channel 59 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/bioscope/hls/bs_live_2208953348638375939/master.m3u8
+Channel 60 | M3U8 | Logo: NOT FOUND | https://playztv-apps.pages.dev/channel-i/index.m3u8
 DBC News | M3U8 | Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/%E0%A6%A1%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A6%BF_%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%9C%E2%80%93%E0%A6%8F%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg/330px-%E0%A6%A1%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A6%BF_%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%9C%E2%80%93%E0%A6%8F%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail | https://tvsen6.aynaott.com/pF66Tkzxfnunutnusu/index.m3u8
-Channel 63 | M3U8 | Logo: NOT FOUND | https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/tracks-v1a1/mono.m3u8
-Channel 64 | M3U8 | Logo: NOT FOUND | https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/playlist.m3u8
-Channel 65 | M3U8 | Logo: NOT FOUND | https://iptv-proxy.ahmed-bd-org.workers.dev/dbc-news/index.m3u8
-Channel 66 | M3U8 | Logo: NOT FOUND | https://playztv-apps.pages.dev/dbc-news/index.m3u8
-Channel 67 | M3U8 | Logo: NOT FOUND | https://iptvlive.ahmed-bd-org.workers.dev/dbc-news-hd-1/index.m3u8
+Channel 62 | M3U8 | Logo: NOT FOUND | https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/tracks-v1a1/mono.m3u8
+Channel 63 | M3U8 | Logo: NOT FOUND | https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/playlist.m3u8
+Channel 64 | M3U8 | Logo: NOT FOUND | https://iptv-proxy.ahmed-bd-org.workers.dev/dbc-news/index.m3u8
+Channel 65 | M3U8 | Logo: NOT FOUND | https://playztv-apps.pages.dev/dbc-news/index.m3u8
+Channel 66 | M3U8 | Logo: NOT FOUND | https://iptvlive.ahmed-bd-org.workers.dev/dbc-news-hd-1/index.m3u8
 Deepto TV | M3U8 | Logo: https://thumb.wikimedia.org/wikipedia/en/thumb/0/00/Logo_of_Deepto_TV.svg/330px-Logo_of_Deepto_TV.svg.png | https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
-Channel 69 | M3U8 | Logo: NOT FOUND | https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
+Channel 68 | M3U8 | Logo: NOT FOUND | https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
 Desh TV | M3U8 | Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Logo_of_Desh_TV.svg/330px-Logo_of_Desh_TV.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail | https://tvsen6.aynaott.com/ryFkXfhmcgjfhfhfnf/index.m3u8
-Channel 71 | M3U8 | Logo: NOT FOUND | http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8
-Channel 72 | M3U8 | Logo: NOT FOUND | https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/playlist.m3u8
+Channel 70 | M3U8 | Logo: NOT FOUND | http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8
+Channel 71 | M3U8 | Logo: NOT FOUND | https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/playlist.m3u8
 Duronto TV | M3U8 | Logo: https://limon-iptv-image.vercel.app/Kids/Duronto.png | https://drk6xq0vhn.gpcdn.net/hls/duronto_tv.m3u8
-Channel 74 | M3U8 | Logo: NOT FOUND | https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip
-Channel 75 | M3U8 | Logo: NOT FOUND | https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8
-Channel 76 | M3U8 | Logo: NOT FOUND | https://livetv.shamon-cable.net:8443/Duronto/index.m3u8
-Channel 77 | M3U8 | Logo: NOT FOUND | https://livetv.shamon-cable.net:8443/Duronto/index.m3u8?token=scn
+Channel 73 | M3U8 | Logo: NOT FOUND | https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip
+Channel 74 | M3U8 | Logo: NOT FOUND | https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8
+Channel 75 | M3U8 | Logo: NOT FOUND | https://livetv.shamon-cable.net:8443/Duronto/index.m3u8
+Channel 76 | M3U8 | Logo: NOT FOUND | https://livetv.shamon-cable.net:8443/Duronto/index.m3u8?token=scn
 ETV | M3U8 | Logo: https://limon-iptv-image.vercel.app/BD/ETV.png | https://tvsen6.aynaott.com/y4mEVZNAbxfgjfj/index.m3u8
 Ekattor TV | M3U8 | Logo: https://thumb.wikimedia.org/wikipedia/en/thumb/5/57/Ekattor_TV_logo.svg/330px-Ekattor_TV_logo.svg.png | https://tvsen6.aynaott.com/EWDrV5Qskaeryhajhjhjh/index.m3u8
-Channel 80 | M3U8 | Logo: NOT FOUND | https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
-Channel 81 | M3U8 | Logo: NOT FOUND | https://playztv-apps.pages.dev/ekattor-tv/index.m3u8
+Channel 79 | M3U8 | Logo: NOT FOUND | https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
+Channel 80 | M3U8 | Logo: NOT FOUND | https://playztv-apps.pages.dev/ekattor-tv/index.m3u8
+Channel 81 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/live/ekattor/master.m3u8
 Ekhon TV | M3U8 | Logo: https://payload-bucket.fringecore.sh/ekhon-tv-768x292.webp | https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/tracks-v1a1/mono.m3u8
 Channel 83 | M3U8 | Logo: NOT FOUND | http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8
 Ekushey TV | M3U8 | Logo: https://limon-iptv-image.vercel.app/BD/ETV.png | https://ekusheyserver.com/etvlivesn.m3u8
@@ -147,16 +147,16 @@ ZB Cartoon HD | M3U8 | Logo: https://i.imgur.com/BbFNpMr.jpeg | https://server.z
 Discovery Science | M3U8 | Logo: https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540 | https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8
 Channel 143 | M3U8 | Logo: NOT FOUND | http://maxotts.maxdigitaltv.com/x-media/C91/index.m3u8
 Kabaddi 24x7 | M3U8 | Logo: https://papaji.freetvindia.com/media/kabaddi_24x7.png | https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8
+Channel 145 | M3U8 | Logo: NOT FOUND | https://livetv.shamon-cable.net:8443/Star-select-1/index.m3u8?token=scn
 Star Sports 2 HD | M3U8 | Logo: https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg | http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8
-Channel 146 | M3U8 | Logo: NOT FOUND | http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8
+Channel 147 | M3U8 | Logo: NOT FOUND | http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8
 Cricbuzz HD | M3U8 | Logo: https://thumb.wikimedia.org/wikipedia/en/thumb/7/7e/Cricbuzz_Logo.svg/330px-Cricbuzz_Logo.svg.png | http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
-Channel 148 | M3U8 | Logo: NOT FOUND | https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Cricbuzz.m3u8
+Channel 149 | M3U8 | Logo: NOT FOUND | https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Cricbuzz.m3u8
 Sony Sports Ten 1 | M3U8 | Logo: https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540 | https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
-Channel 150 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/sonyliv/channel/sonysports1hd/live.m3u8
+Channel 151 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/sonyliv/channel/sonysports1hd/live.m3u8
 Sony Sports Ten 2 | M3U8 | Logo: https://dtil.tmsimg.com/assets/s157592_ld_h15_aa.png?lock=720x540 | https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
-Channel 152 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/sonyliv/channel/sonysports2hd/live.m3u8
-Channel 153 | M3U8 | Logo: NOT FOUND | http://103.16.24.4:8083/6.m3u8
-Channel 154 | M3U8 | Logo: NOT FOUND | https://livetv.shamon-cable.net:8443/Star-select-1/index.m3u8?token=scn
+Channel 153 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/sonyliv/channel/sonysports2hd/live.m3u8
+Channel 154 | M3U8 | Logo: NOT FOUND | http://103.16.24.4:8083/6.m3u8
 Star Sports 1 HD | M3U8 | Logo: https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg | https://swapnofilx.duckdns.org/api/sports-channels/star-sports-1/live.m3u8
 7S Music | M3U8 | Logo: https://i.imgur.com/zDiIhdN.png | https://cdn.pishow.tv/ott/live/1257/master.m3u8
 Channel 157 | M3U8 | Logo: NOT FOUND | https://fta.ektv.in/live/771/master.m3u8
@@ -211,41 +211,41 @@ Channel 205 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/sonyli
 Channel 206 | M3U8 | Logo: NOT FOUND | https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
 Zee TV | M3U8 | Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Zee_TV_2025.svg/330px-Zee_TV_2025.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail | https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
 Channel 208 | M3U8 | Logo: NOT FOUND | https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8
-Channel 209 | M3U8 | Logo: NOT FOUND | http://41.205.93.154/ZEE-TV/index.m3u8
-Channel 210 | M3U8 | Logo: NOT FOUND | https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8
-Channel 211 | M3U8 | Logo: NOT FOUND | https://drk6xq0vhn.gpcdn.net/hls/zee_cinema_hd_t4tm1xp7lv5fd9z.m3u8
-Channel 212 | M3U8 | Logo: NOT FOUND | https://j6nfugukcl.gpcdn.net/tile_5/1080p.m3u8
+Channel 209 | M3U8 | Logo: NOT FOUND | https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8
+Channel 210 | M3U8 | Logo: NOT FOUND | https://drk6xq0vhn.gpcdn.net/hls/zee_cinema_hd_t4tm1xp7lv5fd9z.m3u8
+Channel 211 | M3U8 | Logo: NOT FOUND | https://j6nfugukcl.gpcdn.net/tile_5/1080p.m3u8
 Colors Bangla HD | M3U8 | Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Colors_Bangla.png/330px-Colors_Bangla.png | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8
-Channel 214 | M3U8 | Logo: NOT FOUND | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
-Channel 215 | M3U8 | Logo: NOT FOUND | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/media-udh.m3u8
-Channel 216 | / | Logo: NOT FOUND | https://master-proxy.wispy-boat-fc77.workers.dev/?url=http%3A%2F%2Fmaxotts.maxdigitaltv.com%2Fx-media%2FC45%2Fmaster.m3u8
-Channel 217 | M3U8 | Logo: NOT FOUND | https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/2500.m3u8
-Channel 218 | M3U8 | Logo: NOT FOUND | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
-Channel 219 | M3U8 | Logo: NOT FOUND | https://catchup.yuppcdn.net/amazonv2/36/preview/colorsbanglahd/master/chunklist.m3u8
-Channel 220 | M3U8 | Logo: NOT FOUND | https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8
-Channel 221 | M3U8 | Logo: NOT FOUND | https://iptvcable.netlify.app/Altogether-007/Kolkata/ColorsBanglaHD.m3u8
+Channel 213 | M3U8 | Logo: NOT FOUND | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
+Channel 214 | M3U8 | Logo: NOT FOUND | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/media-udh.m3u8
+Channel 215 | / | Logo: NOT FOUND | https://master-proxy.wispy-boat-fc77.workers.dev/?url=http%3A%2F%2Fmaxotts.maxdigitaltv.com%2Fx-media%2FC45%2Fmaster.m3u8
+Channel 216 | M3U8 | Logo: NOT FOUND | https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/2500.m3u8
+Channel 217 | M3U8 | Logo: NOT FOUND | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
+Channel 218 | M3U8 | Logo: NOT FOUND | https://catchup.yuppcdn.net/amazonv2/36/preview/colorsbanglahd/master/chunklist.m3u8
+Channel 219 | M3U8 | Logo: NOT FOUND | https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8
+Channel 220 | M3U8 | Logo: NOT FOUND | https://iptvcable.netlify.app/Altogether-007/Kolkata/ColorsBanglaHD.m3u8
 Colors Bangla Cinema | M3U8 | Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Colors_Bangla_Cinema.png/330px-Colors_Bangla_Cinema.png | https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8
-Channel 223 | M3U8 | Logo: NOT FOUND | https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8?token=scn
+Channel 222 | M3U8 | Logo: NOT FOUND | https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8?token=scn
 Colors Cineplex HD | M3U8 | Logo: https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/india/colors-cineplex-hd-in.png | https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
-Channel 225 | M3U8 | Logo: NOT FOUND | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
+Channel 224 | M3U8 | Logo: NOT FOUND | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
 Star Plus HD | M3U8 | Logo: https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/india/star-plus-hd-in.png | https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
-Channel 227 | M3U8 | Logo: NOT FOUND | https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunklist.m3u8
-Channel 228 | M3U8 | Logo: NOT FOUND | http://38.96.178.205/STARPLUS/index.m3u8
+Channel 226 | M3U8 | Logo: NOT FOUND | https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunklist.m3u8
+Channel 227 | M3U8 | Logo: NOT FOUND | http://38.96.178.205/STARPLUS/index.m3u8
 Star Gold | M3U8 | Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Star_Gold_Network_logo.png/330px-Star_Gold_Network_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail | https://moviethls.wns.live/hls/stream.m3u8
-Channel 230 | M3U8 | Logo: NOT FOUND | http://maxotts.maxdigitaltv.com/x-media/C103/master.m3u8
+Channel 229 | M3U8 | Logo: NOT FOUND | http://maxotts.maxdigitaltv.com/x-media/C103/master.m3u8
 Star Bharat | M3U8 | Logo: https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/india/star-bharat-in.png | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8
-Channel 232 | M3U8 | Logo: NOT FOUND | https://mumt06.tangotv.in/qYyB8fXVEPICTV/index.m3u8
+Channel 231 | M3U8 | Logo: NOT FOUND | https://mumt06.tangotv.in/qYyB8fXVEPICTV/index.m3u8
 Star Jalsha | M3U8 | Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Star_Jalsha_logo_2023.png/330px-Star_Jalsha_logo_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-Channel 234 | M3U8 | Logo: NOT FOUND | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/playlist.m3u8
-Channel 235 | M3U8 | Logo: NOT FOUND | https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8
-Channel 236 | M3U8 | Logo: NOT FOUND | https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
-Channel 237 | M3U8 | Logo: NOT FOUND | https://livetv.shamon-cable.net:8443/Jalsha-Movies/tracks-v1a1/mono.m3u8
-Channel 238 | M3U8 | Logo: NOT FOUND | https://livetv.shamon-cable.net:8443/Jalsha-Movies/index.m3u8
+Channel 233 | M3U8 | Logo: NOT FOUND | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/playlist.m3u8
+Channel 234 | M3U8 | Logo: NOT FOUND | https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8
+Channel 235 | M3U8 | Logo: NOT FOUND | https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
+Channel 236 | M3U8 | Logo: NOT FOUND | https://livetv.shamon-cable.net:8443/Jalsha-Movies/tracks-v1a1/mono.m3u8
+Channel 237 | M3U8 | Logo: NOT FOUND | https://livetv.shamon-cable.net:8443/Jalsha-Movies/index.m3u8
 STAR GOLD SELECT | M3U8 | Logo: https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/india/star-gold-select-in.png | https://livetv.shamon-cable.net:8443/StarGoldSelect/index.m3u8
-Channel 240 | M3U8 | Logo: NOT FOUND | http://103.213.31.99/iptvlivestream/netSTARGOLDSELECTHD1500.stream/playlist.m3u8
+Channel 239 | M3U8 | Logo: NOT FOUND | http://103.213.31.99/iptvlivestream/netSTARGOLDSELECTHD1500.stream/playlist.m3u8
 STAR MOVIE SELECT | M3U8 | Logo: https://limon-iptv-image.vercel.app/India/Star-Movies-Select.png | https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
 Cartoon Network Hindi | M3U8 | Logo: https://limon-iptv-image.vercel.app/Kids/CN.png | https://tvsen5.aynaott.com/cartoonnetwork/index.m3u8?e=1784102579&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=9563d33da06516fd262e9156a110a8d8
-Channel 243 | M3U8 | Logo: NOT FOUND | https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/playlist.m3u8
+Channel 242 | M3U8 | Logo: NOT FOUND | https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/playlist.m3u8
+Channel 243 | M3U8 | Logo: NOT FOUND | https://183.giatvcdn.com/giatvplayout7/giatv-209624/index.m3u8
 Channel 244 | M3U8 | Logo: NOT FOUND | https://drk6xq0vhn.gpcdn.net/hls/cn_sd_720/index.m3u8
 Channel 245 | M3U8 | Logo: NOT FOUND | https://drk6xq0vhn.gpcdn.net/hls/pogo_sd.m3u8
 Channel 246 | M3U8 | Logo: NOT FOUND | http://maxotts.maxdigitaltv.com/x-media/C186/master.m3u8
@@ -254,7 +254,7 @@ Sonic Hindi | M3U8 | Logo: https://i.imgur.com/TKhRlrR.png | https://iptvcable.n
 Channel 249 | M3U8 | Logo: NOT FOUND | https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260
 Channel 250 | M3U8 | Logo: NOT FOUND | http://185.227.34.179:8080/disney-channel-hd/index.m3u8
 Channel 251 | M3U8 | Logo: NOT FOUND | http://181.119.215.61:8000/play/a0g1/index.m3u8
-Channel 252 | M3U8 | Logo: NOT FOUND | http://212.5.144.156:8080/disney/index.m3u8
+Channel 252 | M3U8 | Logo: NOT FOUND | https://183.giatvcdn.com/giatvplayout7/giatv-212532/playlist.m3u8
 Channel 253 | M3U8 | Logo: NOT FOUND | https://drk6xq0vhn.gpcdn.net/hls/discovery_kids_720/index.m3u8
 Jungle Book | M3U8 | Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Jungle_Book_Logo.svg/330px-The_Jungle_Book_Logo.svg.png | https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
 Green Gold TV | M3U8 | Logo: https://i.imgur.com/UEg6mJd.jpg | https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8
@@ -396,8 +396,8 @@ Channel 390 | M3U8 | Logo: NOT FOUND | https://183.giatvcdn.com/giatvplayout7/gi
 Shiva | M3U8 | Logo: https://pordax.pages.dev/livetv-logos/shiva.png | https://183.giatvcdn.com/giatvplayout7/giatv-212277/playlist.m3u8
 Shin Chan | M3U8 | Logo: https://image.tmdb.org/t/p/original/fIYWvHIeqc1A9D4PyayFkgjRxCh.png | https://183.giatvcdn.com/giatvplayout7/giatv-210780/playlist.m3u8
 Channel 393 | M3U8 | Logo: NOT FOUND | https://new.rkdy-playlist.workers.dev/p1/live/481784.m3u8?token=RKDYIPTV&key=rkdyiptv{sq4mk1x4pww0h3ml
+Channel 394 | M3U8 | Logo: NOT FOUND | https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/FOX501HD.m3u8
 TNT Sports 1 | M3U8 | Logo: https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true | https://tvsen5.aynaott.com/asdfadsf/index.m3u8
-Channel 395 | M3U8 | Logo: NOT FOUND | https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/FOX501HD.m3u8
 Fuel TV | M3U8 | Logo: https://i.imgur.com/I8mviBy.png | https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
 Channel 397 | M3U8 | Logo: NOT FOUND | https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
 Channel 398 | M3U8 | Logo: NOT FOUND | https://amg01074-fueltv-fueltvemeaen-sportstribal-n7krp.amagi.tv/ts-eu-w1-n2/playlist/amg01074-fueltv-fueltvemeaen-sportstribal/playlist.m3u8
@@ -415,72 +415,76 @@ Channel 409 | M3U8 | Logo: NOT FOUND | https://trace-sportstars-tcl.amagi.tv/pla
 Channel 410 | M3U8 | Logo: NOT FOUND | https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 Rally TV | M3U8 | Logo: https://i.postimg.cc/WtLq2C7c/logo-Rally-Tv1.png | https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
 Al Iraqia Sport | M3U8 | Logo: https://i.imgur.com/DrrlxTO.png | https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
-Channel 413 | M3U8 | Logo: NOT FOUND | http://103.16.24.4:8083/4.m3u8
-Channel 414 | M3U8 | Logo: NOT FOUND | https://live.msnetworks.net/ptv-sports/master.m3u8
 A Sports HD | M3U8 | Logo: https://i.imgur.com/EVJuFRs.png | https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8
-Channel 416 | M3U8 | Logo: NOT FOUND | https://live.msnetworks.net/a-sports/master.m3u8
-Channel 417 | M3U8 | Logo: NOT FOUND | https://playztv-apps.pages.dev/a-sports/index.m3u8
-Bein Sports 3 | M3U8 | Logo: https://i.imgur.com/UYSMao3.png | https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
-Channel 419 | M3U8 | Logo: NOT FOUND | http://27.124.71.27/beIN_Sports_2/index.m3u8
+Channel 414 | M3U8 | Logo: NOT FOUND | https://live.msnetworks.net/a-sports/master.m3u8
+Channel 415 | M3U8 | Logo: NOT FOUND | https://playztv-apps.pages.dev/a-sports/index.m3u8
+Channel 416 | M3U8 | Logo: NOT FOUND | http://103.16.24.4:8083/4.m3u8
+Channel 417 | M3U8 | Logo: NOT FOUND | https://live.msnetworks.net/ptv-sports/master.m3u8
+Channel 418 | M3U8 | Logo: NOT FOUND | http://175.107.244.52:4456/play/a042/index.m3u8
+Bein Sports 2 | M3U8 | Logo: https://i.imgur.com/vUJZSvs.png | https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
 Channel 420 | M3U8 | Logo: NOT FOUND | http://27.124.71.27/beIN_Sports_3/index.m3u8
 Bein Sports 1 | M3U8 | Logo: https://i.imgur.com/Vtk2cGI.png | https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlistR1080p.m3u8
 Channel 422 | M3U8 | Logo: NOT FOUND | http://27.124.71.27/beIN_Sports_1/index.m3u8
 Channel 423 | M3U8 | Logo: NOT FOUND | http://s.only4.tv/5588/index.m3u8
+Channel 424 | M3U8 | Logo: NOT FOUND | http://27.124.71.27/beIN_Sports_2/index.m3u8
 A Spor | M3U8 | Logo: https://i.imgur.com/ZhkZzLf.png | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-Channel 425 | M3U8 | Logo: NOT FOUND | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8
-Channel 426 | M3U8 | Logo: NOT FOUND | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_720p.m3u8
-Channel 427 | M3U8 | Logo: NOT FOUND | http://maxotts.maxdigitaltv.com/x-media/C688/master.m3u8
-Channel 428 | M3U8 | Logo: NOT FOUND | https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SkySCric.m3u8
-Fox Sports | M3U8 | Logo: https://i.imgur.com/O9BapV9.png | https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
-Channel 430 | M3U8 | Logo: NOT FOUND | https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
-Channel 431 | M3U8 | Logo: NOT FOUND | https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports720p.m3u8
-Channel 432 | M3U8 | Logo: NOT FOUND | https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Willow2.m3u8
+Channel 426 | M3U8 | Logo: NOT FOUND | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8
+Channel 427 | M3U8 | Logo: NOT FOUND | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_720p.m3u8
+Channel 428 | M3U8 | Logo: NOT FOUND | http://maxotts.maxdigitaltv.com/x-media/C688/master.m3u8
+Channel 429 | M3U8 | Logo: NOT FOUND | https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SkySCric.m3u8
+Channel 430 | M3U8 | Logo: NOT FOUND | http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/9258/index.m3u8
+Channel 431 | M3U8 | Logo: NOT FOUND | https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Willow2.m3u8
+Channel 432 | M3U8 | Logo: NOT FOUND | https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Willow1.m3u8
 Bein XSTRA | M3U8 | Logo: https://i.ibb.co/HT49GPmB/XTRA-2.png | https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
-Channel 434 | M3U8 | Logo: NOT FOUND | https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Willow1.m3u8
+Fox Sports | M3U8 | Logo: https://i.imgur.com/O9BapV9.png | https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
+Channel 435 | M3U8 | Logo: NOT FOUND | https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
+Channel 436 | M3U8 | Logo: NOT FOUND | https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports720p.m3u8
 beIN SPORTS XTRA | M3U8 | Logo: https://i.ibb.co/HT49GPmB/XTRA-2.png | https://bein-xtra-bein.amagi.tv/playlist.m3u8
-Channel 436 | M3U8 | Logo: NOT FOUND | https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
-Channel 437 | M3U8 | Logo: NOT FOUND | https://d9ssxzmclhfo4.cloudfront.net/bein_sports.m3u8
-Channel 438 | M3U8 | Logo: NOT FOUND | https://d9ssxzmclhfo4.cloudfront.net/bein_sports720p.m3u8
-Channel 439 | M3U8 | Logo: NOT FOUND | https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8
-Channel 440 | M3U8 | Logo: NOT FOUND | https://bein-esp-xumo.amagi.tv/playlist.m3u8
-Channel 441 | M3U8 | Logo: NOT FOUND | https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
+Channel 438 | M3U8 | Logo: NOT FOUND | https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
+Channel 439 | M3U8 | Logo: NOT FOUND | https://d9ssxzmclhfo4.cloudfront.net/bein_sports.m3u8
+Channel 440 | M3U8 | Logo: NOT FOUND | https://d9ssxzmclhfo4.cloudfront.net/bein_sports720p.m3u8
+Channel 441 | M3U8 | Logo: NOT FOUND | https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8
+Channel 442 | M3U8 | Logo: NOT FOUND | https://bein-esp-xumo.amagi.tv/playlist.m3u8
+Channel 443 | M3U8 | Logo: NOT FOUND | https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 beIN Sports XTRA Español | M3U8 | Logo: https://i.imgur.com/V562tpO.png | https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 beIN Sports USA | M3U8 | Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png | https://tvsen6.aynaott.com/beinsports/index.m3u8
 TyC Sports | M3U8 | Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png | https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 TUDN | M3U8 | Logo: https://i.imgur.com/oT5CAvd.png | https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
-Channel 446 | M3U8 | Logo: NOT FOUND | http://45.171.64.30:2000/play/a08j/index.m3u8
+Channel 448 | M3U8 | Logo: NOT FOUND | http://45.171.64.30:2000/play/a08j/index.m3u8
 NBC Sports NOW | M3U8 | Logo: https://i.imgur.com/EzNf2Yx.png | https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-Channel 448 | M3U8 | Logo: NOT FOUND | https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8
+Channel 450 | M3U8 | Logo: NOT FOUND | https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8
 PGA Tour | M3U8 | Logo: https://i.imgur.com/J0TY9dG.png | https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8
 Fubo Sports Network | M3U8 | Logo: https://i.imgur.com/qFNRJLb.png | https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
-Channel 451 | M3U8 | Logo: NOT FOUND | http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
+Channel 453 | M3U8 | Logo: NOT FOUND | http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
 ESPN8 The Ocho | M3U8 | Logo: https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png | https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 Stadium | M3U8 | Logo: https://i.imgur.com/SnZOiER.png | https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadium_gracenote/samsung_us/latest/main/hls/playlist.m3u8
-Channel 454 | M3U8 | Logo: NOT FOUND | https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
+Channel 456 | M3U8 | Logo: NOT FOUND | https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
 Tennis Channel | M3U8 | Logo: https://i.imgur.com/tsljAnY.png | https://amg01444-tennischannelth-tennischannelnl-samsungnl-x3dq1.amagi.tv/playlist/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
-Channel 456 | M3U8 | Logo: NOT FOUND | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
-Channel 457 | M3U8 | Logo: NOT FOUND | https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8
+Channel 458 | M3U8 | Logo: NOT FOUND | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
+Channel 459 | M3U8 | Logo: NOT FOUND | https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8
 Tennis Channel 2 | M3U8 | Logo: https://i.imgur.com/tsljAnY.png | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
-Channel 459 | M3U8 | Logo: NOT FOUND | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8
+Channel 461 | M3U8 | Logo: NOT FOUND | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8
 Swerve Combat | M3U8 | Logo: https://i.imgur.com/eFZh7aG.png | https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
-Channel 461 | /API/LIVETV/PROXY | Logo: NOT FOUND | https://pordax.pages.dev/api/livetv/proxy?url=http%3A%2F%2F27.124.71.27%2FT-Sports%2Findex.m3u8
-Channel 462 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fplaylist.m3u8
-Channel 463 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fchunklist_w881371705.m3u8
-Channel 464 | M3U8 | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
-Channel 465 | M3U8 | Logo: NOT FOUND | https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797906672~acl=/*~id=97853689065602032686329012127699~hmac=26ae7476f19cb83e376d242230f342a8eb42f5081fd9d7a7cd052e1adbae3a5c
-MG Indian Super League 2026-27 | M3U8 | Logo: https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg | https://sonydaime.akamaized.net/hls/live/2120302/footlive2112/ENG/master.m3u8?hdnea=exp=1797912788~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0acf2596e492006099f6a37c84d3b519e2b0cb7f74862ae619fe02f97b73379c
-Channel 467 | M3U8 | Logo: NOT FOUND | https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/footlive2112/HIN/master.m3u8
-Indian Super League ISL | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/1900/image | https://sonymtmnew-akamaized.pages.dev/hls/live/2120302/footlive2112/ENG/master.m3u8
-Channel 469 | M3U8 | Logo: NOT FOUND | http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8
-Channel 470 | M3U8 | Logo: NOT FOUND | https://vodnewv2.in-maa-1.linodeobjects.com/promos/Tapmadpromo/master.m3u8
-Al-Riyadh vs Al-Hilal | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/955/image/dark | http://193.47.62.41/hls/EEEEAAAAAAQQQQ.m3u8
-Channel 472 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8
-Channel 473 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8
-Channel 474 | /API/LIVETV/PROXY | Logo: NOT FOUND | https://pordax.pages.dev/api/livetv/proxy?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8
-Channel 475 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fchunklist_w668891760.m3u8
-Channel 476 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fmedia_w668891760_35421.ts
-Channel 477 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fmedia_w668891760_35422.ts
-Channel 478 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fmedia_w668891760_35423.ts
-Channel 479 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FeTp6W8ChudFApNTtOBsReV65-K5RkdUEdYLqTRxv-CzWsCGTccKgcwSan6wpKw_hDoq2irBcYyGq_v_ikEWNFFH5M1mFL8ZQocas9gE0mGECqzOiCjqmjkkmk7l06TUMIag7OBttlvomO8QZwK2LpeEc_0pYyYrikDsMEs1zEY2sWYN_m-ee6ahyX1NU0Dp3nx99LnmVFcKitnXVmIoOkJOV4BBzPA-uhTF3Zap7YkKNRidRjjtvmYtKQ-z64HaRcInjSIuOMz8Qj8faauZUwB5goSWldYGWN7G4xMax.ts
-Channel 480 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FvVPBcEfQbkAAnaZWbnLFqmqR2NQqkpiN7vBs05kK0SWtEBkakDV4GWLeO6Y4AgBHMxQ_owZ_-9c-ak5sxzT5WKspPOeDje6VwKrRGEKifXsgGuBFPxDLvyWY6yk0qMsV-6TNdJ0nEtM_SMP-cbvYaB8uei-wngZ7hWJuSnxKBN5ouyHG-bH8-11-6qh1Am6kYyd8RKznTBUMWDerxTmuziNEBOd2UI97bYFgM1bVydK-BOZChf9LJo99M0P2sSK-68W_TP0BbpyRK6BpG-hUD02vy8IIPK7SNfeWoWJW.ts
-Channel 481 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fmedia_w668891760_35424.ts
+Channel 463 | /API/LIVETV/PROXY | Logo: NOT FOUND | https://pordax.pages.dev/api/livetv/proxy?url=http%3A%2F%2F27.124.71.27%2FT-Sports%2Findex.m3u8
+Channel 464 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fplaylist.m3u8
+Channel 465 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fchunklist_w59804035.m3u8
+Channel 466 | M3U8 | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+Orlando Magic vs Sacramento Kings | M3U8 | Logo: https://img.sofascore.com/api/v1/unique-tournament/132/image/dark | https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28
+Channel 468 | M3U8 | Logo: NOT FOUND | https://admin2.formaturamaxi.com.br/wwealt.m3u8
+Channel 469 | M3U8 | Logo: NOT FOUND | https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
+Channel 470 | M3U8 | Logo: NOT FOUND | https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8
+Channel 471 | /PLAYLIST/62654/LOAD-PLAYLIST-MULTI | Logo: NOT FOUND | https://chatgpt.hereisman.net/playlist/62654/load-playlist-multi?&.m3u8
+Monday Night RAW | M3U8 | Logo: https://i.ibb.co/Hmg2K3Q/20260310-201809.png | https://admin2.formaturamaxi.com.br/wwe.m3u8
+Channel 473 | M3U8 | Logo: NOT FOUND | https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?
+Channel 474 | M3U8 | Logo: NOT FOUND | http://193.47.62.59/hls/nnnn.m3u8
+WWE Raw | M3U8 | Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png | https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8
+Channel 476 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8
+Channel 477 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8
+Channel 478 | /API/LIVETV/PROXY | Logo: NOT FOUND | https://pordax.pages.dev/api/livetv/proxy?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8
+Channel 479 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fchunklist_w1120320497.m3u8
+Channel 480 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fmedia_w1120320497_38859.ts
+Channel 481 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fmedia_w1120320497_38860.ts
+Channel 482 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fmedia_w1120320497_38861.ts
+Channel 483 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-e.workers.dev%252Fr%252FCsviuFSi7-TSa63RI5qZ82bJQIUUauCCgHtwzxH-WINda7SH5zLjzk0pWq_GUvwvQBoI2NbP1OCrY4iVYZ93nVRLX8TVgssl4048G1V31mHWRyFsCUCDzR_Jo-8UGRjWGkutTZKpncUDFynyz4YJZJMWWYBJyNjLtFJWaR0J7sdC44LAtYsHqZALVfs4VvLZLatUJcUGdhRzeQib22JBf_9dCGnU1N3Q_U9kKNBMMs8vM-DeTLvTg2VDW_597-ijFQNRxWBup_mWJMSPQTvVC-7cAydBlhCa651AtqWq.ts
+Channel 484 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-e.workers.dev%252Fr%252F4Znt70EaFUlPDyMxZt5FY6tu5wsSfy0WCJ95PtdiqXtIwBS_yOmMTMfAD9N5BtHToCN65C9LgGopkNUJmFgG5QKp8oTH1jfP61gFki_LRIv0h8pfpwZxQ9Ob-NHnEBKfl73LWzuhJrhR3WbIDqmZP_mpmoWa7WJ4pDjyjhP9Gk9wVVzHmKO6xTioufg9A_LFl5Go_G2t_1plQ19iHTjo2vADMZlNkN7IE8hslIlv_A2MtPhscsNdCnBFfa79naTiOHGxugKmsYlz5SOU2lgCD-FsekrOyO3bQpsjcjge.ts
+Channel 485 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fmedia_w1120320497_38862.ts

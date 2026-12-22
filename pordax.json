@@ -1,7 +1,7 @@
 {
   "website": "https://pordax.pages.dev/livetv",
-  "checked_at": "2026-12-21T14:42:22.400659+00:00",
-  "total_streams": 481,
+  "checked_at": "2026-12-22T00:15:16.668793+00:00",
+  "total_streams": 485,
   "streams": [
     {
       "name": "Bangla Vision",
@@ -372,14 +372,6 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 47",
-      "logo": "",
-      "url": "https://cdn.ghuddi.live/Bangla_TV/Bangla_TV_BD/playlist.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/channels"
-    },
-    {
       "name": "Bijoy TV",
       "logo": "https://limon-iptv-image.vercel.app/BD/Bijoy-TV.png",
       "url": "https://tvsen6.aynaott.com/N8Xfbsdhsdhsdhb/index.m3u8",
@@ -388,7 +380,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 49",
+      "name": "Channel 48",
       "logo": "",
       "url": "https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8",
       "format": "m3u8",
@@ -396,7 +388,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 50",
+      "name": "Channel 49",
       "logo": "https://backoffice.channel24bd.tv/media/common/logo-fb-pages.png",
       "url": "https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8",
       "format": "m3u8",
@@ -404,7 +396,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 51",
+      "name": "Channel 50",
       "logo": "",
       "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_24_720/index.m3u8",
       "format": "m3u8",
@@ -412,7 +404,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 52",
+      "name": "Channel 51",
       "logo": "",
       "url": "https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8",
       "format": "m3u8",
@@ -420,7 +412,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 53",
+      "name": "Channel 52",
       "logo": "",
       "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8",
       "format": "m3u8",
@@ -428,7 +420,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 54",
+      "name": "Channel 53",
       "logo": "https://www.channelionline.com/brand/channel-i-logo.webp",
       "url": "https://tvsen3.b-cdn.net/qUud8Nxs/index.m3u8",
       "format": "m3u8",
@@ -436,7 +428,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 55",
+      "name": "Channel 54",
       "logo": "",
       "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/tracks-v1a1/mono.m3u8",
       "format": "m3u8",
@@ -444,7 +436,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 56",
+      "name": "Channel 55",
       "logo": "",
       "url": "https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8",
       "format": "m3u8",
@@ -452,7 +444,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 57",
+      "name": "Channel 56",
       "logo": "",
       "url": "https://nkafmbewiff.gpcdn.net/tile_5/1080p.m3u8",
       "format": "m3u8",
@@ -460,7 +452,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 58",
+      "name": "Channel 57",
       "logo": "",
       "url": "https://iptv-proxy.ahmed-bd-org.workers.dev/channel-i/index.m3u8",
       "format": "m3u8",
@@ -468,7 +460,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 59",
+      "name": "Channel 58",
       "logo": "",
       "url": "https://iptvlive.ahmed-bd-org.workers.dev/channel-i-hd-1/index.m3u8",
       "format": "m3u8",
@@ -476,7 +468,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 60",
+      "name": "Channel 59",
       "logo": "",
       "url": "https://swapnofilx.duckdns.org/api/bioscope/hls/bs_live_2208953348638375939/master.m3u8",
       "format": "m3u8",
@@ -484,7 +476,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 61",
+      "name": "Channel 60",
       "logo": "",
       "url": "https://playztv-apps.pages.dev/channel-i/index.m3u8",
       "format": "m3u8",
@@ -500,7 +492,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 63",
+      "name": "Channel 62",
       "logo": "",
       "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/tracks-v1a1/mono.m3u8",
       "format": "m3u8",
@@ -508,7 +500,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 64",
+      "name": "Channel 63",
       "logo": "",
       "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/playlist.m3u8",
       "format": "m3u8",
@@ -516,7 +508,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 65",
+      "name": "Channel 64",
       "logo": "",
       "url": "https://iptv-proxy.ahmed-bd-org.workers.dev/dbc-news/index.m3u8",
       "format": "m3u8",
@@ -524,7 +516,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 66",
+      "name": "Channel 65",
       "logo": "",
       "url": "https://playztv-apps.pages.dev/dbc-news/index.m3u8",
       "format": "m3u8",
@@ -532,7 +524,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 67",
+      "name": "Channel 66",
       "logo": "",
       "url": "https://iptvlive.ahmed-bd-org.workers.dev/dbc-news-hd-1/index.m3u8",
       "format": "m3u8",
@@ -548,7 +540,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 69",
+      "name": "Channel 68",
       "logo": "",
       "url": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8",
       "format": "m3u8",
@@ -564,7 +556,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 71",
+      "name": "Channel 70",
       "logo": "",
       "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8",
       "format": "m3u8",
@@ -572,7 +564,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 72",
+      "name": "Channel 71",
       "logo": "",
       "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/playlist.m3u8",
       "format": "m3u8",
@@ -588,7 +580,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 74",
+      "name": "Channel 73",
       "logo": "",
       "url": "https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip",
       "format": "m3u8",
@@ -596,7 +588,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 75",
+      "name": "Channel 74",
       "logo": "",
       "url": "https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8",
       "format": "m3u8",
@@ -604,7 +596,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 76",
+      "name": "Channel 75",
       "logo": "",
       "url": "https://livetv.shamon-cable.net:8443/Duronto/index.m3u8",
       "format": "m3u8",
@@ -612,7 +604,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 77",
+      "name": "Channel 76",
       "logo": "",
       "url": "https://livetv.shamon-cable.net:8443/Duronto/index.m3u8?token=scn",
       "format": "m3u8",
@@ -636,7 +628,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 80",
+      "name": "Channel 79",
       "logo": "",
       "url": "https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8",
       "format": "m3u8",
@@ -644,9 +636,17 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 81",
+      "name": "Channel 80",
       "logo": "",
       "url": "https://playztv-apps.pages.dev/ekattor-tv/index.m3u8",
+      "format": "m3u8",
+      "group": "PordaX",
+      "source": "https://pordax.pages.dev/api/livetv/channels"
+    },
+    {
+      "name": "Channel 81",
+      "logo": "",
+      "url": "https://swapnofilx.duckdns.org/api/live/ekattor/master.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/channels"
@@ -1156,6 +1156,14 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
+      "name": "Channel 145",
+      "logo": "",
+      "url": "https://livetv.shamon-cable.net:8443/Star-select-1/index.m3u8?token=scn",
+      "format": "m3u8",
+      "group": "PordaX",
+      "source": "https://pordax.pages.dev/api/livetv/channels"
+    },
+    {
       "name": "Star Sports 2 HD",
       "logo": "https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg",
       "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8",
@@ -1164,7 +1172,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 146",
+      "name": "Channel 147",
       "logo": "",
       "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8",
       "format": "m3u8",
@@ -1180,7 +1188,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 148",
+      "name": "Channel 149",
       "logo": "",
       "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Cricbuzz.m3u8",
       "format": "m3u8",
@@ -1196,7 +1204,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 150",
+      "name": "Channel 151",
       "logo": "",
       "url": "https://swapnofilx.duckdns.org/api/sonyliv/channel/sonysports1hd/live.m3u8",
       "format": "m3u8",
@@ -1212,7 +1220,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 152",
+      "name": "Channel 153",
       "logo": "",
       "url": "https://swapnofilx.duckdns.org/api/sonyliv/channel/sonysports2hd/live.m3u8",
       "format": "m3u8",
@@ -1220,17 +1228,9 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 153",
-      "logo": "",
-      "url": "http://103.16.24.4:8083/6.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/channels"
-    },
-    {
       "name": "Channel 154",
       "logo": "",
-      "url": "https://livetv.shamon-cable.net:8443/Star-select-1/index.m3u8?token=scn",
+      "url": "http://103.16.24.4:8083/6.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/channels"
@@ -1670,7 +1670,7 @@
     {
       "name": "Channel 209",
       "logo": "",
-      "url": "http://41.205.93.154/ZEE-TV/index.m3u8",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/channels"
@@ -1678,21 +1678,13 @@
     {
       "name": "Channel 210",
       "logo": "",
-      "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/channels"
-    },
-    {
-      "name": "Channel 211",
-      "logo": "",
       "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_cinema_hd_t4tm1xp7lv5fd9z.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 212",
+      "name": "Channel 211",
       "logo": "",
       "url": "https://j6nfugukcl.gpcdn.net/tile_5/1080p.m3u8",
       "format": "m3u8",
@@ -1708,7 +1700,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 214",
+      "name": "Channel 213",
       "logo": "",
       "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8",
       "format": "m3u8",
@@ -1716,7 +1708,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 215",
+      "name": "Channel 214",
       "logo": "",
       "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/media-udh.m3u8",
       "format": "m3u8",
@@ -1724,7 +1716,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 216",
+      "name": "Channel 215",
       "logo": "",
       "url": "https://master-proxy.wispy-boat-fc77.workers.dev/?url=http%3A%2F%2Fmaxotts.maxdigitaltv.com%2Fx-media%2FC45%2Fmaster.m3u8",
       "format": "/",
@@ -1732,7 +1724,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 217",
+      "name": "Channel 216",
       "logo": "",
       "url": "https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/2500.m3u8",
       "format": "m3u8",
@@ -1740,7 +1732,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 218",
+      "name": "Channel 217",
       "logo": "",
       "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8",
       "format": "m3u8",
@@ -1748,7 +1740,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 219",
+      "name": "Channel 218",
       "logo": "",
       "url": "https://catchup.yuppcdn.net/amazonv2/36/preview/colorsbanglahd/master/chunklist.m3u8",
       "format": "m3u8",
@@ -1756,7 +1748,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 220",
+      "name": "Channel 219",
       "logo": "",
       "url": "https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8",
       "format": "m3u8",
@@ -1764,7 +1756,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 221",
+      "name": "Channel 220",
       "logo": "",
       "url": "https://iptvcable.netlify.app/Altogether-007/Kolkata/ColorsBanglaHD.m3u8",
       "format": "m3u8",
@@ -1780,7 +1772,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 223",
+      "name": "Channel 222",
       "logo": "",
       "url": "https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8?token=scn",
       "format": "m3u8",
@@ -1796,7 +1788,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 225",
+      "name": "Channel 224",
       "logo": "",
       "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8",
       "format": "m3u8",
@@ -1812,7 +1804,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 227",
+      "name": "Channel 226",
       "logo": "",
       "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunklist.m3u8",
       "format": "m3u8",
@@ -1820,7 +1812,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 228",
+      "name": "Channel 227",
       "logo": "",
       "url": "http://38.96.178.205/STARPLUS/index.m3u8",
       "format": "m3u8",
@@ -1836,7 +1828,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 230",
+      "name": "Channel 229",
       "logo": "",
       "url": "http://maxotts.maxdigitaltv.com/x-media/C103/master.m3u8",
       "format": "m3u8",
@@ -1852,7 +1844,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 232",
+      "name": "Channel 231",
       "logo": "",
       "url": "https://mumt06.tangotv.in/qYyB8fXVEPICTV/index.m3u8",
       "format": "m3u8",
@@ -1868,7 +1860,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 234",
+      "name": "Channel 233",
       "logo": "",
       "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/playlist.m3u8",
       "format": "m3u8",
@@ -1876,7 +1868,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 235",
+      "name": "Channel 234",
       "logo": "",
       "url": "https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8",
       "format": "m3u8",
@@ -1884,7 +1876,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 236",
+      "name": "Channel 235",
       "logo": "",
       "url": "https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8",
       "format": "m3u8",
@@ -1892,7 +1884,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 237",
+      "name": "Channel 236",
       "logo": "",
       "url": "https://livetv.shamon-cable.net:8443/Jalsha-Movies/tracks-v1a1/mono.m3u8",
       "format": "m3u8",
@@ -1900,7 +1892,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 238",
+      "name": "Channel 237",
       "logo": "",
       "url": "https://livetv.shamon-cable.net:8443/Jalsha-Movies/index.m3u8",
       "format": "m3u8",
@@ -1916,7 +1908,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 240",
+      "name": "Channel 239",
       "logo": "",
       "url": "http://103.213.31.99/iptvlivestream/netSTARGOLDSELECTHD1500.stream/playlist.m3u8",
       "format": "m3u8",
@@ -1940,9 +1932,17 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 243",
+      "name": "Channel 242",
       "logo": "",
       "url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/playlist.m3u8",
+      "format": "m3u8",
+      "group": "PordaX",
+      "source": "https://pordax.pages.dev/api/livetv/channels"
+    },
+    {
+      "name": "Channel 243",
+      "logo": "",
+      "url": "https://183.giatvcdn.com/giatvplayout7/giatv-209624/index.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/channels"
@@ -2014,7 +2014,7 @@
     {
       "name": "Channel 252",
       "logo": "",
-      "url": "http://212.5.144.156:8080/disney/index.m3u8",
+      "url": "https://183.giatvcdn.com/giatvplayout7/giatv-212532/playlist.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/channels"
@@ -3148,17 +3148,17 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "TNT Sports 1",
-      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true",
-      "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8",
+      "name": "Channel 394",
+      "logo": "",
+      "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/FOX501HD.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 395",
-      "logo": "",
-      "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/FOX501HD.m3u8",
+      "name": "TNT Sports 1",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true",
+      "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/channels"
@@ -3300,22 +3300,6 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 413",
-      "logo": "",
-      "url": "http://103.16.24.4:8083/4.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/channels"
-    },
-    {
-      "name": "Channel 414",
-      "logo": "",
-      "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/channels"
-    },
-    {
       "name": "A Sports HD",
       "logo": "https://i.imgur.com/EVJuFRs.png",
       "url": "https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8",
@@ -3324,7 +3308,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 416",
+      "name": "Channel 414",
       "logo": "",
       "url": "https://live.msnetworks.net/a-sports/master.m3u8",
       "format": "m3u8",
@@ -3332,7 +3316,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 417",
+      "name": "Channel 415",
       "logo": "",
       "url": "https://playztv-apps.pages.dev/a-sports/index.m3u8",
       "format": "m3u8",
@@ -3340,17 +3324,33 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Bein Sports 3",
-      "logo": "https://i.imgur.com/UYSMao3.png",
-      "url": "https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8",
+      "name": "Channel 416",
+      "logo": "",
+      "url": "http://103.16.24.4:8083/4.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 419",
+      "name": "Channel 417",
       "logo": "",
-      "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
+      "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+      "format": "m3u8",
+      "group": "PordaX",
+      "source": "https://pordax.pages.dev/api/livetv/channels"
+    },
+    {
+      "name": "Channel 418",
+      "logo": "",
+      "url": "http://175.107.244.52:4456/play/a042/index.m3u8",
+      "format": "m3u8",
+      "group": "PordaX",
+      "source": "https://pordax.pages.dev/api/livetv/channels"
+    },
+    {
+      "name": "Bein Sports 2",
+      "logo": "https://i.imgur.com/vUJZSvs.png",
+      "url": "https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/channels"
@@ -3388,6 +3388,14 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
+      "name": "Channel 424",
+      "logo": "",
+      "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
+      "format": "m3u8",
+      "group": "PordaX",
+      "source": "https://pordax.pages.dev/api/livetv/channels"
+    },
+    {
       "name": "A Spor",
       "logo": "https://i.imgur.com/ZhkZzLf.png",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8",
@@ -3396,7 +3404,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 425",
+      "name": "Channel 426",
       "logo": "",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8",
       "format": "m3u8",
@@ -3404,7 +3412,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 426",
+      "name": "Channel 427",
       "logo": "",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_720p.m3u8",
       "format": "m3u8",
@@ -3412,7 +3420,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 427",
+      "name": "Channel 428",
       "logo": "",
       "url": "http://maxotts.maxdigitaltv.com/x-media/C688/master.m3u8",
       "format": "m3u8",
@@ -3420,7 +3428,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 428",
+      "name": "Channel 429",
       "logo": "",
       "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SkySCric.m3u8",
       "format": "m3u8",
@@ -3428,17 +3436,9 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Fox Sports",
-      "logo": "https://i.imgur.com/O9BapV9.png",
-      "url": "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/channels"
-    },
-    {
       "name": "Channel 430",
       "logo": "",
-      "url": "https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8",
+      "url": "http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/9258/index.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/channels"
@@ -3446,7 +3446,7 @@
     {
       "name": "Channel 431",
       "logo": "",
-      "url": "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports720p.m3u8",
+      "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Willow2.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/channels"
@@ -3454,7 +3454,7 @@
     {
       "name": "Channel 432",
       "logo": "",
-      "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Willow2.m3u8",
+      "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Willow1.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/channels"
@@ -3468,9 +3468,25 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 434",
+      "name": "Fox Sports",
+      "logo": "https://i.imgur.com/O9BapV9.png",
+      "url": "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8",
+      "format": "m3u8",
+      "group": "PordaX",
+      "source": "https://pordax.pages.dev/api/livetv/channels"
+    },
+    {
+      "name": "Channel 435",
       "logo": "",
-      "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Willow1.m3u8",
+      "url": "https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8",
+      "format": "m3u8",
+      "group": "PordaX",
+      "source": "https://pordax.pages.dev/api/livetv/channels"
+    },
+    {
+      "name": "Channel 436",
+      "logo": "",
+      "url": "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports720p.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/channels"
@@ -3484,7 +3500,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 436",
+      "name": "Channel 438",
       "logo": "",
       "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8",
       "format": "m3u8",
@@ -3492,7 +3508,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 437",
+      "name": "Channel 439",
       "logo": "",
       "url": "https://d9ssxzmclhfo4.cloudfront.net/bein_sports.m3u8",
       "format": "m3u8",
@@ -3500,7 +3516,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 438",
+      "name": "Channel 440",
       "logo": "",
       "url": "https://d9ssxzmclhfo4.cloudfront.net/bein_sports720p.m3u8",
       "format": "m3u8",
@@ -3508,7 +3524,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 439",
+      "name": "Channel 441",
       "logo": "",
       "url": "https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8",
       "format": "m3u8",
@@ -3516,7 +3532,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 440",
+      "name": "Channel 442",
       "logo": "",
       "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
       "format": "m3u8",
@@ -3524,7 +3540,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 441",
+      "name": "Channel 443",
       "logo": "",
       "url": "https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8",
       "format": "m3u8",
@@ -3564,7 +3580,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 446",
+      "name": "Channel 448",
       "logo": "",
       "url": "http://45.171.64.30:2000/play/a08j/index.m3u8",
       "format": "m3u8",
@@ -3580,7 +3596,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 448",
+      "name": "Channel 450",
       "logo": "",
       "url": "https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8",
       "format": "m3u8",
@@ -3604,7 +3620,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 451",
+      "name": "Channel 453",
       "logo": "",
       "url": "http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test",
       "format": "m3u8",
@@ -3628,7 +3644,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 454",
+      "name": "Channel 456",
       "logo": "",
       "url": "https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8",
       "format": "m3u8",
@@ -3644,7 +3660,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 456",
+      "name": "Channel 458",
       "logo": "",
       "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
       "format": "m3u8",
@@ -3652,7 +3668,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 457",
+      "name": "Channel 459",
       "logo": "",
       "url": "https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8",
       "format": "m3u8",
@@ -3668,7 +3684,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 459",
+      "name": "Channel 461",
       "logo": "",
       "url": "https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
       "format": "m3u8",
@@ -3684,7 +3700,7 @@
       "source": "https://pordax.pages.dev/api/livetv/channels"
     },
     {
-      "name": "Channel 461",
+      "name": "Channel 463",
       "logo": "",
       "url": "https://pordax.pages.dev/api/livetv/proxy?url=http%3A%2F%2F27.124.71.27%2FT-Sports%2Findex.m3u8",
       "format": "/api/livetv/proxy",
@@ -3692,7 +3708,7 @@
       "source": "network"
     },
     {
-      "name": "Channel 462",
+      "name": "Channel 464",
       "logo": "",
       "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fplaylist.m3u8",
       "format": "/",
@@ -3700,15 +3716,15 @@
       "source": "network"
     },
     {
-      "name": "Channel 463",
+      "name": "Channel 465",
       "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fchunklist_w881371705.m3u8",
+      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fchunklist_w59804035.m3u8",
       "format": "/",
       "group": "PordaX",
       "source": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fplaylist.m3u8"
     },
     {
-      "name": "Channel 464",
+      "name": "Channel 466",
       "logo": "",
       "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
       "format": "m3u8",
@@ -3716,33 +3732,17 @@
       "source": "https://pordax.pages.dev/api/livetv/livexo?name=T%20Sports"
     },
     {
-      "name": "Channel 465",
+      "name": "Orlando Magic vs Sacramento Kings",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+      "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+      "format": "m3u8",
+      "group": "PordaX",
+      "source": "https://pordax.pages.dev/api/livetv/events"
+    },
+    {
+      "name": "Channel 468",
       "logo": "",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797906672~acl=/*~id=97853689065602032686329012127699~hmac=26ae7476f19cb83e376d242230f342a8eb42f5081fd9d7a7cd052e1adbae3a5c",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/events"
-    },
-    {
-      "name": "MG Indian Super League 2026-27",
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg",
-      "url": "https://sonydaime.akamaized.net/hls/live/2120302/footlive2112/ENG/master.m3u8?hdnea=exp=1797912788~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0acf2596e492006099f6a37c84d3b519e2b0cb7f74862ae619fe02f97b73379c",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/events"
-    },
-    {
-      "name": "Channel 467",
-      "logo": "",
-      "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/footlive2112/HIN/master.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/events"
-    },
-    {
-      "name": "Indian Super League ISL",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120302/footlive2112/ENG/master.m3u8",
+      "url": "https://admin2.formaturamaxi.com.br/wwealt.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/events"
@@ -3750,7 +3750,7 @@
     {
       "name": "Channel 469",
       "logo": "",
-      "url": "http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8",
+      "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/events"
@@ -3758,21 +3758,53 @@
     {
       "name": "Channel 470",
       "logo": "",
-      "url": "https://vodnewv2.in-maa-1.linodeobjects.com/promos/Tapmadpromo/master.m3u8",
+      "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/events"
     },
     {
-      "name": "Al-Riyadh vs Al-Hilal",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "url": "http://193.47.62.41/hls/EEEEAAAAAAQQQQ.m3u8",
+      "name": "Channel 471",
+      "logo": "",
+      "url": "https://chatgpt.hereisman.net/playlist/62654/load-playlist-multi?&.m3u8",
+      "format": "/playlist/62654/load-playlist-multi",
+      "group": "PordaX",
+      "source": "https://pordax.pages.dev/api/livetv/events"
+    },
+    {
+      "name": "Monday Night RAW",
+      "logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
+      "url": "https://admin2.formaturamaxi.com.br/wwe.m3u8",
       "format": "m3u8",
       "group": "PordaX",
       "source": "https://pordax.pages.dev/api/livetv/events"
     },
     {
-      "name": "Channel 472",
+      "name": "Channel 473",
+      "logo": "",
+      "url": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?",
+      "format": "m3u8",
+      "group": "PordaX",
+      "source": "https://pordax.pages.dev/api/livetv/events"
+    },
+    {
+      "name": "Channel 474",
+      "logo": "",
+      "url": "http://193.47.62.59/hls/nnnn.m3u8",
+      "format": "m3u8",
+      "group": "PordaX",
+      "source": "https://pordax.pages.dev/api/livetv/events"
+    },
+    {
+      "name": "WWE Raw",
+      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrJX8VFtwdb0AWq64lhOVYbkKvFoiSROOixJeEU73uUDp25NzGuWNynMuEWC6ezIWj4Jyp3VN3rrQDufJZuMQ67Sys-xPilS4jvh-Ujk3-B0shI1O-RdhuZB9cRJ7oeMbIZZe9wih7krgECdqYLQiYYFX3N6pFL6QX3XsKc4ihKOyZ8mH0_QZcL0uqirs/s1600/1000025200.png",
+      "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+      "format": "m3u8",
+      "group": "PordaX",
+      "source": "https://pordax.pages.dev/api/livetv/events"
+    },
+    {
+      "name": "Channel 476",
       "logo": "",
       "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8",
       "format": "/",
@@ -3780,7 +3812,7 @@
       "source": "network"
     },
     {
-      "name": "Channel 473",
+      "name": "Channel 477",
       "logo": "",
       "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8",
       "format": "/",
@@ -3788,7 +3820,7 @@
       "source": "network"
     },
     {
-      "name": "Channel 474",
+      "name": "Channel 478",
       "logo": "",
       "url": "https://pordax.pages.dev/api/livetv/proxy?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnudrnur%2Findex.m3u8",
       "format": "/api/livetv/proxy",
@@ -3796,57 +3828,57 @@
       "source": "network"
     },
     {
-      "name": "Channel 475",
-      "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fchunklist_w668891760.m3u8",
-      "format": "/",
-      "group": "PordaX",
-      "source": "network"
-    },
-    {
-      "name": "Channel 476",
-      "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fmedia_w668891760_35421.ts",
-      "format": "/",
-      "group": "PordaX",
-      "source": "network"
-    },
-    {
-      "name": "Channel 477",
-      "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fmedia_w668891760_35422.ts",
-      "format": "/",
-      "group": "PordaX",
-      "source": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fchunklist_w668891760.m3u8"
-    },
-    {
-      "name": "Channel 478",
-      "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fmedia_w668891760_35423.ts",
-      "format": "/",
-      "group": "PordaX",
-      "source": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fchunklist_w668891760.m3u8"
-    },
-    {
       "name": "Channel 479",
       "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FeTp6W8ChudFApNTtOBsReV65-K5RkdUEdYLqTRxv-CzWsCGTccKgcwSan6wpKw_hDoq2irBcYyGq_v_ikEWNFFH5M1mFL8ZQocas9gE0mGECqzOiCjqmjkkmk7l06TUMIag7OBttlvomO8QZwK2LpeEc_0pYyYrikDsMEs1zEY2sWYN_m-ee6ahyX1NU0Dp3nx99LnmVFcKitnXVmIoOkJOV4BBzPA-uhTF3Zap7YkKNRidRjjtvmYtKQ-z64HaRcInjSIuOMz8Qj8faauZUwB5goSWldYGWN7G4xMax.ts",
+      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fchunklist_w1120320497.m3u8",
       "format": "/",
       "group": "PordaX",
-      "source": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3DuNfmR-Ezyy3-yjAc54byuaSIDzyUIWdK5f7wJxfMQSTpcJaE0MQikeVj-lU-Asw7idHXtgOi5azRcJUzUGBdavP48VEUCTWUQvs-zysLxP058fuuCsDxpv03D1rrkAB_dpC73epRjg6oDyBoKKLEGxn5LGrvZheAsv4gAfh4-P8t%26ch%3DT%2520SPORTS"
+      "source": "network"
     },
     {
       "name": "Channel 480",
       "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FvVPBcEfQbkAAnaZWbnLFqmqR2NQqkpiN7vBs05kK0SWtEBkakDV4GWLeO6Y4AgBHMxQ_owZ_-9c-ak5sxzT5WKspPOeDje6VwKrRGEKifXsgGuBFPxDLvyWY6yk0qMsV-6TNdJ0nEtM_SMP-cbvYaB8uei-wngZ7hWJuSnxKBN5ouyHG-bH8-11-6qh1Am6kYyd8RKznTBUMWDerxTmuziNEBOd2UI97bYFgM1bVydK-BOZChf9LJo99M0P2sSK-68W_TP0BbpyRK6BpG-hUD02vy8IIPK7SNfeWoWJW.ts",
+      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fmedia_w1120320497_38859.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "network"
+    },
+    {
+      "name": "Channel 481",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fmedia_w1120320497_38860.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fchunklist_w1120320497.m3u8"
+    },
+    {
+      "name": "Channel 482",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fmedia_w1120320497_38861.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fchunklist_w1120320497.m3u8"
+    },
+    {
+      "name": "Channel 483",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-e.workers.dev%252Fr%252FCsviuFSi7-TSa63RI5qZ82bJQIUUauCCgHtwzxH-WINda7SH5zLjzk0pWq_GUvwvQBoI2NbP1OCrY4iVYZ93nVRLX8TVgssl4048G1V31mHWRyFsCUCDzR_Jo-8UGRjWGkutTZKpncUDFynyz4YJZJMWWYBJyNjLtFJWaR0J7sdC44LAtYsHqZALVfs4VvLZLatUJcUGdhRzeQib22JBf_9dCGnU1N3Q_U9kKNBMMs8vM-DeTLvTg2VDW_597-ijFQNRxWBup_mWJMSPQTvVC-7cAydBlhCa651AtqWq.ts",
       "format": "/",
       "group": "PordaX",
       "source": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3DuNfmR-Ezyy3-yjAc54byuaSIDzyUIWdK5f7wJxfMQSTpcJaE0MQikeVj-lU-Asw7idHXtgOi5azRcJUzUGBdavP48VEUCTWUQvs-zysLxP058fuuCsDxpv03D1rrkAB_dpC73epRjg6oDyBoKKLEGxn5LGrvZheAsv4gAfh4-P8t%26ch%3DT%2520SPORTS"
     },
     {
-      "name": "Channel 481",
+      "name": "Channel 484",
       "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fmedia_w668891760_35424.ts",
+      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-e.workers.dev%252Fr%252F4Znt70EaFUlPDyMxZt5FY6tu5wsSfy0WCJ95PtdiqXtIwBS_yOmMTMfAD9N5BtHToCN65C9LgGopkNUJmFgG5QKp8oTH1jfP61gFki_LRIv0h8pfpwZxQ9Ob-NHnEBKfl73LWzuhJrhR3WbIDqmZP_mpmoWa7WJ4pDjyjhP9Gk9wVVzHmKO6xTioufg9A_LFl5Go_G2t_1plQ19iHTjo2vADMZlNkN7IE8hslIlv_A2MtPhscsNdCnBFfa79naTiOHGxugKmsYlz5SOU2lgCD-FsekrOyO3bQpsjcjge.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3DuNfmR-Ezyy3-yjAc54byuaSIDzyUIWdK5f7wJxfMQSTpcJaE0MQikeVj-lU-Asw7idHXtgOi5azRcJUzUGBdavP48VEUCTWUQvs-zysLxP058fuuCsDxpv03D1rrkAB_dpC73epRjg6oDyBoKKLEGxn5LGrvZheAsv4gAfh4-P8t%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 485",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Flive-us1.thaimomo.com%2Flive-as%2Fchtsport-1%2Fmedia_w1120320497_38862.ts",
       "format": "/",
       "group": "PordaX",
       "source": "network"
