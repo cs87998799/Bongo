@@ -1,18 +1,10 @@
 {
   "website": "https://pordax.pages.dev/livetv",
-  "checked_at": "2026-12-24T13:32:55.421088+00:00",
-  "total_streams": 16,
+  "checked_at": "2026-12-24T22:37:51.008691+00:00",
+  "total_streams": 12,
   "streams": [
     {
       "name": "Channel 1",
-      "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-      "format": "m3u8",
-      "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/play?c=176&i=1"
-    },
-    {
-      "name": "Channel 2",
       "logo": "",
       "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
       "format": "m3u8",
@@ -20,33 +12,41 @@
       "source": "network"
     },
     {
-      "name": "Channel 3",
+      "name": "Channel 2",
       "logo": "",
       "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/play?c=176&i=1"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
-      "name": "Channel 4",
+      "name": "Channel 3",
       "logo": "",
       "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/play?c=176&i=1"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
-      "name": "Channel 5",
+      "name": "Channel 4",
       "logo": "",
       "url": "https://go.skym3u.dev/live/1c05e8/e67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8?s=ab10b9&id=xpmp.m3u",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax.pages.dev/api/livetv/play?c=176&i=1"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
+    },
+    {
+      "name": "Channel 5",
+      "logo": "",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+      "format": "m3u8",
+      "group": "PordaX",
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 6",
       "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fgo.skym3u.dev%2Flive%2F1c05e8%2Fe67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8%3Fs%3Dab10b9%26id%3Dxpmp.m3u",
+      "url": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fgo.skym3u.dev%2Flive%2F1c05e8%2Fe67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8%3Fs%3Dab10b9%26id%3Dxpmp.m3u",
       "format": "/",
       "group": "PordaX",
       "source": "network"
@@ -62,74 +62,42 @@
     {
       "name": "Channel 8",
       "logo": "",
-      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/24/13/32/07-09999.ts",
-      "format": "ts",
+      "url": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Flive.m3u8",
+      "format": "/",
       "group": "PordaX",
       "source": "network"
     },
     {
       "name": "Channel 9",
       "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8",
+      "url": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Fv480.m3u8",
       "format": "/",
       "group": "PordaX",
-      "source": "network"
+      "source": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Flive.m3u8"
     },
     {
       "name": "Channel 10",
       "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8",
-      "format": "/",
+      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/24/22/37/14-09999.ts",
+      "format": "ts",
       "group": "PordaX",
       "source": "network"
     },
     {
       "name": "Channel 11",
       "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2F2026%2F12%2F24%2F13%2F31%2F57-09999.ts",
-      "format": "/",
-      "group": "PordaX",
-      "source": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8"
-    },
-    {
-      "name": "Channel 12",
-      "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2F2026%2F12%2F24%2F13%2F32%2F07-09999.ts",
-      "format": "/",
-      "group": "PordaX",
-      "source": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8"
-    },
-    {
-      "name": "Channel 13",
-      "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2F2026%2F12%2F24%2F13%2F32%2F17-09999.ts",
-      "format": "/",
+      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/24/22/37/24-09999.ts",
+      "format": "ts",
       "group": "PordaX",
       "source": "network"
     },
     {
-      "name": "Channel 14",
+      "name": "Channel 12",
       "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2F2026%2F12%2F24%2F13%2F32%2F27-09999.ts",
-      "format": "/",
+      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/24/22/37/34-09999.ts",
+      "format": "ts",
       "group": "PordaX",
-      "source": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8"
-    },
-    {
-      "name": "Channel 15",
-      "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2F2026%2F12%2F24%2F13%2F32%2F37-09999.ts",
-      "format": "/",
-      "group": "PordaX",
-      "source": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8"
-    },
-    {
-      "name": "Channel 16",
-      "logo": "",
-      "url": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2F2026%2F12%2F24%2F13%2F32%2F47-09999.ts",
-      "format": "/",
-      "group": "PordaX",
-      "source": "https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8"
+      "source": "network"
     }
   ]
 }

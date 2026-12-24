@@ -1,33 +1,25 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="channel-1" tvg-name="Channel 1" tvg-logo="" group-title="PordaX",Channel 1
-https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
-#EXTINF:-1 tvg-id="channel-2" tvg-name="Channel 2" tvg-logo="" group-title="PordaX",Channel 2
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
-#EXTINF:-1 tvg-id="channel-3" tvg-name="Channel 3" tvg-logo="" group-title="PordaX",Channel 3
+#EXTINF:-1 tvg-id="channel-2" tvg-name="Channel 2" tvg-logo="" group-title="PordaX",Channel 2
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8
-#EXTINF:-1 tvg-id="channel-4" tvg-name="Channel 4" tvg-logo="" group-title="PordaX",Channel 4
+#EXTINF:-1 tvg-id="channel-3" tvg-name="Channel 3" tvg-logo="" group-title="PordaX",Channel 3
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8
-#EXTINF:-1 tvg-id="channel-5" tvg-name="Channel 5" tvg-logo="" group-title="PordaX",Channel 5
+#EXTINF:-1 tvg-id="channel-4" tvg-name="Channel 4" tvg-logo="" group-title="PordaX",Channel 4
 https://go.skym3u.dev/live/1c05e8/e67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8?s=ab10b9&id=xpmp.m3u
+#EXTINF:-1 tvg-id="channel-5" tvg-name="Channel 5" tvg-logo="" group-title="PordaX",Channel 5
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 #EXTINF:-1 tvg-id="channel-6" tvg-name="Channel 6" tvg-logo="" group-title="PordaX",Channel 6
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fgo.skym3u.dev%2Flive%2F1c05e8%2Fe67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8%3Fs%3Dab10b9%26id%3Dxpmp.m3u
+https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fgo.skym3u.dev%2Flive%2F1c05e8%2Fe67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8%3Fs%3Dab10b9%26id%3Dxpmp.m3u
 #EXTINF:-1 tvg-id="channel-7" tvg-name="Channel 7" tvg-logo="" group-title="PordaX",Channel 7
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="channel-8" tvg-name="Channel 8" tvg-logo="" group-title="PordaX",Channel 8
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/24/13/32/07-09999.ts
+https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Flive.m3u8
 #EXTINF:-1 tvg-id="channel-9" tvg-name="Channel 9" tvg-logo="" group-title="PordaX",Channel 9
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8
+https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Fv480.m3u8
 #EXTINF:-1 tvg-id="channel-10" tvg-name="Channel 10" tvg-logo="" group-title="PordaX",Channel 10
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/24/22/37/14-09999.ts
 #EXTINF:-1 tvg-id="channel-11" tvg-name="Channel 11" tvg-logo="" group-title="PordaX",Channel 11
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2F2026%2F12%2F24%2F13%2F31%2F57-09999.ts
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/24/22/37/24-09999.ts
 #EXTINF:-1 tvg-id="channel-12" tvg-name="Channel 12" tvg-logo="" group-title="PordaX",Channel 12
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2F2026%2F12%2F24%2F13%2F32%2F07-09999.ts
-#EXTINF:-1 tvg-id="channel-13" tvg-name="Channel 13" tvg-logo="" group-title="PordaX",Channel 13
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2F2026%2F12%2F24%2F13%2F32%2F17-09999.ts
-#EXTINF:-1 tvg-id="channel-14" tvg-name="Channel 14" tvg-logo="" group-title="PordaX",Channel 14
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2F2026%2F12%2F24%2F13%2F32%2F27-09999.ts
-#EXTINF:-1 tvg-id="channel-15" tvg-name="Channel 15" tvg-logo="" group-title="PordaX",Channel 15
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2F2026%2F12%2F24%2F13%2F32%2F37-09999.ts
-#EXTINF:-1 tvg-id="channel-16" tvg-name="Channel 16" tvg-logo="" group-title="PordaX",Channel 16
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2F2026%2F12%2F24%2F13%2F32%2F47-09999.ts
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/24/22/37/34-09999.ts
