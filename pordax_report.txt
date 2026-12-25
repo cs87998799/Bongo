@@ -1,21 +1,20 @@
 PORDAX LIVE TV DETECTION REPORT
-Checked: 2026-12-25T13:23:37.160167+00:00
-Total stream URLs: 16
+Checked: 2026-12-25T22:38:51.802964+00:00
+Total stream URLs: 15
 
 CHANNELS:
-Channel 1 | M3U8 | Logo: NOT FOUND | http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8
-Channel 2 | M3U8 | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
-Channel 3 | M3U8 | Logo: NOT FOUND | http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8
+Channel 1 | M3U8 | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+Channel 2 | M3U8 | Logo: NOT FOUND | http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8
+Channel 3 | M3U8 | Logo: NOT FOUND | http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8
 Channel 4 | M3U8 | Logo: NOT FOUND | https://go.skym3u.dev/live/1c05e8/e67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8?s=ab10b9&id=xpmp.m3u
 Channel 5 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 Channel 6 | M3U8 | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
-Channel 7 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/25/13/23/08-09999.ts
+Channel 7 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/25/22/38/06-09999.ts
 Channel 8 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fgo.skym3u.dev%2Flive%2F1c05e8%2Fe67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8%3Fs%3Dab10b9%26id%3Dxpmp.m3u
-Channel 9 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8
-Channel 10 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8
-Channel 11 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FMy--XaiDBGGA_IQgBGrWmLi_tV11a82ST2uE5Gw6HziUeeCcaBm6ujia18RpjqTw4QXM_XagHFBIZ4A4Gijex6vKVazLfP7R0Sa3eWh05JanxlYRjz2pd0PEcwyKd_jeKHORxy7YpVAqCE5uNtDb3zDQSiin6PB9VUKDxwBUhu1EVSKIAYtDTUzU-DF5dVztRk2KNRqS-o8n66-uLSf9N5hEsCr7F3mc9edcvrZVGiPNZFnCg_eR5UlV1JohfuZ5Y61FFAd2AJjl4-f7Oou3V3R5Na6nJszZ2aZroRFwTB8U3ywPA-NcxrxLAynumlRZORubbVdYziRgMS7Lr1wzCeUOgJ3fm_DEjJAlhZJLKbOb0UlTtqyJBXvHGRNd85hJkg.ts
-Channel 12 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252Fw4BrL1b9quKFqTj6COYz10ffcmmEa6wxXOXHzpQTQPYpIbWBnt_twhNKOtlfVxgB1KC6VBB5PqLWhA89UAkL1msm0_ETR0wlrnc9IqDJJc5IPgpB0rrSboGW_6Lb6I1NLTgc-O6f6LQ9e88J52lVbK8A8kyHs1DXgEdIAz3slZ3S8gEvjtPXpApfS5RYrDlABzrcZeeOqNtcLTBtC9nJGWREaPOvH2y2ADZz7MRu_r0C1BKC09Yv8VGOGekAxGp19T9SgF2pIfex1ZB7RUnWhY2UK7gLu-dFZC9gxKKq5AAD7loDzrDV-2HYCros9bHezK2bPSDL33tlUbKIFc4I0HcrgdWiqjbhZvtt8roLWVFjIiethqUHL63rQDxsDiBX-w.ts
-Channel 13 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FBSoeth6xFepqxDgZ1pOv__eOpU_dLa92u2PaR_7IU8r4LBwQSmAfkVoF9mbCLdJnqTxn-k6LU_zMadgW_rtVMMYlGLERjqGw8FaoqwfmJP1nS04rUDlxxxEHPIYSk-jR_7K6mUuXDiZSXxcQGVU6DrzD63rf1lObTORLPy_jPfH721Ix8AMA9EyH3FN7c-vniVWrJq4Ej-CEkWD7gvRwF55PVyS8v9abevwK_B9UZN6o62jV849PYbR3WyZkunikTUdMbGwizkAIO0aDLK-k9Lccudg_jmd_ZTKHAm1edKgNZ_eiShgTflbabUmJ7mFtUNpsEMLMFPN27PLuPPQQu-a-sVXYgYL-ivOOtIsxtI59aIOMgY2CMdDFtmrB1oTOFw.ts
-Channel 14 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252Fi3NokY2T3jwuSisLcXAD4fiKkgnCv1J-q6xwkXDXMccvbBT4-AyuU2tIkGrI3jVppNngio3c7a7U7pRV0pMJOS18GD0RKGgnIl_TaO2kXc3jKmWHryMDerZyfcvmHYdPDBaHPuD9RM79UZpr6rKaJ-CQW9JYhr3Ko0t0lfd2fOZ4e-LBQhgo62xt6TdppA0GIHDyuXNaH7GWoKIsU4dlIiH3Gg2at42kyAMpglT0OCfRhG9ulwA6VFHtGA68gVls5WqxHcBjxiP2FT_73aVo9PPEs6uqOGVoYsmUotD5gmt-tVshxLmQ1GTF5cpGLPDIr3klZzjWOE8RbHXnNysVy47klliPbS4bzlu2ALbBJqO_bz7UAy1bmgiBMkufU9AO-A.ts
-Channel 15 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252Fc282ZfDrjMXrq5BI3P5A58umIlnFo7ateqbI_uuCQwi4Vs5SAMNCYNOvZdQ7FPzajJiLk6VAMOi291ctrEOzJCbBdS0-mZl9Opn4m5W70VIoxg_JHeSPNzdJuLqDzeOV2iBtYEuh8KC-XgOHmXpCkMhYbwoIJXFaNWYwCD0EWvjb5M0CrISJTIkdvHstn1WC2VonVkDDtfU7Bu4SW3HqgnrY_CUavlfhqXMNeIZ8xH_VszK6MyGOOk8RPa4GpJVxGJzMXtlbb_CN4VLCO6Xkkuj2z0tot9lLdyqLuHpsMdB4bmHH973m57ERUFCk2AJLJdGaxJeZKl099DQCG0SZ6CjUtQlJ5WRatvvNEUaMv1IG8bXMBow9Y8mSIlyX_QRSPQ.ts
-Channel 16 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252F5lnS2Qw3MTrhUtja1t9cdoATMONjbh_4dVfql2KFxDZJ-hRzzRGdukqQDXpMCDQfmAq9JQZppYVEfoxuhk7RYUTNs8zcasEEA1pXOcqdddaMb8SdyD01RkXPV4HaDe9HI2Fsd4mjpCRueaU-LJoAeX0AB3TcHcXdV1E-TTvRROjOd-Umk8YTAw-wFFQs6Er_sI0E2BY3UQAyI57AQwHETSjqz_DdPZENaPRg-QXWKm_OtRrUCMIKD5IKg5p3tgnokgYhrzoWS2twSv6W6fHmpF1XbhtCFfqJsnv02GTixD07fZgL3Cbb_T8zvn4kqvm3DOKI_7g0O78YRz_XmOPwoh-m2oh4ZJWXfqaLm1djbmtLmuAJ1qEGz3M0vu6obsMSWg.ts
+Channel 9 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Flive.m3u8
+Channel 10 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Fv480.m3u8
+Channel 11 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Fhd.m3u8
+Channel 12 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8
+Channel 13 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8
+Channel 14 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/25/22/38/16-09999.ts
+Channel 15 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/25/22/38/26-09999.ts
