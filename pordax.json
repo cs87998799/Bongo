@@ -1,7 +1,7 @@
 {
   "website": "https://pordax.pages.dev/livetv",
-  "checked_at": "2026-12-26T21:34:47.953666+00:00",
-  "total_streams": 12,
+  "checked_at": "2026-12-27T05:02:00.132793+00:00",
+  "total_streams": 34,
   "streams": [
     {
       "name": "Channel 1",
@@ -9,7 +9,7 @@
       "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 2",
@@ -17,7 +17,7 @@
       "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 3",
@@ -25,7 +25,7 @@
       "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 4",
@@ -33,7 +33,7 @@
       "url": "https://go.skym3u.dev/live/1c05e8/e67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8?s=ab10b9&id=xpmp.m3u",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 5",
@@ -41,7 +41,7 @@
       "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 6",
@@ -54,7 +54,7 @@
     {
       "name": "Channel 7",
       "logo": "",
-      "url": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fgo.skym3u.dev%2Flive%2F1c05e8%2Fe67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8%3Fs%3Dab10b9%26id%3Dxpmp.m3u",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fgo.skym3u.dev%2Flive%2F1c05e8%2Fe67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8%3Fs%3Dab10b9%26id%3Dxpmp.m3u",
       "format": "/",
       "group": "PordaX",
       "source": "network"
@@ -62,7 +62,7 @@
     {
       "name": "Channel 8",
       "logo": "",
-      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/26/21/34/11-09999.ts",
+      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/27/05/00/54-09999.ts",
       "format": "ts",
       "group": "PordaX",
       "source": "network"
@@ -70,7 +70,7 @@
     {
       "name": "Channel 9",
       "logo": "",
-      "url": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Flive.m3u8",
       "format": "/",
       "group": "PordaX",
       "source": "network"
@@ -78,15 +78,15 @@
     {
       "name": "Channel 10",
       "logo": "",
-      "url": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Ftracks-v1a1%2Fmono.ts.m3u8",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Fv480.m3u8",
       "format": "/",
       "group": "PordaX",
-      "source": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8"
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Flive.m3u8"
     },
     {
       "name": "Channel 11",
       "logo": "",
-      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/26/21/34/21-09999.ts",
+      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/27/05/01/04-09007.ts",
       "format": "ts",
       "group": "PordaX",
       "source": "network"
@@ -94,7 +94,183 @@
     {
       "name": "Channel 12",
       "logo": "",
-      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/26/21/34/31-09999.ts",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FZUfiYUcozc2oUzY8azCuDs9PxCUSp5qxn43xeRit0a0cLM3bRr4XmI8wEeOgLS-rlf5J-cW1arSdnnaH_CciASqYy9JkwZ7CimRjHaSBC5SdBBQ-SFedYKcuC70ESTgj0fo-awhcoBa6CJf_K62Y_CRvwToZqtw3c7OSTI9KyePZSs4arS8XDU7f0yshFDGLgLglb51nWPTAJVD30dO-3SyKwwxisr-xki3kNrzWZxLBf7vv8kui9UiC5RKaT2jcvlSbNS6SLPIqId8CkElighPCLPalb5r3NF0oqU14k3p-cCkpL84mwCi5_NA-bnvYyjx6b5XWaOrmC0EM1ut_azsZnxXldDRu4lBsvIVXGuqLuR43pXroItC_Hu-Zx5bM.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3DUtyY99Eek3agIkN295BoWZPmztQ2O65Opq4wmL-lER3bwPWy03sJhnGItnm7AvDCwW54s2UAER2W6ihqOc77dj__fMQOaOLS0X2ooab4p-rFwsdUMEGuSWzFltQ_R5GHKcVKB4Qj6XqAb9PxMsxxftpPy0nYYscC8Fgzcn3E1lQg4FP0Lm0cE6TDz11oHcuV7772Ak29HC7hnBw%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 13",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FtY2Lq8hiEDmQJmqE37mEToiSmXRRx4_AMqtRD9V-9G8RLm3HV_secicyTa6PNlwnPkCHAZvPUxNEC4b8PrEboFpecOAzjKy8BFY2Bbi3DxUiTUVYl_BEetx8yRCncnSE8SaaY2i5PiI7z2ryCaDqsyqgD9ajD8YPWUGuExCsBeW9YhoG65ag_oGFKHsccZ9_dwmvyBLv6_C3DOR7-6Q3ebdPT_Gyk9qPI_54ZW3n_iPSQV9LacL7mBZK3ErTH-KsGRzalRhzZ94DzXZYvmX5fOUuZ2OcTE_wRaZMOI23eV9ZmOwdD6fc1Nb0BuGnSMSYzDycWppQ4khbJ--TnR57UB8cKAhGMphKV0OMDq7nR7zWTUE_gce1jrk-P9R6LKnT.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3DUtyY99Eek3agIkN295BoWZPmztQ2O65Opq4wmL-lER3bwPWy03sJhnGItnm7AvDCwW54s2UAER2W6ihqOc77dj__fMQOaOLS0X2ooab4p-rFwsdUMEGuSWzFltQ_R5GHKcVKB4Qj6XqAb9PxMsxxftpPy0nYYscC8Fgzcn3E1lQg4FP0Lm0cE6TDz11oHcuV7772Ak29HC7hnBw%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 14",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FfvS5B30UJbOZCVXaphpNhaoeaQdhMqkgqjdqOwGIwlEKKA9WlT58ZGBlHCuv_26JJpN1dia_s9XBjCtDmPcwyrOgsw88zpcp7_o4A2ZvcJxaC9B6Ba0FrSITfwVpyQECrMjysMPnZAem_UVCAjwf5mYtlk4YOsaz7vDounVsb3kInpwCBE43Sqiuxn_2Rm-SpZ94x9q-tAgzExcBImo8XX5j2L2menfmI3f7O_wYVd99SX3MfHwMi1yCz4IkH10MD_lv4FQ87Ig7DZIy3TjUJbsOx54UjOeHGt0uV4ude78Af_NGpksJk7OIzfEr83FhziuVMLu4xe7pTtQr5HEfFwdVcPY3RSoERByEBF5Pr8dY7Yrbj2I79dgntUcPHDLq.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3DUtyY99Eek3agIkN295BoWZPmztQ2O65Opq4wmL-lER3bwPWy03sJhnGItnm7AvDCwW54s2UAER2W6ihqOc77dj__fMQOaOLS0X2ooab4p-rFwsdUMEGuSWzFltQ_R5GHKcVKB4Qj6XqAb9PxMsxxftpPy0nYYscC8Fgzcn3E1lQg4FP0Lm0cE6TDz11oHcuV7772Ak29HC7hnBw%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 15",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FUMRwNs5tYJIe6QaYh2gJ6lUoDUF_ulZPt7KJ6uu0os-aRPeinBrqLnbt0KnX4T7FIX8v6-mTjwOwj4HKo9ClN_SlCr1YdWGCyRz3iaW2P0mFhBXl454jCdNJ4FpyTIGQE9-bGwY_DigyW1BP6mqrxM1GK_VX3vaIe54vku6tuceIBQh37N0HGo_vSC9-A10hsNM1YIHx90y_jb1qBwPOB9kdVcka0HKhBGvVY0S19tiT6ov2dJsK2gw0t-BBN3_gmXHGQWCOWDQogK9QTKEeGJbzY6mzEz5M8g82Ru7EWzHds6d7QmjBpRrfGraMeZeatnN29CLW73CJptTfuK4iX5YeYVL1DJsGSFUqy79IZypbWWHxEvOyEB2263EXYggC.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3DUtyY99Eek3agIkN295BoWZPmztQ2O65Opq4wmL-lER3bwPWy03sJhnGItnm7AvDCwW54s2UAER2W6ihqOc77dj__fMQOaOLS0X2ooab4p-rFwsdUMEGuSWzFltQ_R5GHKcVKB4Qj6XqAb9PxMsxxftpPy0nYYscC8Fgzcn3E1lQg4FP0Lm0cE6TDz11oHcuV7772Ak29HC7hnBw%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 16",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FvWWR6UFU19sp3JukJ6kOmXek_8b5jfTNa4ppJcftTYgD7BGCKGzitn0iaQu66lJyL5MCvA9wbkUdkfumhtZL-jm9dD2K6VQJiNz8qBOtNpvf_8MOpDCD_mw8xmhGkZvgA3L7u6uB9EXGxXaZ3qXKuYGYAQ57HCXlxwTFNIvD_BxMTQ37-Gi9T_kg1h6St-EYGoroiAzJJo0VW0N-_dqONnk55oOgw6ribQw-zc8T5PTcSrz-vGyhAVGT8YHZhnxgAmbKx_L7oXHqoF5gc5nkKcimlWgLJiZOjlgcvRRW4hC4pDUfR4MKufAhJ7e-i5zMK56N8_8KbXiSaO4XffdRvq8AwABcdQbnURCxM6ADy3Zx1e2YlQw2RL0S1kyFSPh4.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3DUtyY99Eek3agIkN295BoWZPmztQ2O65Opq4wmL-lER3bwPWy03sJhnGItnm7AvDCwW54s2UAER2W6ihqOc77dj__fMQOaOLS0X2ooab4p-rFwsdUMEGuSWzFltQ_R5GHKcVKB4Qj6XqAb9PxMsxxftpPy0nYYscC8Fgzcn3E1lQg4FP0Lm0cE6TDz11oHcuV7772Ak29HC7hnBw%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 17",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FP0wxUMPUYShHir5w8cs494lCbGcLvDhkMZM-WeHmoxq_ftoJ_8QcQpwoHBfeYzBuBjgZc9JQSP4r3rCPiEVuQCO6-wQGmYNnxoD7x3BiQw_t6uvdJh3WO97PO5mohXtzoA34mQHyJ7BZ00zn0aBPodBA7BVFqzpj0TiPkFVyGLujILIqfEONrY0YGK5B7Hy3mSdZk00_hgghNHXNjeguEA9bf-yZU4hc765lsiTfw_PreZFjC-A7tqHJwQb4ZsVSKaLli_QxTWu4BtAMiVELegYMHHeI0GrcKXlIqUkI2kMYL1UWHhtvkmVcK-2nae9qQQtZmgBXKcGVMOY3d2DWeYfBZLqqOp9R8JrLWIL_T8lKfyeuspUQSdIdvMo2CwIJ.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3DUtyY99Eek3agIkN295BoWZPmztQ2O65Opq4wmL-lER3bwPWy03sJhnGItnm7AvDCwW54s2UAER2W6ihqOc77dj__fMQOaOLS0X2ooab4p-rFwsdUMEGuSWzFltQ_R5GHKcVKB4Qj6XqAb9PxMsxxftpPy0nYYscC8Fgzcn3E1lQg4FP0Lm0cE6TDz11oHcuV7772Ak29HC7hnBw%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 18",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252F2C7HWMVC5L_wV0aPwIEbH5KHqxa-t2sMJvpgcHXl_uF9j3WavTRQwLspup-4F2FpUcnyG5pyT7rp_owdiyP1SU9Avh56gllBrke_RTZ4CITgJSZOCyD0dq7dUBXpCIfCOEKvc5SLgNk8pXEN4u9DTYdJa9D-cQ-WLb9OqBJTUuRjMSEEkFmTzpvbn9Afa3EnxvzxhyRPzswxNFxTBqhLz-SV6P7SUqAs0G0FEr_vkZQdA1KLWVws9LjoX-2DwlZaH8z2SC99Wi3Uxzdj5KS_WFaym7uEqYYbpnL6nZbJZIwI_EWSE_3QBAVErM_A_AzO1YXwUDYTAqQhLkRt73zq.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3Dq0R9YUfhJYKJoUBXJ7opRXzRvGvC7n6R5b3KM_l3wTMUZf_bPv2oDh7mCMpfaRrRuTf9xeO6vliqvDRtFhHqo3mWSSeHZpuYEUwzmlpA_P7fZkL63Er82J-m7A7prN7NVXfDPqlIrv3d1pqvj6Q-pojYjLc6rDY%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 19",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FVTaW_hLTqgErCh40KY92VEzTKrHISmOLkZJsO5UNiXO-40VRzTqWqMOxXe0moRCDSMEQfv17oo7_RollgUvBE0ovnsDhPjVCV4k2I7c79eA31m9reZ7r53rTTuKI_Xv293008H1KQxcu6XkZ-hTmH3ovRUOC_VePSWXYjNK7kPy127Txcwk6VJ6PGuEF6RLh3qO_GZ3S-L2dVkK-znLpDrg3niSGSxjN_rZS2xGR7jj_EcIaFoLgHmnl1yoRyPmHXwlurt2W2idbj4SIeCuRtdPRFl-kk2VYh1-1R57DGgiMkbTGNiC4xBIuv4QWJigGYMFKWFSQHTkNA686GyR-.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3Dq0R9YUfhJYKJoUBXJ7opRXzRvGvC7n6R5b3KM_l3wTMUZf_bPv2oDh7mCMpfaRrRuTf9xeO6vliqvDRtFhHqo3mWSSeHZpuYEUwzmlpA_P7fZkL63Er82J-m7A7prN7NVXfDPqlIrv3d1pqvj6Q-pojYjLc6rDY%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 20",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FB-b8iq4r97W88rAljzeDkASF3983J9PjdaVUYhIdQJVMLA9kt8aBxnp1CAz1RlYBm6lMbvK7Ikro2vLclSLcW5TJxPJjlYGfAUhH286AjUTQJt0RhCYEhfinISgDhvpWmnPxp2hwdIIv4dGxUOKPeAgh-jw0r7aVTBUY0cy2bZl4E07L80rAj63Kfx3zAfKf6XfoL58Vl4lLDy7lV_p1m87-J381NuzXLzIg9LvDCXZEXONaPbQXz41yzxM1TCK03k699FLjDvfsBiL_jrQwedLHsdfJ8D3-ARXpiPyP2sOGlTEnBZHry1fRJRNVrO3uj3jjyw-M7xbAwfCCgZOe.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3Dq0R9YUfhJYKJoUBXJ7opRXzRvGvC7n6R5b3KM_l3wTMUZf_bPv2oDh7mCMpfaRrRuTf9xeO6vliqvDRtFhHqo3mWSSeHZpuYEUwzmlpA_P7fZkL63Er82J-m7A7prN7NVXfDPqlIrv3d1pqvj6Q-pojYjLc6rDY%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 21",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FFP8syP_6LF-8r2gae_VIhWZKZLAea1UvHmccRte00ZgsndQRRD3F3BxfgrITgGGkAiRd0uDveHkBqDIRewR8UebsncVsSOdGamDvXaO0hbqBANdMWhxrdX9SXSqcUeFhBOaKPohLMZQp-9Uq1-Ym2euZyc-GcW1qJ_SHAfjiKvnQdY1-3f1ODLQU9yHVVQ5Ehq0goiWN6aK-CmcqjMQdgGTSBKn_hBDJzjGTlHqAH03cb5JKIgU32BaVHWWW1IDG3KEIKaNmtstgCxFlM6AbqZWH4HsKikDq1siZRe2yFvWbVJFYVcvbuSu7IylAep8G8gNeEm-jQwCWgJfIii2v.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3Dq0R9YUfhJYKJoUBXJ7opRXzRvGvC7n6R5b3KM_l3wTMUZf_bPv2oDh7mCMpfaRrRuTf9xeO6vliqvDRtFhHqo3mWSSeHZpuYEUwzmlpA_P7fZkL63Er82J-m7A7prN7NVXfDPqlIrv3d1pqvj6Q-pojYjLc6rDY%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 22",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FOUhRUNNtksSKT_piN48vl67VeKNKppqLslaw5G-B8ZeI6l5hSq77VrVT0keMk3jUFa23-G-o2UV2OQ1EwPl0s-qb1RIxC3XslybvOU3uFakmeQ_pxAM1fCOIqYeCnDh_ad1B-Tux0AzZGCVBIrfYqBmTHgI1XQWM4pRr7GkBV0gN9UiMDJtkhxOqyjBFKybK968GKWIPraRz0x7JK2KKwTeKn_RHWDx4J02vciIrPdQIs6FMHsQWlWWRuxjBGj6ZHPS5AB5zygJz0z4_pRblYY7F093cqrPjmsiHW0Efrsr0z0rfavJ1_pQbSodfQop_ghvYhjkX19CgKjGZvgbK.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3Dq0R9YUfhJYKJoUBXJ7opRXzRvGvC7n6R5b3KM_l3wTMUZf_bPv2oDh7mCMpfaRrRuTf9xeO6vliqvDRtFhHqo3mWSSeHZpuYEUwzmlpA_P7fZkL63Er82J-m7A7prN7NVXfDPqlIrv3d1pqvj6Q-pojYjLc6rDY%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 23",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252Fe4v3H-FTClsCWrEYNGSSD7q3nbrY63YcR3R7gn6TKDHambe6AYHc9YtLmWcPhnUxO-FjeDCjxPtlPhNVBo7OYYqvShdamtGklARTJlFVwBbeEllHVAw442GqbAeBhrXG2KjdGLUeASoEE_F8vJGVH74oMrToxOKowyUP6rVou9hO2L_8UzST9Ep2gVEVPB1XZx5uLiWDmtApRxKq4C70IXmw7wsYM_XaxvnFo9jCP_gxWTEH9PsU7limoK_pdC0m7h1GKhn4fMTJbUjHMvgGgz-OYs1UcQwGfTcehDie-pvCmdP-s601WjFIJunQWg6S0_-amRTd53bDc_6sBK5b.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3Dq0R9YUfhJYKJoUBXJ7opRXzRvGvC7n6R5b3KM_l3wTMUZf_bPv2oDh7mCMpfaRrRuTf9xeO6vliqvDRtFhHqo3mWSSeHZpuYEUwzmlpA_P7fZkL63Er82J-m7A7prN7NVXfDPqlIrv3d1pqvj6Q-pojYjLc6rDY%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 24",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FvB8wp9cSqucwfi31G4CD_dSm-WzdZx3ImkV7b54Tf1r4C3FpiuEpmmWf3GYfC-tp238RpFolMg2K84KVDJ_2aEQDz3yptqDqO6t9GFE1a3QbGu1ACJzYJOu1Zk6AieY4AH03I8YxQ00BC6wR7Ha1ah_PQlz5uP65D6Rjoa9PmW3JV7HndjotVgkcN-o9k3R2XTkhot59uRGXeFlYz8h4W7J-RQ0QMxyVMx7luhBYQFGmJV1HeHAV71e7fZ1CfS1dCMfZrO_77H_LEqJIZFLeebhECZpC62zSMGQyJrV4mLU6S5tOfPGACA73Pe2sjOaCWoZJ6tx50lAsnMLQk4jv.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3Dq0R9YUfhJYKJoUBXJ7opRXzRvGvC7n6R5b3KM_l3wTMUZf_bPv2oDh7mCMpfaRrRuTf9xeO6vliqvDRtFhHqo3mWSSeHZpuYEUwzmlpA_P7fZkL63Er82J-m7A7prN7NVXfDPqlIrv3d1pqvj6Q-pojYjLc6rDY%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 25",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FbSLDjY9jSRHVBgkJN0J96caj-DciLNBSV8Og95s6IRFUrbfabiXhuhom1SLD01VwNJq7zvU8BKpk8rV_fyscSsA12uyhjTaqHjwxdCTLSrXv-8iWFlXJsLFs8aF9wqzJL_z9SN-_guMz-4f0_A4pg55C9zKiSiwxcXCl5PGTadDNDNAz-MnI0MHObL3sQus6v3wKxrnH95KY5FHGGpuitOnAOhlynF5W7UqDvMm27n4C31oq9nCpyfCYUMG_hdEmByiSUDfWkAJy02_SyqZg1TdFlCijvTUQdI3Fp5jEeaoZHfTiXHLrRZKB8_FLO3U8v1ngxnvVsgspUcb8-pzy.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3Dq0R9YUfhJYKJoUBXJ7opRXzRvGvC7n6R5b3KM_l3wTMUZf_bPv2oDh7mCMpfaRrRuTf9xeO6vliqvDRtFhHqo3mWSSeHZpuYEUwzmlpA_P7fZkL63Er82J-m7A7prN7NVXfDPqlIrv3d1pqvj6Q-pojYjLc6rDY%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 26",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252F0SpX62OzO7UplblJ8AkFlj3MwI3UHUpSka1nkxPJIEdGDWsM_2CqL5_NtPkcQuu9cjhVJypTO0iOmrs39IpAO4PJio8IVjNRGPYOdEFTkExnQ-PcHpO68GzKgVUHpP8GVRYKwpUnrdn_lEe5BXy162i0PM6iqOV5q4dX0RbxOWI2tNN_65nwvDK72O_JY6OCYjAp3XAMH67TBDa4XqNb_PrtwekqepEI26roZ0vyolgS5n6QO9X0lWIdUpw5byZWrbpOLn1QeoDxASIIg5CoG0rQW4J-DiTu2Bbaoo9PSczNXe9_F5ZRQhsgNkXJHM0c6dTLFUWt3j4gVWdtRdtU.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3Dq0R9YUfhJYKJoUBXJ7opRXzRvGvC7n6R5b3KM_l3wTMUZf_bPv2oDh7mCMpfaRrRuTf9xeO6vliqvDRtFhHqo3mWSSeHZpuYEUwzmlpA_P7fZkL63Er82J-m7A7prN7NVXfDPqlIrv3d1pqvj6Q-pojYjLc6rDY%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 27",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FnhHcWKYwJfG0MbpnI_MZ-A7sG8iEUrmxUKb555wKGkCMNl1g2vN-6dWjVfMz9-Ae4t7IYE_E8AmBxdkobpluxrlR408oyWUFIQiDjo0eyrmaU620rJ2370KmOn8b1v42TZ1EQbXmPtYS8Zy0xzBLzgGQB9SjM3b7sAHGu_qS3wmx47ZUI32ZOMqL9Gp_LjkkxMDtmWmki5hlsAl7q_D6JCqV3uCrvD9nAcH4fnW-CZfxsqY2RC5KsWZ0YQ9Tp8WBEBLLU9m4GMgDm_nCj-v5_nMVgoWDXy8039ogrHUtLCTX_YP97aW94wt7_23ZOxXWoqzrcEHf0G-9VuHS6PnW.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3Dq0R9YUfhJYKJoUBXJ7opRXzRvGvC7n6R5b3KM_l3wTMUZf_bPv2oDh7mCMpfaRrRuTf9xeO6vliqvDRtFhHqo3mWSSeHZpuYEUwzmlpA_P7fZkL63Er82J-m7A7prN7NVXfDPqlIrv3d1pqvj6Q-pojYjLc6rDY%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 28",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FmqeU2__Zv6IHTFbcWQBoAL8xZGEbt429q3UL4F0mH8lAc9hjpthRx_vOnmQ3lm3g6vc0LHZkOYq7VIuWt6-SwMZ3FXkbTTeoCgSRLxoyNvWGTDomAjv6Fi3UhNM-sw8j4L32tOepb0COru1dicOAzBY1uKdqwjXRMgHImPV-xWw0jG2FtKSBi2foZJxUr3TirvDCOJp5k5FRKrsaJ64yQGTrkNe-EZIRe6Rvzh5AVNSazjAkSs5YuMnL_brxDFzwOVr0ZoJExtJt35e6NcWplwG4JTZQmeNNAByvbWZB17o_uB4-hg6uYjmY8zF3FzKbixwGkw4GJysZeMGjiTiQ.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3Dq0R9YUfhJYKJoUBXJ7opRXzRvGvC7n6R5b3KM_l3wTMUZf_bPv2oDh7mCMpfaRrRuTf9xeO6vliqvDRtFhHqo3mWSSeHZpuYEUwzmlpA_P7fZkL63Er82J-m7A7prN7NVXfDPqlIrv3d1pqvj6Q-pojYjLc6rDY%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 29",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FChQ6rFy1Z7LxGJQFxZVB9cJt0vs-Y5dYuwOVK91zg9rK90s-kBPWJY-lpvoL7rqFCrRa1OZdw3owECzXAznupTrYq4Ch9TQxdqRt6ph3PryOHVeHALT20FcjEUYhHcdcmKTI6pGmBrCxco2uxnamLXGribvGKiXDHL3_BcYkPuiY59rDKCWI1nLmhoYjZxDj67Y2y6yT0KjGPQCzrr2Ot3ebI9wgQ8njQy8aqzJ3GQtKwCbGmdV_Y8bvHhjT60lxhPt7tu8I3Za7R3d8uZ7YFPUkEId3BjlLi1bsdUTQM73I3OriPhmMME65v7WQ_LBjH5E3m6k5ocCa31PikJCS.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3Dq0R9YUfhJYKJoUBXJ7opRXzRvGvC7n6R5b3KM_l3wTMUZf_bPv2oDh7mCMpfaRrRuTf9xeO6vliqvDRtFhHqo3mWSSeHZpuYEUwzmlpA_P7fZkL63Er82J-m7A7prN7NVXfDPqlIrv3d1pqvj6Q-pojYjLc6rDY%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 30",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FlXKl1HW2QoACRLOKHUIgwc4hstvlLyipeZBlIbOkLZxkIMgVc9UTztjnjjWVZlepQ3yACw-QNFC3-9jfaixer0nbO12uwPSB8Rht2QQF5YmA8dFpqSL-8B9XK2oHFBcViv_FAqCtUS1YahzLzGJKHMvvW8W5NgNRE4MSuHDGaBttKfdlVApb19p9FvdTDzWlXMeY5SqVa77HgfW8Hgvyt3nRusFr3LdnBJ_s-zdLBGJspIrtRlVGpq6fe1fOLEwGlpjAT_J_UM0lJWX6-vtRQoVhSAv5QiylOWfzFykKo6AugKsCm7K5ewanYA6x5RJPa2TUvGPLGDUYtmYE5_cg.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3Dq0R9YUfhJYKJoUBXJ7opRXzRvGvC7n6R5b3KM_l3wTMUZf_bPv2oDh7mCMpfaRrRuTf9xeO6vliqvDRtFhHqo3mWSSeHZpuYEUwzmlpA_P7fZkL63Er82J-m7A7prN7NVXfDPqlIrv3d1pqvj6Q-pojYjLc6rDY%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 31",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FhF7FhxGoyhUxcugk-wVJ8fl3vcR7ZUpIVB9cFlhls2_6HbV-dWCCb91F-TJM8FQb-LODidw5F85Jdqz7jyHd2Tu4IsEHfvoDbDMMV7k5ozIjx_HmYUSX89oHI4xGj4U8IER5ygij1OnEU44ykBjLU_b9iE9LJ7kXtRth3BGXNxJUWNfE6Pocq97c_nyh-6lnXJD4ng7VwQ42EwcUSKu6OoAS7hs9acN0b3OfU6EFZLgdzqdi4xTSB5tgiakXUknmq0x4TQAuudAn0ibuvO46KLqCKHrWoBcIrtQBfamR2bYUJnuVAZPsY9Eo3_M_ACHro-sKs_naG_pmyPiWo0HX.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3Dq0R9YUfhJYKJoUBXJ7opRXzRvGvC7n6R5b3KM_l3wTMUZf_bPv2oDh7mCMpfaRrRuTf9xeO6vliqvDRtFhHqo3mWSSeHZpuYEUwzmlpA_P7fZkL63Er82J-m7A7prN7NVXfDPqlIrv3d1pqvj6Q-pojYjLc6rDY%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 32",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-d.workers.dev%252Fr%252FU0Go2KwBLoohhkr-flQjip-Hux_cAj9ZweZsr0QZzzr-M2YCGwlQOx_PtrVg8gNO8YeTxV0-QD24ZfrHXd7NZmDm25uPwAMlUMP-KMIH_ISnajSx_Tp28vxn1Prfw-LsEhoL6JIXYYOYtzyARdfZwZVCCtVF9Vmso0_FTXn8Esya6tHwpS8BREMmPXiAUPUVMYJYkdCjBSaOR-fQgY5ygfb0o8grgoctxZuuBLPqjwM6uSLpkNglnVOGx2MYsfKc-PjVCiINhTGQ5qPWhsSqqLKisP7cY2SFiSJcVo-Xy9A_SzEQZ8tZwZifzEbCMIYDQ63Ft2zOHiEyT8qeQrWb.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3Dq0R9YUfhJYKJoUBXJ7opRXzRvGvC7n6R5b3KM_l3wTMUZf_bPv2oDh7mCMpfaRrRuTf9xeO6vliqvDRtFhHqo3mWSSeHZpuYEUwzmlpA_P7fZkL63Er82J-m7A7prN7NVXfDPqlIrv3d1pqvj6Q-pojYjLc6rDY%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 33",
+      "logo": "",
+      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/27/05/01/13-09999.ts",
+      "format": "ts",
+      "group": "PordaX",
+      "source": "network"
+    },
+    {
+      "name": "Channel 34",
+      "logo": "",
+      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/2026/12/27/05/01/23-09999.ts",
       "format": "ts",
       "group": "PordaX",
       "source": "network"
