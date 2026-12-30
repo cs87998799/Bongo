@@ -1,27 +1,7 @@
 PORDAX LIVE TV DETECTION REPORT
-Checked: 2026-12-29T23:17:43.409085+00:00
-Total stream URLs: 22
+Checked: 2026-12-30T05:41:22.798276+00:00
+Total stream URLs: 0
 
 CHANNELS:
-Channel 1 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798498426.f64403f7ef43i6b32dbe0.fe312b93664490ee1d8213d87b9182f5
-Channel 2 | M3U8 | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
-Channel 3 | M3U8 | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnASGfsdhGFSB/index.m3u8
-Channel 4 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798476841.768806f5ebf5.de7cb4c1751074932ddcddea7cc68419
-Channel 5 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798507489.3f061eef5fc5i6b32f800.e6d82c6938cdaaf957d2ac6c05109183
-Channel 6 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798509291.dd1c95d962c6i6b32f800.d2d0c8944993e777a298d3a07ea496ec
-Channel 7 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798510987.122b7e675138i6b32f800.3fb2c5be5ddc5a579846afa67ef1169c
-Channel 8 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798521134.2c0c3bc5211bi6b333040.7dc7cd8fc665e70930b165968f91620d
-Channel 9 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798541622.ddad6f95baafi6b3384a0.3907fcd727ca428dd49461a782a2ac86
-Channel 10 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798564826.c56305070de6i6b33d900.c78a57561c7d370f8dd3416d23e52aa3
-Channel 11 | M3U8 | Logo: NOT FOUND | http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8
-Channel 12 | M3U8 | Logo: NOT FOUND | http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8
-Channel 13 | M3U8 | Logo: NOT FOUND | https://go.skym3u.dev/live/1c05e8/e67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8?s=ab10b9&id=xpmp.m3u
-Channel 14 | M3U8 | Logo: NOT FOUND | https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
-Channel 15 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnASGfsdhGFSB%2Findex.m3u8
-Channel 16 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnASGfsdhGFSB%2Ftracks-v1a1%2Fmono.ts.m3u8
-Channel 17 | / | Logo: NOT FOUND | https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Fv480.m3u8
-Channel 18 | M3U8 | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnASGfsdhGFSB/tracks-v1a1/mono.ts.m3u8
-Channel 19 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnASGfsdhGFSB/tracks-v1a1/2026/12/29/23/17/09-09999.ts
-Channel 20 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnASGfsdhGFSB/tracks-v1a1/2026/12/29/23/17/19-09999.ts
-Channel 21 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnASGfsdhGFSB/tracks-v1a1/2026/12/29/23/17/29-09999.ts
-Channel 22 | TS | Logo: NOT FOUND | https://tvsen5.aynaott.com/TndtrtnASGfsdhGFSB/tracks-v1a1/2026/12/29/23/17/39-09999.ts
+No direct .m3u, .m3u8, or .ts URLs detected.
+The site may load streams only after user interaction, or may use protected/unsupported playback.
