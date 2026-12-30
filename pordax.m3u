@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-id="channel-1" tvg-name="Channel 1" tvg-logo="" group-title="PordaX",Channel 1
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 #EXTINF:-1 tvg-id="channel-2" tvg-name="Channel 2" tvg-logo="" group-title="PordaX",Channel 2
-https://tvsen5.aynaott.com/TndtrtnASGfsdhGFSB/index.m3u8
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798649682.983ca305e5dai6b352a80.1a3cb6ed7ad1622a8553acf30623155c
 #EXTINF:-1 tvg-id="channel-3" tvg-name="Channel 3" tvg-logo="" group-title="PordaX",Channel 3
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798476841.768806f5ebf5.de7cb4c1751074932ddcddea7cc68419
 #EXTINF:-1 tvg-id="channel-4" tvg-name="Channel 4" tvg-logo="" group-title="PordaX",Channel 4
@@ -30,30 +30,28 @@ https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798608246.c5801e100
 #EXTINF:-1 tvg-id="channel-15" tvg-name="Channel 15" tvg-logo="" group-title="PordaX",Channel 15
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798628024.9e1761d703d4i6b34d620.900da8a911bba46118a0e31e0f183cdb
 #EXTINF:-1 tvg-id="channel-16" tvg-name="Channel 16" tvg-logo="" group-title="PordaX",Channel 16
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8
+https://tvsen5.aynaott.com/TndtrtGfsdhGFSB/index.m3u8
 #EXTINF:-1 tvg-id="channel-17" tvg-name="Channel 17" tvg-logo="" group-title="PordaX",Channel 17
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798671243.cad417f33b4fi6b357ee0.72b470336e9675802bed6e1f744212e4
 #EXTINF:-1 tvg-id="channel-18" tvg-name="Channel 18" tvg-logo="" group-title="PordaX",Channel 18
-https://go.skym3u.dev/live/1c05e8/e67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8?s=ab10b9&id=xpmp.m3u
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8
 #EXTINF:-1 tvg-id="channel-19" tvg-name="Channel 19" tvg-logo="" group-title="PordaX",Channel 19
-https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8
 #EXTINF:-1 tvg-id="channel-20" tvg-name="Channel 20" tvg-logo="" group-title="PordaX",Channel 20
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnASGfsdhGFSB%2Findex.m3u8
+https://go.skym3u.dev/live/1c05e8/e67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8?s=ab10b9&id=xpmp.m3u
 #EXTINF:-1 tvg-id="channel-21" tvg-name="Channel 21" tvg-logo="" group-title="PordaX",Channel 21
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnASGfsdhGFSB%2Ftracks-v1a1%2Fmono.ts.m3u8
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 #EXTINF:-1 tvg-id="channel-22" tvg-name="Channel 22" tvg-logo="" group-title="PordaX",Channel 22
 https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Fv480.m3u8
 #EXTINF:-1 tvg-id="channel-23" tvg-name="Channel 23" tvg-logo="" group-title="PordaX",Channel 23
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FUP7GK7jARRG_KM-Mkpr7sD8svNkfJrfbS4L1SBKl9671PJg6WSee490bZmTG-5JiK_DnUFpWV7MrjgqfsBzJvdD42OHQ80OzfeHRrgbFMVRMFhc0yKFJjOW1L3FhqHUc77ygumK3nRsU6FvL0A4MNuIuYcpVIDsA0awNDehaN67yM5d1CclguA_L1RuxzTyhKg0pLRP0-eFomevo3t6Dh8Q9b7KJAO-AP0UofpslApSoqMoAm6ZbHgQ7VHpq.m3u8
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-b.workers.dev%252Fr%252FJ5b7hD81gGxVqCKlf9md9w75iVAK4Skgl4Sr58kQ8jaraNU9SIT0DGZRJRAWgOL95s_HQOtALb9nj3a1q5kDzXLm8q5_tAIflVpDW_CfimOLQbdj5AFvmCksd9gU9UaS0A-9rJYN46NtsItaBinKBOkxoTLRwQfpGOhGtFE0ok7KlVz98ZZK4VW3Z3dFDEIPjxFMHqKsun4i7oXlOp-EUAquuSCcq14ppsBnJ7vQTi8W790WgZ-rnBNN9XZIY7T2nekINWe1Pok_.ts
 #EXTINF:-1 tvg-id="channel-24" tvg-name="Channel 24" tvg-logo="" group-title="PordaX",Channel 24
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FbEaeei_XV09nzm0_qzXlH8rNsUCZyVCwKHSwO22eu1wblt98acxFrYP-iA_D1g6kUXarA7azMOSDcFHPTAGBm90kWBmwKSbEJjQohBERdlx2nDbyvY2vO5ip7nWfrPTh-gqW9zzSrW7J6EVZk5m3OExKlmtmV7X2E5CScoSvAyxL3Jlz82BwIYTCxxlYB-3VHYzEEQd28xbHk5ssKv1cdKetPYjqsqt1J-ecs_kdCNubcsHm1-PZx-62k981i3sF3Ncdw8TOUf8lSNvk5BFm8g.ts
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-b.workers.dev%252Fr%252Fv_0XAkHKHubamI6C3QP4vifxAYGorn3SM6-LhUCMESrCGgUCdAM_411quyCoMPxmivRkm6nAA9eDzNb9n951LgUwDlwndnQ9KO5xFR4de0hSazDHqA8mGfaWR3gyEEu2OW7F68DLhS6PyYIbMpqRxNOr7Vem7qaqwxBZhBE5QOgCk-n9OdBbbt68mpKPXtrNVxKupH8GSjgtzcx_B2yWvfBe0JNpvkkG3d3O1tcr8AJJihZMuVjeju8QBZ2EYvovfMdbrV_b-jCD.ts
 #EXTINF:-1 tvg-id="channel-25" tvg-name="Channel 25" tvg-logo="" group-title="PordaX",Channel 25
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FwucCwhk01J8Zzzoz0tanJtsI3ttgVljfr62VyWIivcpdTlVTPmIGu2BQ4XIcssMhWqc-EQU0nv_trzbUtOncSaEBW9c0RkDMWlUSM85TSaa56QLitWp6JxRFWK6OB_X9z451zn_b2a5cw7q9BGPWh7uh0jrocQ9jTbcZG1SSWDCHpPnAAnw9xFMwP8sz66ecsU768ZkqpdiPsyZwhun8ZSuXXrNKlb5r0fGjFss8nnyaWpWpjkhJdEKBGQ3eaO5IHywFeCyvZDowjUPnlfH-Og.ts
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-b.workers.dev%252Fr%252FR-oP6Iv3pwNNhArmrYXKxylmsrPnAl046tYPmULFOdhGL4bDGxCPgqVG81gFDUwLZQPapLdkUf6HbjnLsTvQszWfnEm_eJ1WTlglxhuXnjLSzte2r1QvntmgOxoDvzew3SnOoN2oqRLrYDNyo1oNnmjZoxJZWN_Pt9ov9qeb0oixIb2or9cB3ITB1aZY98_JjI2jiBmfWVj9R-i_vF22dw0MpwTSRXDAaVbEKo23v8Mth6_xs2ZzCOy-xh9sCvaM4iy2Ltnx8AEb.ts
 #EXTINF:-1 tvg-id="channel-26" tvg-name="Channel 26" tvg-logo="" group-title="PordaX",Channel 26
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FWN6yPWYOrLHbuuoRgmY6xdSOqK9nE1sfEPfzv0EzNLOatxsVTHvP7CUz3I6fl5JDh96qK3TAMiibpjqiB211LP5zNt0Pj-p9QCwgA0AZoAnO0WCu_x2WTdMT0YiD_PRy023j27yZJx7JhlQUbMSSZNzRZS43KUrxZXjE0mJ5_1Maqjl3_DQAhn2Grnbv5v-FVPMb8-SLWMqvpslp7Us9IO-07QTGdXviJdKqPxol-eaw_m5oDBIwhcZISppkVnYI2oZKjZIU9sWAL7PQ4B9FPA.ts
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-b.workers.dev%252Fr%252FudNZIUu0_CEZm6Iyyn7NNH7Dg8VtEC4nOPf9xXRwuE6O7OfwkiXgZg-9G_nUiAdbq-mAy2QD_D8EnNVAsjT0NDSmycsYkIScu3GntI8a-P2x0j-Nj5gERJWJyp3OxA3EUPs0wrAktoKEpWyWCqu2CC8TOpQoZy7Yh58l3zPaRxYR9Sbz_wLA0MqwUtSZU2YaddEpvklgAEBpgSCcnjncj-lcD6UDDiX6_2n_27ClRrwKWBdhVMjbWbgIipQiCWZnhBp1TTJEQ2q8.ts
 #EXTINF:-1 tvg-id="channel-27" tvg-name="Channel 27" tvg-logo="" group-title="PordaX",Channel 27
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FbfI6jcrpgqfhPRAIRfm317XJTzr00cymyiI22jdw-io6rkRgiq4_l2PoUe9gkW-P00Gdjz3wZmMtc2vbBTrvx__aCO_Mh1PTeSPz4XfS90iE-K6x25KV6IOu7mW0SN29KOHghhWTHKVFp0EWwjO-nJrjsSqpfnr7ZNaL68GmcmRGrhXQw6-VrpXSG811qS3DQTjEvlbkz7wm1fRODSHoAVe0sgcHLkZTOWzLjECnfWDjwERsmiisQLFURxXVuJSZmyMvpukYmIEa9pHNDgNNPA.ts
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-b.workers.dev%252Fr%252FCNKDl2-p7285bwDA8bKM861VLy36XBnpzFpifMcrtsUomQgXS5zfEshAkeXTk4TxhkYt_--1Zv-mvjUXU9fvc-FY-6YgPKVOVM9tBDEVti6bHzPq_DuFtdZ82Oco0rNzmX3p8k3PmnaXwShvnii1Ruq85IETAA9cv25tHpiLNW29rAQL5ZgqPdKcNIDhfyrrdkELWbsqLFNnBkdy-PAAguk2L7-qWxHIAm8Rimfj-6jzWMD1AKww68kFJj6eWuZgTrLDJqZRzeXI.ts
 #EXTINF:-1 tvg-id="channel-28" tvg-name="Channel 28" tvg-logo="" group-title="PordaX",Channel 28
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252Fa3qX0HWud-FFZYwhFxbFC_1dsBWcia_Ngzql9w3ktPB_zPFN5msBl9WTJaKQXXQNPh5gBlyS8y3GXKQaqDFhjw0UGWDAdsuTJVbiLAxQRoOam6RcRgg9QPXg3SnnxWw7Jra1iJQt98wL984IvIZ_OnYXVEjqysto0xJz4ZBJpRHaQ84yW1gGinZDIGK5TRtyteo43vO5lFdhF6rZLkJ11PQCP9EgYRbQIvoNu5p-cvTSGzshMZ-rZ8MF_JyyzNPDpnJkJnByd7Y8VRiBLDKTBw.ts
-#EXTINF:-1 tvg-id="channel-29" tvg-name="Channel 29" tvg-logo="" group-title="PordaX",Channel 29
-https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-c.workers.dev%252Fr%252FreIbN39UQNUaQpdyQ_mLocUGDFQ6ciurhl129O9suKAtjdvyHY-LO3Nyn20mPo-mfpUPNc8hgcGl5kZQjYyij5lSVEJg7SXZuKxQJrV6ojxyEWoZFKiREuj2d3HxQloWpQhIUy_IVI--Cxap1-owVZM5KXrQiSHUc2ytAvnzQldO0dNd4G5zcth3iKYMr38yB2QRU4ltV8CZuy8yKx16rzP8zgi2Coo4R0twxJ4FNcGX2xXZNuny-tVtmQTVYsyIeqgOMSDkDBzL4f2tJYKKAQ.ts
+https://pordax-media.lelinmahmud102.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-b.workers.dev%252Fr%252F26o67Kj91vWHh5CuqOVLi41x_eu9rnAPR9Ff201VOzYf0ocJGnpremStW-kqgQDrRyjH-UNQFPCfQoAlPLbsn8oG8ty-ewmg9G-1FG1VFOWYubi0Qi0QVc9hdF95NSFtWNaMpOJMBQjh4gDkcWCxDBE-YQLURVuBMUAuFBxnciX3USoNzieAJ9gUMmXybrjrVeikSAprAqujfjVKZ8bRH5IZL5XCRooSAqHl0FpcDuNAZFc1H3eiBiT2wFtUFJOtfhX8kp8Akmsx.ts
