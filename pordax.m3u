@@ -1,12 +1,12 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="channel-1" tvg-name="Channel 1" tvg-logo="" group-title="PordaX",Channel 1
-https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798498426.f64403f7ef43i6b32dbe0.fe312b93664490ee1d8213d87b9182f5
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798476841.768806f5ebf5.de7cb4c1751074932ddcddea7cc68419
 #EXTINF:-1 tvg-id="channel-2" tvg-name="Channel 2" tvg-logo="" group-title="PordaX",Channel 2
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 #EXTINF:-1 tvg-id="channel-3" tvg-name="Channel 3" tvg-logo="" group-title="PordaX",Channel 3
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798649682.983ca305e5dai6b352a80.1a3cb6ed7ad1622a8553acf30623155c
 #EXTINF:-1 tvg-id="channel-4" tvg-name="Channel 4" tvg-logo="" group-title="PordaX",Channel 4
-https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798476841.768806f5ebf5.de7cb4c1751074932ddcddea7cc68419
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798498426.f64403f7ef43i6b32dbe0.fe312b93664490ee1d8213d87b9182f5
 #EXTINF:-1 tvg-id="channel-5" tvg-name="Channel 5" tvg-logo="" group-title="PordaX",Channel 5
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798507489.3f061eef5fc5i6b32f800.e6d82c6938cdaaf957d2ac6c05109183
 #EXTINF:-1 tvg-id="channel-6" tvg-name="Channel 6" tvg-logo="" group-title="PordaX",Channel 6
@@ -46,28 +46,34 @@ https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
 #EXTINF:-1 tvg-id="channel-23" tvg-name="Channel 23" tvg-logo="" group-title="PordaX",Channel 23
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798757619.4c15ff593985i6b36d060.0fd90d8d0aea405e1c56423979d33110
 #EXTINF:-1 tvg-id="channel-24" tvg-name="Channel 24" tvg-logo="" group-title="PordaX",Channel 24
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798767733.c1f7daf10cfei6b36ec80.8292e0d7f8912227c060cbef8e652cfe
 #EXTINF:-1 tvg-id="channel-25" tvg-name="Channel 25" tvg-logo="" group-title="PordaX",Channel 25
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798772250.a15664a07f7fi6b3708a0.34844f093ab5bda7e89cf663898bddbf
 #EXTINF:-1 tvg-id="channel-26" tvg-name="Channel 26" tvg-logo="" group-title="PordaX",Channel 26
-https://go.skym3u.dev/live/1c05e8/e67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8?s=ab10b9&id=xpmp.m3u
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8
 #EXTINF:-1 tvg-id="channel-27" tvg-name="Channel 27" tvg-logo="" group-title="PordaX",Channel 27
-https://go.skym3u.dev/live/389f/6fefde6dd8349cad91e764b9042acfb155111609c8a4fe16d4140a0e1e9a9e737c15017227803e220147ec7db900cfbc9bc1e04bc5bffdd7587dc0e8557ecad08d2fdf9ebafae13e7da374b5a45d60823ac8395ea0a1cd1e.m3u8?s=cc82&id=g4po5k
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8
 #EXTINF:-1 tvg-id="channel-28" tvg-name="Channel 28" tvg-logo="" group-title="PordaX",Channel 28
-https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
+https://go.skym3u.dev/live/1c05e8/e67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8?s=ab10b9&id=xpmp.m3u
 #EXTINF:-1 tvg-id="channel-29" tvg-name="Channel 29" tvg-logo="" group-title="PordaX",Channel 29
-https://swapnofilx.duckdns.org/api/live/tsports/adseq_449689783.ts
+https://go.skym3u.dev/live/389f/6fefde6dd8349cad91e764b9042acfb155111609c8a4fe16d4140a0e1e9a9e737c15017227803e220147ec7db900cfbc9bc1e04bc5bffdd7587dc0e8557ecad08d2fdf9ebafae13e7da374b5a45d60823ac8395ea0a1cd1e.m3u8?s=cc82&id=g4po5k
 #EXTINF:-1 tvg-id="channel-30" tvg-name="Channel 30" tvg-logo="" group-title="PordaX",Channel 30
-https://swapnofilx.duckdns.org/api/live/tsports/adseq_449689784.ts
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 #EXTINF:-1 tvg-id="channel-31" tvg-name="Channel 31" tvg-logo="" group-title="PordaX",Channel 31
-https://swapnofilx.duckdns.org/api/live/tsports/adseq_449689785.ts
+https://swapnofilx.duckdns.org/api/live/tsports/adseq_449695811.ts
 #EXTINF:-1 tvg-id="channel-32" tvg-name="Channel 32" tvg-logo="" group-title="PordaX",Channel 32
-https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Fv480.m3u8
+https://swapnofilx.duckdns.org/api/live/tsports/adseq_449695812.ts
 #EXTINF:-1 tvg-id="channel-33" tvg-name="Channel 33" tvg-logo="" group-title="PordaX",Channel 33
-https://swapnofilx.duckdns.org/api/live/tsports/adseq_449689786.ts
+https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Fhd.m3u8
 #EXTINF:-1 tvg-id="channel-34" tvg-name="Channel 34" tvg-logo="" group-title="PordaX",Channel 34
-https://swapnofilx.duckdns.org/api/live/tsports/adseq_449689787.ts
+https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8
 #EXTINF:-1 tvg-id="channel-35" tvg-name="Channel 35" tvg-logo="" group-title="PordaX",Channel 35
-https://swapnofilx.duckdns.org/api/live/tsports/adseq_449689788.ts
+https://swapnofilx.duckdns.org/api/live/tsports/adseq_449695813.ts
 #EXTINF:-1 tvg-id="channel-36" tvg-name="Channel 36" tvg-logo="" group-title="PordaX",Channel 36
-https://swapnofilx.duckdns.org/api/live/tsports/adseq_449689789.ts
+https://swapnofilx.duckdns.org/api/live/tsports/adseq_449695814.ts
+#EXTINF:-1 tvg-id="channel-37" tvg-name="Channel 37" tvg-logo="" group-title="PordaX",Channel 37
+https://swapnofilx.duckdns.org/api/live/tsports/adseq_449695815.ts
+#EXTINF:-1 tvg-id="channel-38" tvg-name="Channel 38" tvg-logo="" group-title="PordaX",Channel 38
+https://swapnofilx.duckdns.org/api/live/tsports/adseq_449695816.ts
+#EXTINF:-1 tvg-id="channel-39" tvg-name="Channel 39" tvg-logo="" group-title="PordaX",Channel 39
+https://swapnofilx.duckdns.org/api/live/tsports/adseq_449695817.ts
