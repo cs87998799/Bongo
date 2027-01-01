@@ -1,239 +1,239 @@
 {
   "website": "https://pordax.pages.dev/livetv",
-  "checked_at": "2027-01-01T06:01:11.980602+00:00",
-  "total_streams": 39,
+  "checked_at": "2027-01-01T19:38:31.887962+00:00",
+  "total_streams": 40,
   "streams": [
     {
       "name": "Channel 1",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798476841.768806f5ebf5.de7cb4c1751074932ddcddea7cc68419",
+      "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 2",
       "logo": "",
-      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+      "url": "https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 3",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798649682.983ca305e5dai6b352a80.1a3cb6ed7ad1622a8553acf30623155c",
+      "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "network"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 4",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798498426.f64403f7ef43i6b32dbe0.fe312b93664490ee1d8213d87b9182f5",
+      "url": "https://go.skym3u.dev/live/1c05e8/e67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8?s=ab10b9&id=xpmp.m3u",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 5",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798507489.3f061eef5fc5i6b32f800.e6d82c6938cdaaf957d2ac6c05109183",
+      "url": "https://go.skym3u.dev/live/389f/6fefde6dd8349cad91e764b9042acfb155111609c8a4fe16d4140a0e1e9a9e737c15017227803e220147ec7db900cfbc9bc1e04bc5bffdd7587dc0e8557ecad08d2fdf9ebafae13e7da374b5a45d60823ac8395ea0a1cd1e.m3u8?s=cc82&id=g4po5k",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 6",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798509291.dd1c95d962c6i6b32f800.d2d0c8944993e777a298d3a07ea496ec",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798823971.b814e09e7384i6b37cd80.1bcfc151601679e8d260ee87d35c3806",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 7",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798510987.122b7e675138i6b32f800.3fb2c5be5ddc5a579846afa67ef1169c",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798649682.983ca305e5dai6b352a80.1a3cb6ed7ad1622a8553acf30623155c",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 8",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798521134.2c0c3bc5211bi6b333040.7dc7cd8fc665e70930b165968f91620d",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798476841.768806f5ebf5.de7cb4c1751074932ddcddea7cc68419",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 9",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798541622.ddad6f95baafi6b3384a0.3907fcd727ca428dd49461a782a2ac86",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798498426.f64403f7ef43i6b32dbe0.fe312b93664490ee1d8213d87b9182f5",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 10",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798564826.c56305070de6i6b33d900.c78a57561c7d370f8dd3416d23e52aa3",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798507489.3f061eef5fc5i6b32f800.e6d82c6938cdaaf957d2ac6c05109183",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 11",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798586531.cdc063bced16i6b342d60.e5ef08f4962b30ca645559b6050a3ed8",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798509291.dd1c95d962c6i6b32f800.d2d0c8944993e777a298d3a07ea496ec",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 12",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798593858.bece8010fcd4i6b344980.a00c0a90b6923e4f9371896fe0c6a65f",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798510987.122b7e675138i6b32f800.3fb2c5be5ddc5a579846afa67ef1169c",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 13",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798595803.b908ac7fc595i6b344980.0e64c991c83943f8b02c6649fa968c53",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798521134.2c0c3bc5211bi6b333040.7dc7cd8fc665e70930b165968f91620d",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 14",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798608246.c5801e10056fi6b3481c0.76e2d2c8c6f44149959be8bda6a7431a",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798541622.ddad6f95baafi6b3384a0.3907fcd727ca428dd49461a782a2ac86",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 15",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798628024.9e1761d703d4i6b34d620.900da8a911bba46118a0e31e0f183cdb",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798564826.c56305070de6i6b33d900.c78a57561c7d370f8dd3416d23e52aa3",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 16",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798714423.86a61a06df9fi6b3627a0.31ccbb19ae09abe33262ec4b5198f0db",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798586531.cdc063bced16i6b342d60.e5ef08f4962b30ca645559b6050a3ed8",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 17",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798671243.cad417f33b4fi6b357ee0.72b470336e9675802bed6e1f744212e4",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798593858.bece8010fcd4i6b344980.a00c0a90b6923e4f9371896fe0c6a65f",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 18",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798681285.a46cc98d4e64i6b359b00.cca29a1081c4768f53b4587bb2d3751d",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798595803.b908ac7fc595i6b344980.0e64c991c83943f8b02c6649fa968c53",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 19",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798683697.14242b6a9e6di6b359b00.1221fb086bdc083dcd2c701029d927ff",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798608246.c5801e10056fi6b3481c0.76e2d2c8c6f44149959be8bda6a7431a",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 20",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798692825.2968c5c13d95i6b35d340.5eecbe1ada91618f81d7aa74ea176d81",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798628024.9e1761d703d4i6b34d620.900da8a911bba46118a0e31e0f183cdb",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 21",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798737880.f6675b541e7ai6b367c00.d02234912a81cee431c60d6e41fd43fa",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798714423.86a61a06df9fi6b3627a0.31ccbb19ae09abe33262ec4b5198f0db",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 22",
       "logo": "",
-      "url": "https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798671243.cad417f33b4fi6b357ee0.72b470336e9675802bed6e1f744212e4",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 23",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798757619.4c15ff593985i6b36d060.0fd90d8d0aea405e1c56423979d33110",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798681285.a46cc98d4e64i6b359b00.cca29a1081c4768f53b4587bb2d3751d",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 24",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798767733.c1f7daf10cfei6b36ec80.8292e0d7f8912227c060cbef8e652cfe",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798683697.14242b6a9e6di6b359b00.1221fb086bdc083dcd2c701029d927ff",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 25",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798772250.a15664a07f7fi6b3708a0.34844f093ab5bda7e89cf663898bddbf",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798692825.2968c5c13d95i6b35d340.5eecbe1ada91618f81d7aa74ea176d81",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 26",
       "logo": "",
-      "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798737880.f6675b541e7ai6b367c00.d02234912a81cee431c60d6e41fd43fa",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 27",
       "logo": "",
-      "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798757619.4c15ff593985i6b36d060.0fd90d8d0aea405e1c56423979d33110",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 28",
       "logo": "",
-      "url": "https://go.skym3u.dev/live/1c05e8/e67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8?s=ab10b9&id=xpmp.m3u",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798767733.c1f7daf10cfei6b36ec80.8292e0d7f8912227c060cbef8e652cfe",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 29",
       "logo": "",
-      "url": "https://go.skym3u.dev/live/389f/6fefde6dd8349cad91e764b9042acfb155111609c8a4fe16d4140a0e1e9a9e737c15017227803e220147ec7db900cfbc9bc1e04bc5bffdd7587dc0e8557ecad08d2fdf9ebafae13e7da374b5a45d60823ac8395ea0a1cd1e.m3u8?s=cc82&id=g4po5k",
+      "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8?t=1798772250.a15664a07f7fi6b3708a0.34844f093ab5bda7e89cf663898bddbf",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 30",
@@ -241,77 +241,85 @@
       "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
       "format": "m3u8",
       "group": "PordaX",
-      "source": "https://pordax2.pages.dev/api/livetv/play?c=176&i=6"
+      "source": "https://pordax3.pages.dev/api/livetv/play?c=176&i=6"
     },
     {
       "name": "Channel 31",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/adseq_449695811.ts",
-      "format": "ts",
+      "url": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fgo.skym3u.dev%2Flive%2F1c05e8%2Fe67c83f401b00922f972cc236b5bebee1e818c1db26198009abcdd53f993fc8edaf4612f28ecb7e10108277547d67b529b807a0e8571f7a08dcb25c1695ced4473a60f7a7e82a7e3577e231db13b8dcb6a18ac7a419e52cdc4dcb0ca3c.m3u8%3Fs%3Dab10b9%26id%3Dxpmp.m3u",
+      "format": "/",
       "group": "PordaX",
       "source": "network"
     },
     {
       "name": "Channel 32",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/adseq_449695812.ts",
-      "format": "ts",
+      "url": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtGfsRGB546hf%2Findex.m3u8",
+      "format": "/",
       "group": "PordaX",
       "source": "network"
     },
     {
       "name": "Channel 33",
       "logo": "",
-      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Fhd.m3u8",
+      "url": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtGfsRGB546hf%2Ftracks-v1a1%2Fmono.ts.m3u8",
       "format": "/",
       "group": "PordaX",
-      "source": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Fswapnofilx.duckdns.org%2Fapi%2Flive%2Ftsports%2Flive.m3u8%3Ft%3D1798498426.f64403f7ef43i6b32dbe0.fe312b93664490ee1d8213d87b9182f5"
+      "source": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtGfsRGB546hf%2Findex.m3u8"
     },
     {
       "name": "Channel 34",
       "logo": "",
-      "url": "https://pordax-media.lelinmahmud1.workers.dev/?url=https%3A%2F%2Ftvsen5.aynaott.com%2FTndtrtnuAfsdg%2Findex.m3u8",
+      "url": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-b.workers.dev%252Fr%252FqgQ5UA0Q37GTvvr40_BXnEkisy_jtj6komyaRLTFwBjh1jMgsASLW-X1CyTqG6vL3jY82z1gtPnVZz0SEgkxJdI3ybQDEiDsGDd-Hoh_KCjMfsVuj8hgZnnrnopY0-FzpHHAFuY9kwSXpPrUDwqa2TrA-oT3DDVYwHS8TX-y3ZmWchzqqVEUaeg8TFbV6_bg6YyOHyduLZgQ1ynPA4sP6qR664fSflPOfRAUJyEpSyYbpldkrTpMtMP0MpnfAH9J8Osv8ucmm5Ud.ts",
       "format": "/",
       "group": "PordaX",
-      "source": "network"
+      "source": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3D5FrtojKZh4fsBCrO6pA-sNCXq_d0sOT5W66gM9ke50WTVNYYAwQRQ3fp4M1fOJtjElzLuRyVWViHCiawPVF12-8RBHx3vJfbOR_rZTl4sCFFcbPmp-1BuToQSGc4BetU0JqkhHBfhILnkRjnvH3eKPtOcgjx6RrlAsCnwtk%26ch%3DT%2520SPORTS"
     },
     {
       "name": "Channel 35",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/adseq_449695813.ts",
-      "format": "ts",
+      "url": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-b.workers.dev%252Fr%252FgXw-z-TwlcjiOtQH0IhFpJcTTfaYIG2UyFF9pAUiHGoZjZsiIkGE90CNwiksxEgHS3AEFdPAVBgSM8jhoXyCSUSVp9dkqUDbmeKaRZdaVjTLqJX54orUDxKPyKhdCirnJ1Ow7Waqcvt51C_KN-Kp2dmF4LFzuGHtcK7cgnEiBDPkerquqsphGqw4q-h4EH7sejexDVWPg-yhurvWVc5oksjZbh_aNt94INf9zi7pu0zzZOj4m0kp_NwacElu6g5JGc8yqGK9u2rv.ts",
+      "format": "/",
       "group": "PordaX",
-      "source": "network"
+      "source": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3D5FrtojKZh4fsBCrO6pA-sNCXq_d0sOT5W66gM9ke50WTVNYYAwQRQ3fp4M1fOJtjElzLuRyVWViHCiawPVF12-8RBHx3vJfbOR_rZTl4sCFFcbPmp-1BuToQSGc4BetU0JqkhHBfhILnkRjnvH3eKPtOcgjx6RrlAsCnwtk%26ch%3DT%2520SPORTS"
     },
     {
       "name": "Channel 36",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/adseq_449695814.ts",
-      "format": "ts",
+      "url": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-b.workers.dev%252Fr%252FQh-i27KTQ0PUxKtmcRiItU2qm7MNJGugF_lc0k-Y9YMx2sgqLzLamjhcltsxC5E0nYmm2pOzrzINsGPTGIO7ClzMOOYi6qs_3K0jT5CxwHyaEglp93wCi7ROo8pZJWXhXsN0_9X06jylm936ivEPsfOjCBwq3fga68Jkj14-0Tzotht9QQ0lr_GNvhOG4L4vWmuXDZmq2XUS5Cko-zzjx3aRyeGaSOmqcQcfJ5EdJPq0r74RqcjiK41AOnJ7xb054HzJQ33NQ2__.ts",
+      "format": "/",
       "group": "PordaX",
-      "source": "network"
+      "source": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3D5FrtojKZh4fsBCrO6pA-sNCXq_d0sOT5W66gM9ke50WTVNYYAwQRQ3fp4M1fOJtjElzLuRyVWViHCiawPVF12-8RBHx3vJfbOR_rZTl4sCFFcbPmp-1BuToQSGc4BetU0JqkhHBfhILnkRjnvH3eKPtOcgjx6RrlAsCnwtk%26ch%3DT%2520SPORTS"
     },
     {
       "name": "Channel 37",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/adseq_449695815.ts",
-      "format": "ts",
+      "url": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-b.workers.dev%252Fr%252FK-Ga0ZIN2G6_6x_nNZBL1A6bICNvHsasLRbcVA9LLh6BKBatjg0opvpA1MNs-kFjLx2x9h3lWsGiJQckipkEPydxBAfbHYfWVmgl-_TcLViKvwUyKHhGenTfggOKf4Ox1GDwb4-F3dyBWgV_WZpxiVOtPz_MI-vQ65RSWzq6H4DlmMBuw5Cc-idjVGUdvuFSgQ8L2xZZi8JcEW9gFcnu_JS37eam_41LAj79lJMkmRK9pNQxHliR2HRXE1wia8xBah2BwB8Q9Lh_.ts",
+      "format": "/",
       "group": "PordaX",
-      "source": "network"
+      "source": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3D5FrtojKZh4fsBCrO6pA-sNCXq_d0sOT5W66gM9ke50WTVNYYAwQRQ3fp4M1fOJtjElzLuRyVWViHCiawPVF12-8RBHx3vJfbOR_rZTl4sCFFcbPmp-1BuToQSGc4BetU0JqkhHBfhILnkRjnvH3eKPtOcgjx6RrlAsCnwtk%26ch%3DT%2520SPORTS"
     },
     {
       "name": "Channel 38",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/adseq_449695816.ts",
-      "format": "ts",
+      "url": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-b.workers.dev%252Fr%252FqY_r3bN_KzEbRBFg7nIJRtDaVZq8YQiZBZ7S-Q8AjNwtJUxjbjLqMIJqtVnkJbaCovwwvOm7SsCCqkk9W7AY8Sb11oJKxf8GM9uC3eIWDsNbshaD3Jx3RZN7l2i3nmpBQhnnDmqS4X4PbNOu1ku3WppUb0x-jfdl9Ga9HD6H-jkT9lTJ0bsugrdNW-5SEMBLlmMOsnMUUYDKOQlfQF22ZOpmn3wstuldYeVH6VFEVTtyCPutq281sofOoUOWyMWjTKyYJmtJkcAz.ts",
+      "format": "/",
       "group": "PordaX",
-      "source": "network"
+      "source": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3D5FrtojKZh4fsBCrO6pA-sNCXq_d0sOT5W66gM9ke50WTVNYYAwQRQ3fp4M1fOJtjElzLuRyVWViHCiawPVF12-8RBHx3vJfbOR_rZTl4sCFFcbPmp-1BuToQSGc4BetU0JqkhHBfhILnkRjnvH3eKPtOcgjx6RrlAsCnwtk%26ch%3DT%2520SPORTS"
     },
     {
       "name": "Channel 39",
       "logo": "",
-      "url": "https://swapnofilx.duckdns.org/api/live/tsports/adseq_449695817.ts",
-      "format": "ts",
+      "url": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-b.workers.dev%252Fr%252F8-Bi7BBseBFH2yUo3lZZMiMOg2_XzQR33rAxMJwIN6yxAjOXhpZRynKWwqvdBiQIX-uWB_-cfbv1YBbfYsIq6LiDDKEU5NJI2pqleqI92Gsf1Rljm6S_ArwnFxTWr6oHLD2NdX6PMW7jL6GWRcSEmp8csDSmVdKty0VtPLJBMh8F2s-CKagfwdO_F4mRihC5KnlQlnb2SbG6LwifSR591k5wGyfmbPduoqKJth7B43e4ps8wVB0ze0JUmnOd25_EbUnlJkXbb5_r.ts",
+      "format": "/",
+      "group": "PordaX",
+      "source": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fc%3D5FrtojKZh4fsBCrO6pA-sNCXq_d0sOT5W66gM9ke50WTVNYYAwQRQ3fp4M1fOJtjElzLuRyVWViHCiawPVF12-8RBHx3vJfbOR_rZTl4sCFFcbPmp-1BuToQSGc4BetU0JqkhHBfhILnkRjnvH3eKPtOcgjx6RrlAsCnwtk%26ch%3DT%2520SPORTS"
+    },
+    {
+      "name": "Channel 40",
+      "logo": "",
+      "url": "https://pordax-media.lelinmahmud844.workers.dev/?url=https%3A%2F%2Fxo.livexoapp.workers.dev%2Fapi%2Fpublic%2Fstream%3Fu%3Dhttps%253A%252F%252Flimon-iptv-link.limon-b.workers.dev%252Fr%252FnHC3Rckzj5n-3qj9dtGlXwGjJtHBhyiZxz6HKeps0RkEUHotmbjeCDddko3UGjaGRoi-eivq7xaQIr4HNL9CpUdrWAY2K-wc8eqhhsDvryU4eJRA3hX_DA218R2TunT-GPKtXMNpV4E7lfpJBdFblh-ElRX5EyDF8oGJx7flV1aIPpR8NXGpi9y6D6wKh9Xav3LBQRX2HtvpamgT1BH3UzajkrzZIQHAVWOGXXYWUQilKkT9nA7SMr2mvZHgXbQWncubLJ3g5zXe.ts",
+      "format": "/",
       "group": "PordaX",
       "source": "network"
     }
