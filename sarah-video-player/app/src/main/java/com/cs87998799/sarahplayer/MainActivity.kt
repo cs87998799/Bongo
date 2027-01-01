@@ -46,18 +46,30 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.core.content.ContextCompat
+import androidx.media3.common.C
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MimeTypes
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.ui.PlayerView
+import androidx.media3.ui.AspectRatioFrameLayout
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.util.Locale
 
-private val Ink = Color(0xFF00866B)
-private val Panel = Color(0xFF079B7B)
-private val Accent = Color(0xFFFFC928)
-private val Muted = Color(0xFFB9E2D7)
+private data class SarahPalette(val name: String, val background: Color, val panel: Color, val accent: Color, val muted: Color)
+private val palettes = listOf(
+    SarahPalette("Emerald", Color(0xFF00866B), Color(0xFF079B7B), Color(0xFFFFC928), Color(0xFFB9E2D7)),
+    SarahPalette("Ocean", Color(0xFF075985), Color(0xFF0E7490), Color(0xFF67E8F9), Color(0xFFBAE6FD)),
+    SarahPalette("Purple", Color(0xFF4C1D95), Color(0xFF6D28D9), Color(0xFFF0ABFC), Color(0xFFE9D5FF)),
+    SarahPalette("Rose", Color(0xFF9F1239), Color(0xFFBE123C), Color(0xFFFDA4AF), Color(0xFFFFE4E6)),
+    SarahPalette("Dark", Color(0xFF17191F), Color(0xFF282B33), Color(0xFF8BCEFF), Color(0xFFB8BBC5)),
+    SarahPalette("Amber", Color(0xFF78350F), Color(0xFF92400E), Color(0xFFFDE68A), Color(0xFFFDE8C8))
+)
+private val currentPalette = mutableStateOf(palettes[0])
+private val Ink get() = currentPalette.value.background
+private val Panel get() = currentPalette.value.panel
+private val Accent get() = currentPalette.value.accent
+private val Muted get() = currentPalette.value.muted
 
 data class LocalVideo(val uri: Uri, val name: String, val folder: String, val duration: Long, val size: Long, val date: Long)
 
@@ -66,6 +78,8 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         window.statusBarColor = android.graphics.Color.rgb(0,116,91)
         window.navigationBarColor = android.graphics.Color.rgb(0,116,91)
+        val savedTheme = getSharedPreferences("sarah_player", MODE_PRIVATE).getInt("theme", 0)
+        currentPalette.value = palettes.getOrElse(savedTheme) { palettes[0] }
         setContent { SarahApp() }
     }
 }
@@ -278,19 +292,41 @@ fun VideoListRow(video: LocalVideo, onClick: () -> Unit) {
 
 @Composable
 fun SettingsScreen(onBack: () -> Unit) {
+    val context = LocalContext.current
     Column(Modifier.fillMaxSize().background(Ink).padding(20.dp)) {
         Text("‹  Back", color = Accent, modifier = Modifier.clickable { onBack() }.padding(vertical = 12.dp))
         Text("Settings", color = Color.White, fontSize = 26.sp, fontWeight = FontWeight.Bold)
-        Spacer(Modifier.height(18.dp))
-        Text("Player", color = Accent, fontWeight = FontWeight.Bold)
-        Text("Video orientation: automatic (portrait / landscape)", color = Color.White, modifier = Modifier.padding(vertical = 12.dp))
-        Text("Playback skip controls: 3 minutes and 10 minutes", color = Color.White, modifier = Modifier.padding(vertical = 8.dp))
+        Spacer(Modifier.height(20.dp))
+        Text("Appearance", color = Accent, fontWeight = FontWeight.Bold, fontSize = 17.sp)
+        Text("Choose your app theme", color = Muted, fontSize = 13.sp, modifier = Modifier.padding(top = 5.dp, bottom = 12.dp))
+        Column(verticalArrangement = Arrangement.spacedBy(9.dp)) {
+            palettes.chunked(3).forEach { line ->
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(9.dp)) {
+                    line.forEach { palette ->
+                        val selected = currentPalette.value.name == palette.name
+                        Column(Modifier.weight(1f).background(palette.background, RoundedCornerShape(12.dp))
+                            .border(if (selected) 2.dp else 1.dp, if (selected) palette.accent else Color.White.copy(alpha = .25f), RoundedCornerShape(12.dp))
+                            .clickable {
+                                currentPalette.value = palette
+                                context.getSharedPreferences("sarah_player", Context.MODE_PRIVATE).edit().putInt("theme", palettes.indexOf(palette)).apply()
+                            }.padding(10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                            Box(Modifier.fillMaxWidth().height(25.dp).background(palette.panel, RoundedCornerShape(6.dp)))
+                            Text(palette.name, color = Color.White, fontSize = 12.sp, modifier = Modifier.padding(top = 6.dp))
+                            if (selected) Text("✓ Selected", color = palette.accent, fontSize = 10.sp)
+                        }
+                    }
+                }
+            }
+        }
+        Spacer(Modifier.height(22.dp))
+        Text("Player", color = Accent, fontWeight = FontWeight.Bold, fontSize = 17.sp)
+        Text("Resolution: 1080p / 2K / 4K (device and codec dependent)", color = Color.White, modifier = Modifier.padding(vertical = 10.dp))
+        Text("Automatic portrait / landscape orientation", color = Color.White, modifier = Modifier.padding(vertical = 7.dp))
         Divider(color = Panel, modifier = Modifier.padding(vertical = 14.dp))
-        Text("Subtitles & privacy", color = Accent, fontWeight = FontWeight.Bold)
-        Text("Local subtitle loading and encrypted Private Video are being prepared for a follow-up build. Online subtitle search and AI translation need a configured service.", color = Muted, modifier = Modifier.padding(top = 10.dp))
+        Text("Subtitles", color = Accent, fontWeight = FontWeight.Bold, fontSize = 17.sp)
+        Text("Load an external subtitle while playing a video. AI translation needs an AI service connection.", color = Muted, modifier = Modifier.padding(top = 8.dp))
     }
 }
-
 @Composable
 fun VideoTile(video: LocalVideo, onClick: () -> Unit) {
     val context = LocalContext.current
@@ -328,37 +364,131 @@ fun VideoScreen(video: LocalVideo, playlist: List<LocalVideo>, index: Int, onBac
     val player = remember(video.uri) {
         ExoPlayer.Builder(context).build().apply { setMediaItem(MediaItem.fromUri(video.uri)); prepare(); playWhenReady = true }
     }
+    var position by remember(video.uri) { mutableLongStateOf(0L) }
+    var duration by remember(video.uri) { mutableLongStateOf(0L) }
+    var isPlaying by remember(video.uri) { mutableStateOf(true) }
+    var speedMenu by remember { mutableStateOf(false) }
+    var aspectMenu by remember { mutableStateOf(false) }
+    var subtitleMenu by remember { mutableStateOf(false) }
+    var aiDialog by remember { mutableStateOf(false) }
+    var speed by remember { mutableFloatStateOf(1f) }
+    var aspect by remember { mutableStateOf("Fit") }
+    val subtitlePicker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri != null) {
+            try { context.contentResolver.takePersistableUriPermission(uri, android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION) } catch (_: Exception) { }
+            val fileName = uri.lastPathSegment?.lowercase(Locale.ROOT) ?: ""
+            val mime = when {
+                fileName.endsWith(".vtt") -> "text/vtt"
+                fileName.endsWith(".ass") || fileName.endsWith(".ssa") -> "text/x-ssa"
+                else -> "application/x-subrip"
+            }
+            val subtitle = MediaItem.SubtitleConfiguration.Builder(uri).setMimeType(mime).setLanguage("und").setSelectionFlags(C.SELECTION_FLAG_DEFAULT).build()
+            player.setMediaItem(MediaItem.Builder().setUri(video.uri).setSubtitleConfigurations(listOf(subtitle)).build())
+            player.prepare(); player.playWhenReady = true
+        }
+    }
     DisposableEffect(player) { onDispose { player.release(); activity?.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED } }
     LaunchedEffect(video.uri) {
-        val rotation = withContext(Dispatchers.IO) {
-            val retriever = MediaMetadataRetriever()
+        val landscape = withContext(Dispatchers.IO) {
+            val r = MediaMetadataRetriever()
             try {
-                retriever.setDataSource(context, video.uri)
-                val w = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_WIDTH)?.toIntOrNull() ?: 0
-                val h = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_HEIGHT)?.toIntOrNull() ?: 0
-                val r = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_ROTATION)?.toIntOrNull() ?: 0
-                if ((r == 90 || r == 270)) h > w else w > h
-            } catch (_: Exception) { false } finally { retriever.release() }
+                r.setDataSource(context, video.uri)
+                val w = r.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_WIDTH)?.toIntOrNull() ?: 0
+                val h = r.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_HEIGHT)?.toIntOrNull() ?: 0
+                val rotation = r.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_ROTATION)?.toIntOrNull() ?: 0
+                if (rotation == 90 || rotation == 270) h > w else w > h
+            } catch (_: Exception) { false } finally { r.release() }
         }
-        activity?.requestedOrientation = if (rotation) ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE else ActivityInfo.SCREEN_ORIENTATION_SENSOR_PORTRAIT
+        activity?.requestedOrientation = if (landscape) ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE else ActivityInfo.SCREEN_ORIENTATION_SENSOR_PORTRAIT
+    }
+    LaunchedEffect(player) {
+        while (true) {
+            position = player.currentPosition.coerceAtLeast(0L)
+            duration = player.duration.coerceAtLeast(0L)
+            isPlaying = player.isPlaying
+            kotlinx.coroutines.delay(400)
+        }
     }
     Column(Modifier.fillMaxSize().background(Color.Black)) {
-        Row(Modifier.fillMaxWidth().background(Ink).padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text("‹", color = Color.White, fontSize = 32.sp, modifier = Modifier.clickable { onBack() }.padding(horizontal = 8.dp))
-            Text(video.name, color = Color.White, maxLines = 1, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
+        Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text("‹", color = Color.White, fontSize = 30.sp, modifier = Modifier.clickable { onBack() }.padding(end = 10.dp))
+            Text(video.name, color = Color.White, fontSize = 15.sp, maxLines = 1, modifier = Modifier.weight(1f))
+            Text("▣", color = Color.White, fontSize = 20.sp, modifier = Modifier.padding(horizontal = 8.dp))
+            Text("♫", color = Color.White, fontSize = 22.sp, modifier = Modifier.padding(horizontal = 7.dp))
+            Box {
+                Text("CC", color = Color.White, fontSize = 16.sp, modifier = Modifier.clickable { subtitleMenu = true }.padding(horizontal = 7.dp))
+                DropdownMenu(expanded = subtitleMenu, onDismissRequest = { subtitleMenu = false }) {
+                    DropdownMenuItem(text = { Text("Load subtitle file (.srt / .ass / .vtt)") }, onClick = { subtitleMenu = false; subtitlePicker.launch(arrayOf("text/*", "application/octet-stream")) })
+                    DropdownMenuItem(text = { Text("AI subtitle translation") }, onClick = { subtitleMenu = false; aiDialog = true })
+                }
+            }
+            Text("⋮", color = Color.White, fontSize = 23.sp, modifier = Modifier.padding(start = 8.dp))
         }
-        AndroidView(factory = { PlayerView(it).apply { this.player = player; useController = true; layoutParams = ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT) } },
-            modifier = Modifier.fillMaxWidth().weight(1f))
-        Row(Modifier.fillMaxWidth().background(Color.Black).padding(horizontal = 8.dp, vertical = 12.dp), horizontalArrangement = Arrangement.SpaceEvenly, verticalAlignment = Alignment.CenterVertically) {
-            Text("Previous", color = if (index > 0) Color.White else Muted, modifier = Modifier.clickable(enabled = index > 0) { onNavigate(index - 1) }.padding(6.dp))
-            Text("↶10s", color = Color.White, modifier = Modifier.clickable { player.seekTo((player.currentPosition - 600_000L).coerceAtLeast(0L)) }.padding(6.dp))
-            Text("−3m", color = Color.White, modifier = Modifier.clickable { player.seekTo((player.currentPosition - 180_000L).coerceAtLeast(0L)) }.padding(6.dp))
-            Text("+3m", color = Color.White, modifier = Modifier.clickable { player.seekTo((player.currentPosition + 180_000L).coerceAtMost(player.duration.coerceAtLeast(0L))) }.padding(6.dp))
-            Text("10↻", color = Color.White, modifier = Modifier.clickable { player.seekTo((player.currentPosition + 600_000L).coerceAtMost(player.duration.coerceAtLeast(0L))) }.padding(6.dp))
-            Text("Next", color = if (index < playlist.lastIndex) Color.White else Muted, modifier = Modifier.clickable(enabled = index < playlist.lastIndex) { onNavigate(index + 1) }.padding(6.dp))
+        Row(Modifier.fillMaxWidth().padding(start = 18.dp, top = 8.dp, bottom = 8.dp), horizontalArrangement = Arrangement.spacedBy(14.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text("▣", color = Color.White, fontSize = 19.sp, modifier = Modifier.background(Color(0xFF202124), RoundedCornerShape(40.dp)).padding(11.dp))
+            Text("◖×", color = Color.White, fontSize = 18.sp, modifier = Modifier.background(Color(0xFF202124), RoundedCornerShape(40.dp)).clickable { player.volume = if (player.volume > 0f) 0f else 1f }.padding(11.dp))
+            Text("♧", color = Color.White, fontSize = 19.sp, modifier = Modifier.background(Color(0xFF202124), RoundedCornerShape(40.dp)).padding(11.dp))
+            Box {
+                Text("${speed}X", color = Color.White, fontSize = 16.sp, modifier = Modifier.background(Color(0xFF202124), RoundedCornerShape(40.dp)).clickable { speedMenu = true }.padding(horizontal = 14.dp, vertical = 12.dp))
+                DropdownMenu(expanded = speedMenu, onDismissRequest = { speedMenu = false }) {
+                    listOf(.5f, .75f, 1f, 1.25f, 1.5f, 1.75f, 2f).forEach { value ->
+                        DropdownMenuItem(text = { Text("${value}x") }, onClick = { speed = value; player.setPlaybackSpeed(value); speedMenu = false })
+                    }
+                }
+            }
+            Box {
+                Text("›", color = Color.White, fontSize = 20.sp, modifier = Modifier.background(Color(0xFF202124), RoundedCornerShape(40.dp)).clickable { aspectMenu = true }.padding(horizontal = 13.dp, vertical = 11.dp))
+                DropdownMenu(expanded = aspectMenu, onDismissRequest = { aspectMenu = false }) {
+                    listOf("Fit", "Fill", "Zoom").forEach { mode ->
+                        DropdownMenuItem(text = { Text(mode) }, onClick = { aspect = mode; aspectMenu = false })
+                    }
+                }
+            }
         }
-        Text("Speed   18:9", color = Muted, fontSize = 11.sp, modifier = Modifier.align(Alignment.CenterHorizontally).padding(bottom = 8.dp))
+        AndroidView(factory = { PlayerView(it).apply {
+            this.player = player; useController = false
+            setShutterBackgroundColor(android.graphics.Color.BLACK)
+            resizeMode = AspectRatioFrameLayout.RESIZE_MODE_FIT
+            layoutParams = ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
+        } }, update = { view ->
+            view.player = player
+            view.resizeMode = when (aspect) {
+                "Fill" -> AspectRatioFrameLayout.RESIZE_MODE_FILL
+                "Zoom" -> AspectRatioFrameLayout.RESIZE_MODE_ZOOM
+                else -> AspectRatioFrameLayout.RESIZE_MODE_FIT
+            }
+        }, modifier = Modifier.fillMaxWidth().weight(1f).background(Color.Black))
+        Column(Modifier.fillMaxWidth().padding(horizontal = 18.dp, vertical = 10.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(formatClock(position), color = Color.White, fontSize = 12.sp)
+                Slider(value = if (duration > 0L) position.toFloat().coerceIn(0f, duration.toFloat()) else 0f,
+                    onValueChange = { player.seekTo(it.toLong()); position = it.toLong() },
+                    valueRange = 0f..duration.coerceAtLeast(1L).toFloat(), modifier = Modifier.weight(1f).padding(horizontal = 8.dp),
+                    colors = SliderDefaults.colors(thumbColor = Color.White, activeTrackColor = Color.White, inactiveTrackColor = Color.Gray))
+                Text("-${formatClock((duration - position).coerceAtLeast(0L))}", color = Color.White, fontSize = 12.sp)
+            }
+            Spacer(Modifier.height(12.dp))
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                Text("♙", color = Color.White, fontSize = 22.sp)
+                Text("↶10", color = Color.White, fontSize = 17.sp, modifier = Modifier.clickable { player.seekTo((player.currentPosition - 10_000L).coerceAtLeast(0L)) })
+                Text("◀|", color = if (index > 0) Color.White else Color.Gray, fontSize = 21.sp, modifier = Modifier.clickable(enabled = index > 0) { onNavigate(index - 1) })
+                Text(if (isPlaying) "Ⅱ" else "▶", color = Color.White, fontSize = 31.sp, modifier = Modifier.clickable { if (player.isPlaying) player.pause() else player.play() })
+                Text("|▶", color = if (index < playlist.lastIndex) Color.White else Color.Gray, fontSize = 21.sp, modifier = Modifier.clickable(enabled = index < playlist.lastIndex) { onNavigate(index + 1) })
+                Text("10↻", color = Color.White, fontSize = 17.sp, modifier = Modifier.clickable { player.seekTo((player.currentPosition + 10_000L).coerceAtMost(duration)) })
+                Text("Speed", color = Color.White, fontSize = 13.sp, modifier = Modifier.clickable { speedMenu = true })
+                Text("18:9", color = Color.White, fontSize = 12.sp, modifier = Modifier.clickable { aspectMenu = true })
+            }
+        }
     }
+    if (aiDialog) {
+        AlertDialog(onDismissRequest = { aiDialog = false }, title = { Text("AI subtitle translation") },
+            text = { Text("AI translation needs an AI service/API connection. The option is visible here, but translation will not work until the service is configured.") },
+            confirmButton = { TextButton(onClick = { aiDialog = false }) { Text("OK") } })
+    }
+}
+private fun formatClock(ms: Long): String {
+    val total = ms / 1000
+    return String.format(Locale.getDefault(), "%02d:%02d:%02d", total / 3600, (total / 60) % 60, total % 60)
 }
 
 private fun hasVideoPermission(context: Context): Boolean {
