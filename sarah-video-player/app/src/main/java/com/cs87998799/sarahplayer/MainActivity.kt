@@ -1,6 +1,7 @@
 package com.cs87998799.sarahplayer
 
 import android.Manifest
+import android.content.Context
 import android.content.ContentUris
 import android.content.pm.PackageManager
 import android.net.Uri
@@ -69,7 +70,8 @@ fun SarahApp() {
     var playing by remember { mutableStateOf<LocalVideo?>(null) }
     var search by remember { mutableStateOf("") }
     var loading by remember { mutableStateOf(false) }
-    var hasPermission by remember { mutableStateOf(hasVideoPermission()) }
+    var hasPermission by remember { mutableStateOf(hasVideoPermission(context)) }
+    var refreshTick by remember { mutableIntStateOf(0) }
 
     fun requestPermission(): Array<String> = if (Build.VERSION.SDK_INT >= 34) {
         arrayOf(Manifest.permission.READ_MEDIA_VIDEO, Manifest.permission.READ_MEDIA_VISUAL_USER_SELECTED)
@@ -77,11 +79,11 @@ fun SarahApp() {
     else arrayOf(Manifest.permission.READ_EXTERNAL_STORAGE)
 
     val permissionLauncher = rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) {
-        hasPermission = hasVideoPermission()
+        hasPermission = hasVideoPermission(context)
     }
 
     suspend fun refreshVideos() {
-        if (!hasVideoPermission()) return
+        if (!hasVideoPermission(context)) return
         loading = true
         videos = withContext(Dispatchers.IO) {
             val result = mutableListOf<LocalVideo>()
@@ -116,7 +118,7 @@ fun SarahApp() {
         loading = false
     }
 
-    LaunchedEffect(hasPermission) {
+    LaunchedEffect(hasPermission, refreshTick) {
         if (hasPermission) refreshVideos()
         else permissionLauncher.launch(requestPermission())
     }
@@ -137,7 +139,7 @@ fun SarahApp() {
                         Text("SARAH", color = Accent, fontSize = 12.sp, fontWeight = FontWeight.Bold, letterSpacing = 3.sp)
                         Text("Video Player", color = Color.White, fontSize = 25.sp, fontWeight = FontWeight.ExtraBold)
                     }
-                    IconButton(onClick = { /* refreshed below */ }) {
+                    IconButton(onClick = { refreshTick++ }) {
                         Icon(Icons.Default.Refresh, "Refresh", tint = Color.White)
                     }
                 }
@@ -275,10 +277,10 @@ fun VideoScreen(video: LocalVideo, onBack: () -> Unit) {
     }
 }
 
-private fun MainActivity.hasVideoPermission(): Boolean {
+private fun hasVideoPermission(context: Context): Boolean {
     val permission = if (Build.VERSION.SDK_INT >= 33) Manifest.permission.READ_MEDIA_VIDEO else Manifest.permission.READ_EXTERNAL_STORAGE
-    return ContextCompat.checkSelfPermission(this, permission) == PackageManager.PERMISSION_GRANTED ||
-        (Build.VERSION.SDK_INT >= 34 && ContextCompat.checkSelfPermission(this, Manifest.permission.READ_MEDIA_VISUAL_USER_SELECTED) == PackageManager.PERMISSION_GRANTED)
+    return ContextCompat.checkSelfPermission(context, permission) == PackageManager.PERMISSION_GRANTED ||
+        (Build.VERSION.SDK_INT >= 34 && ContextCompat.checkSelfPermission(context, Manifest.permission.READ_MEDIA_VISUAL_USER_SELECTED) == PackageManager.PERMISSION_GRANTED)
 }
 
 private fun formatDuration(ms: Long): String {
