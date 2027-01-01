@@ -2,6 +2,9 @@ package com.cs87998799.sarahplayer
 
 import android.Manifest
 import android.content.Context
+import android.graphics.Bitmap
+import android.media.MediaMetadataRetriever
+import android.util.Size
 import android.content.ContentUris
 import android.content.pm.PackageManager
 import android.net.Uri
@@ -13,6 +16,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -32,6 +36,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -42,6 +47,7 @@ import androidx.media3.common.MediaItem
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.ui.PlayerView
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.util.Locale
 
@@ -233,9 +239,29 @@ fun SarahApp() {
 
 @Composable
 fun VideoTile(video: LocalVideo, onClick: () -> Unit) {
+    val context = LocalContext.current
+    var thumbnail by remember(video.uri) { mutableStateOf<Bitmap?>(null) }
+    LaunchedEffect(video.uri) {
+        thumbnail = withContext(Dispatchers.IO) {
+            try {
+                if (Build.VERSION.SDK_INT >= 29) context.contentResolver.loadThumbnail(video.uri, Size(480, 270), null)
+                else {
+                    val retriever = MediaMetadataRetriever()
+                    try {
+                        retriever.setDataSource(context, video.uri)
+                        retriever.getFrameAtTime(1_000_000)
+                    } finally { retriever.release() }
+                }
+            } catch (_: Exception) { null }
+        }
+    }
     Column(Modifier.fillMaxWidth().background(Panel, RoundedCornerShape(13.dp)).clickable(onClick = onClick)) {
         Box(Modifier.fillMaxWidth().height(112.dp).background(Color(0xFF292B35), RoundedCornerShape(topStart = 13.dp, topEnd = 13.dp)), contentAlignment = Alignment.Center) {
-            Icon(Icons.Default.PlayArrow, null, tint = Color.White, modifier = Modifier.size(42.dp))
+            if (thumbnail != null) {
+                Image(bitmap = thumbnail!!.asImageBitmap(), contentDescription = video.name, modifier = Modifier.fillMaxSize())
+            } else {
+                Icon(Icons.Default.PlayArrow, null, tint = Color.White, modifier = Modifier.size(42.dp))
+            }
             Text(formatDuration(video.duration), color = Color.White, fontSize = 11.sp,
                 modifier = Modifier.align(Alignment.BottomEnd).padding(7.dp).background(Color.Black.copy(alpha = .75f), RoundedCornerShape(4.dp)).padding(horizontal = 5.dp, vertical = 2.dp))
         }
