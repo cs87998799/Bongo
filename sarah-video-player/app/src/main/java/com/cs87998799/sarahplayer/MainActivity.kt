@@ -345,19 +345,19 @@ fun VideoScreen(video: LocalVideo, playlist: List<LocalVideo>, index: Int, onBac
     Column(Modifier.fillMaxSize().background(Color.Black)) {
         Row(Modifier.fillMaxWidth().background(Ink).padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
             Text("‹", color = Color.White, fontSize = 32.sp, modifier = Modifier.clickable { onBack() }.padding(horizontal = 8.dp))
-            Text(video.name, color = Color.White, maxLines = 1, fontWeight = FontWeight.SemiBold)
+            Text(video.name, color = Color.White, maxLines = 1, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
         }
         AndroidView(factory = { PlayerView(it).apply { this.player = player; useController = true; layoutParams = ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT) } },
             modifier = Modifier.fillMaxWidth().weight(1f))
-        Row(Modifier.fillMaxWidth().background(Ink).padding(horizontal = 8.dp, vertical = 12.dp), horizontalArrangement = Arrangement.SpaceEvenly, verticalAlignment = Alignment.CenterVertically) {
+        Row(Modifier.fillMaxWidth().background(Color.Black).padding(horizontal = 8.dp, vertical = 12.dp), horizontalArrangement = Arrangement.SpaceEvenly, verticalAlignment = Alignment.CenterVertically) {
             Text("Previous", color = if (index > 0) Color.White else Muted, modifier = Modifier.clickable(enabled = index > 0) { onNavigate(index - 1) }.padding(6.dp))
-            Text("−10m", color = Color.White, modifier = Modifier.clickable { player.seekTo((player.currentPosition - 600_000L).coerceAtLeast(0L)) }.padding(6.dp))
+            Text("↶10s", color = Color.White, modifier = Modifier.clickable { player.seekTo((player.currentPosition - 600_000L).coerceAtLeast(0L)) }.padding(6.dp))
             Text("−3m", color = Color.White, modifier = Modifier.clickable { player.seekTo((player.currentPosition - 180_000L).coerceAtLeast(0L)) }.padding(6.dp))
             Text("+3m", color = Color.White, modifier = Modifier.clickable { player.seekTo((player.currentPosition + 180_000L).coerceAtMost(player.duration.coerceAtLeast(0L))) }.padding(6.dp))
-            Text("+10m", color = Color.White, modifier = Modifier.clickable { player.seekTo((player.currentPosition + 600_000L).coerceAtMost(player.duration.coerceAtLeast(0L))) }.padding(6.dp))
+            Text("10↻", color = Color.White, modifier = Modifier.clickable { player.seekTo((player.currentPosition + 600_000L).coerceAtMost(player.duration.coerceAtLeast(0L))) }.padding(6.dp))
             Text("Next", color = if (index < playlist.lastIndex) Color.White else Muted, modifier = Modifier.clickable(enabled = index < playlist.lastIndex) { onNavigate(index + 1) }.padding(6.dp))
         }
-        Text("Sarah Video Player", color = Muted, fontSize = 11.sp, modifier = Modifier.align(Alignment.CenterHorizontally).padding(bottom = 8.dp))
+        Text("Speed   18:9", color = Muted, fontSize = 11.sp, modifier = Modifier.align(Alignment.CenterHorizontally).padding(bottom = 8.dp))
     }
 }
 
