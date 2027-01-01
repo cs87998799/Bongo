@@ -20,6 +20,7 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.grid.GridCells
@@ -53,18 +54,18 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.util.Locale
 
-private val Ink = Color(0xFF101116)
-private val Panel = Color(0xFF1B1D25)
-private val Accent = Color(0xFF8B5CF6)
-private val Muted = Color(0xFF9A9CAB)
+private val Ink = Color(0xFF00866B)
+private val Panel = Color(0xFF079B7B)
+private val Accent = Color(0xFFFFC928)
+private val Muted = Color(0xFFB9E2D7)
 
 data class LocalVideo(val uri: Uri, val name: String, val folder: String, val duration: Long, val size: Long, val date: Long)
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        window.statusBarColor = android.graphics.Color.rgb(16,17,22)
-        window.navigationBarColor = android.graphics.Color.rgb(16,17,22)
+        window.statusBarColor = android.graphics.Color.rgb(0,116,91)
+        window.navigationBarColor = android.graphics.Color.rgb(0,116,91)
         setContent { SarahApp() }
     }
 }
@@ -137,10 +138,7 @@ fun SarahApp() {
             settingsOpen -> SettingsScreen(onBack = { settingsOpen = false })
             else -> Column(Modifier.fillMaxSize().background(Ink)) {
                 Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 10.dp, top = 18.dp, bottom = 14.dp), verticalAlignment = Alignment.CenterVertically) {
-                    Column(Modifier.weight(1f)) {
-                        Text("SARAH", color = Accent, fontSize = 12.sp, fontWeight = FontWeight.Bold, letterSpacing = 3.sp)
-                        Text("Video Player", color = Color.White, fontSize = 25.sp, fontWeight = FontWeight.ExtraBold)
-                    }
+                    Text("Premium", color = Color.White, fontSize = 26.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
                     IconButton(onClick = { settingsOpen = true }) { Text("⚙", color = Color.White, fontSize = 23.sp) }
                     IconButton(onClick = { refreshTick++ }) { Icon(Icons.Default.Refresh, "Refresh", tint = Color.White) }
                 }
@@ -151,7 +149,12 @@ fun SarahApp() {
                     singleLine = true, shape = RoundedCornerShape(14.dp),
                     colors = OutlinedTextFieldDefaults.colors(unfocusedBorderColor = Panel, focusedBorderColor = Accent,
                         unfocusedContainerColor = Panel, focusedContainerColor = Panel, cursorColor = Accent))
-                Row(Modifier.padding(horizontal = 16.dp, vertical = 14.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    InfoChip("◷", "Privacy") { }
+                    InfoChip("▣", formatSize(videos.sumOf { it.size })) { }
+                    InfoChip("▰", "All Folders") { tab = "Folders"; selectedFolder = null }
+                }
+                Row(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     listOf("Videos", "Folders").forEach { item ->
                         FilterChip(selected = tab == item, onClick = { tab = item; selectedFolder = null },
                             label = { Text(item) }, leadingIcon = { Icon(if (item == "Videos") Icons.Default.VideoLibrary else Icons.Default.Folder, null, Modifier.size(16.dp)) })
@@ -206,13 +209,69 @@ fun SarahApp() {
                             }
                         }
                         if (filtered.isEmpty()) Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { Text("No videos found", color = Muted) }
-                        else LazyVerticalGrid(columns = GridCells.Fixed(2), contentPadding = PaddingValues(12.dp),
-                            horizontalArrangement = Arrangement.spacedBy(10.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                            items(filtered, key = { it.uri.toString() }) { video -> VideoTile(video) { playing = video } }
+                        else {
+                            Column(Modifier.fillMaxSize()) {
+                                Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+                                    Text("${filtered.size} VIDEOS", color = Color.White, fontWeight = FontWeight.SemiBold, fontSize = 13.sp)
+                                    Spacer(Modifier.width(14.dp))
+                                    Text(formatSize(filtered.sumOf { it.size }), color = Color.White.copy(alpha = .8f), fontSize = 13.sp)
+                                    Spacer(Modifier.weight(1f))
+                                    Text("☷", color = Color.White, fontSize = 22.sp)
+                                    Text("↕", color = Color.White, fontSize = 22.sp, modifier = Modifier.padding(start = 18.dp).clickable { sortMenu = true })
+                                }
+                                LazyColumn(contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                                    items(filtered.size, key = { filtered[it].uri.toString() }) { i ->
+                                        VideoListRow(filtered[i]) { playing = filtered[i] }
+                                    }
+                                }
+                            }
                         }
                     }
                 }
             }
+        }
+    }
+}
+
+@Composable
+fun InfoChip(symbol: String, label: String, onClick: () -> Unit) {
+    Row(Modifier.background(Color.White.copy(alpha = .12f), RoundedCornerShape(24.dp)).clickable { onClick() }.padding(horizontal = 13.dp, vertical = 10.dp),
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(7.dp)) {
+        Text(symbol, color = Accent, fontSize = 14.sp)
+        Text(label, color = Color.White, fontSize = 13.sp, maxLines = 1)
+    }
+}
+
+@Composable
+fun VideoListRow(video: LocalVideo, onClick: () -> Unit) {
+    val context = LocalContext.current
+    var thumbnail by remember(video.uri) { mutableStateOf<Bitmap?>(null) }
+    LaunchedEffect(video.uri) {
+        thumbnail = withContext(Dispatchers.IO) {
+            try {
+                if (Build.VERSION.SDK_INT >= 29) context.contentResolver.loadThumbnail(video.uri, Size(320, 200), null)
+                else {
+                    val r = MediaMetadataRetriever()
+                    try { r.setDataSource(context, video.uri); r.getFrameAtTime(1_000_000) } finally { r.release() }
+                }
+            } catch (_: Exception) { null }
+        }
+    }
+    Row(Modifier.fillMaxWidth().clickable(onClick = onClick).padding(vertical = 5.dp), verticalAlignment = Alignment.CenterVertically) {
+        Box(Modifier.width(112.dp).height(76.dp).background(Color(0xFF006B55), RoundedCornerShape(3.dp)), contentAlignment = Alignment.Center) {
+            if (thumbnail != null) Image(thumbnail!!.asImageBitmap(), null, modifier = Modifier.fillMaxSize())
+            else Icon(Icons.Default.PlayArrow, null, tint = Color.White, modifier = Modifier.size(28.dp))
+            Text(formatDuration(video.duration), color = Color.White, fontSize = 11.sp,
+                modifier = Modifier.align(Alignment.BottomEnd).background(Color.Black.copy(alpha = .75f)).padding(horizontal = 5.dp, vertical = 2.dp))
+        }
+        Column(Modifier.weight(1f).padding(start = 12.dp, end = 5.dp)) {
+            Text(video.name, color = Color.White, fontSize = 14.sp, fontWeight = FontWeight.Medium, maxLines = 3)
+            Text("SRT", color = Accent, fontSize = 10.sp, modifier = Modifier.padding(top = 5.dp).border(1.dp, Accent, RoundedCornerShape(2.dp)).padding(horizontal = 3.dp))
+        }
+        Column(horizontalAlignment = Alignment.End) {
+            Text("⋮", color = Color.White.copy(alpha = .8f), fontSize = 22.sp)
+            Spacer(Modifier.height(18.dp))
+            Text(formatSize(video.size), color = Muted, fontSize = 12.sp)
         }
     }
 }
